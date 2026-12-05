@@ -69,6 +69,7 @@ public:
 
     // Advanced game settings
     QString protonGameId;
+    QString workingDirectory; // empty: the executable's folder
     bool enableMangohud = false;
     bool enableGamemode = false;
     bool enablePreferSdl = false;

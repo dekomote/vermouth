@@ -68,6 +68,7 @@ Kirigami.Dialog {
         playTimeField.text = "";
         platformCombo.currentIndex = -1;
         protonGameIdField.text = "";
+        workingDirField.text = "";
         enableMangohudCheck.checked = false;
         enableGamemodeCheck.checked = false;
         enablePreferSdlCheck.checked = false;
@@ -174,6 +175,7 @@ Kirigami.Dialog {
         playTimeField.text = TimeUtils.formatPlayTime(app.playTime) || "0:00:00";
         platformCombo.currentIndex = platformCombo.find(app.platformSlug);
         protonGameIdField.text = app.protonGameId || "";
+        workingDirField.text = app.workingDirectory || "";
         enableMangohudCheck.checked = app.enableMangohud || false;
         enableGamemodeCheck.checked = app.enableGamemode || false;
         enablePreferSdlCheck.checked = app.enablePreferSdl || false;
@@ -304,6 +306,7 @@ Kirigami.Dialog {
             "logoPath": logoField.text || "",
             "steamGridDbId": sgdbId,
             "protonGameId": protonGameIdField.text || "",
+            "workingDirectory": ["proton", "wine"].includes(runtimePicker.resolvedRuntimeType) ? workingDirField.text.trim() : "",
             "enableMangohud": enableMangohudCheck.checked,
             "enableGamemode": enableGamemodeCheck.checked && rt !== "dosbox",
             "enablePreferSdl": enablePreferSdlCheck.checked,
@@ -882,6 +885,22 @@ Kirigami.Dialog {
                     color: Kirigami.Theme.disabledTextColor
                 }
 
+                RowLayout {
+                    Kirigami.FormData.label: i18n("Working Directory:")
+                    Layout.fillWidth: true
+                    visible: ["proton", "wine"].includes(runtimePicker.resolvedRuntimeType)
+
+                    QQC2.TextField {
+                        id: workingDirField
+                        Layout.fillWidth: true
+                        placeholderText: i18n("Defaults to the executable's folder")
+                    }
+                    QQC2.Button {
+                        icon.name: "folder-open"
+                        onClicked: workingDirDialog.open()
+                    }
+                }
+
                 QQC2.CheckBox {
                     id: enableLoggingCheck
                     text: i18n("Write output to log file")
@@ -1053,6 +1072,13 @@ Kirigami.Dialog {
         currentFolder: "file://" + protonScanner.homePath()
         nameFilters: [i18n("Images (*.png *.svg *.ico *.jpg)"), i18n("All files (*)")]
         onAccepted: iconField.text = decodeURIComponent(selectedFile.toString().replace("file://", ""))
+    }
+
+    FolderDialog {
+        id: workingDirDialog
+        title: i18n("Select Working Directory")
+        currentFolder: "file://" + (exeField.text.startsWith("/") ? exeField.text.substring(0, exeField.text.lastIndexOf("/")) : protonScanner.homePath())
+        onAccepted: workingDirField.text = decodeURIComponent(selectedFolder.toString().replace("file://", ""))
     }
 
     FolderDialog {

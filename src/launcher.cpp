@@ -411,6 +411,22 @@ qint64 Launcher::launch(const QString &binary,
         && !m_watchCandidate.value(QStringLiteral("skipGlobalLaunchOptions")).toBool())
         key = entryId;
 
+    // Games run from their executable's folder. Proton and Wine entries can name another one; a relative path
+    // starts at the executable's folder.
+    QString workingDir = QFileInfo(exePath).absolutePath();
+    const QString runtimeType = m_watchCandidate.value(QStringLiteral("runtimeType")).toString();
+    const bool isWindowsGame = key == entryId && (runtimeType == QStringLiteral("proton") || runtimeType == QStringLiteral("wine"));
+    QString customDir = isWindowsGame ? m_watchCandidate.value(QStringLiteral("workingDirectory")).toString().trimmed() : QString();
+    if (!customDir.isEmpty()) {
+        if (customDir == QStringLiteral("~") || customDir.startsWith(QStringLiteral("~/")))
+            customDir.replace(0, 1, QDir::homePath());
+        workingDir = QDir::cleanPath(QDir(workingDir).absoluteFilePath(customDir));
+        if (!QFileInfo(workingDir).isDir()) {
+            Q_EMIT launchError(exePath, QStringLiteral("Working directory not found: %1").arg(workingDir));
+            return -1;
+        }
+    }
+
     auto *proc = new QProcess(this);
     auto *timer = new QElapsedTimer();
     timer->start();
@@ -439,7 +455,7 @@ qint64 Launcher::launch(const QString &binary,
     });
 
     proc->setProcessEnvironment(env);
-    proc->setWorkingDirectory(QFileInfo(exePath).absolutePath());
+    proc->setWorkingDirectory(workingDir);
 
     if (enableLogging) {
         proc->setProcessChannelMode(QProcess::SeparateChannels);
