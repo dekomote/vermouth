@@ -325,6 +325,11 @@ GameGridView {
                 onTriggered: addDialog.openForEdit(cardFrame.index)
             }
             QQC2.MenuItem {
+                text: i18n("Duplicate")
+                icon.name: "edit-copy-symbolic"
+                onTriggered: appModel.duplicateApp(cardFrame.appId, i18n("%1 (copy)", appModel.getApp(cardFrame.index).name))
+            }
+            QQC2.MenuItem {
                 text: i18n("Delete")
                 icon.name: "edit-delete-symbolic"
                 onTriggered: {

@@ -306,6 +306,28 @@ void AppModel::addApp(const QVariantMap &app)
     save();
 }
 
+void AppModel::duplicateApp(const QString &id, const QString &newName)
+{
+    for (const AppEntry &source : std::as_const(m_entries)) {
+        if (source.id != id)
+            continue;
+
+        // Same settings, prefix, artwork and play history, as a new entry.
+        AppEntry copy = source;
+        copy.id = QUuid::createUuid().toString(QUuid::WithoutBraces);
+        copy.name = newName;
+        copy.dateAdded = QDateTime::currentDateTime();
+
+        beginResetModel();
+        m_entries.append(copy);
+        rebuildFilter();
+        endResetModel();
+        Q_EMIT countChanged();
+        save();
+        return;
+    }
+}
+
 void AppModel::removeApp(int index)
 {
     int src = sourceIndex(index);

@@ -63,6 +63,7 @@ public:
     }
 
     Q_INVOKABLE void addApp(const QVariantMap &app);
+    Q_INVOKABLE void duplicateApp(const QString &id, const QString &newName);
     Q_INVOKABLE void removeApp(int index);
     Q_INVOKABLE void removeAndCleanApp(int index);
     Q_INVOKABLE void editApp(int index, const QVariantMap &app);
