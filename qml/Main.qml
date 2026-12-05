@@ -979,6 +979,15 @@ Kirigami.ApplicationWindow {
                 }
             },
             Kirigami.Action {
+                text: i18n("Install")
+                icon.name: "install-symbolic"
+                visible: /\.(exe|msi)$/i.test(openExeChoiceDialog.exePath)
+                onTriggered: {
+                    openExeChoiceDialog.close();
+                    installGameDialog.openForInstaller(openExeChoiceDialog.exePath);
+                }
+            },
+            Kirigami.Action {
                 text: i18n("Add to Library")
                 icon.name: "list-add-symbolic"
                 onTriggered: {

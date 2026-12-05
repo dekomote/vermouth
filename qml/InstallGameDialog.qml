@@ -102,6 +102,19 @@ Kirigami.Dialog {
         dialog.open();
     }
 
+    // Opens with "None" as the launcher and the installer already chosen. An install that is still
+    // running keeps the dialog as it is.
+    function openForInstaller(path) {
+        const busy = downloading || installing;
+        if (!busy) {
+            reset();
+            installerField.text = path;
+        }
+        dialog.open();
+        if (!busy)
+            nameField.forceActiveFocus();
+    }
+
     function reset() {
         validationError = "";
         downloading = false;
@@ -113,6 +126,7 @@ Kirigami.Dialog {
         manualInstall = false;
         finalExe = "";
         nameField.text = "";
+        installerField.text = "";
         launcherCombo.currentIndex = 0;
     }
 
@@ -152,8 +166,18 @@ Kirigami.Dialog {
             launcherDownloader.download(launcher.url, launcher.file);
         } else {
             dialog.finalExe = "";
-            exeFileDialog.open();
+            if (installerField.text.trim() !== "") {
+                runChosenInstaller();
+            } else {
+                exeFileDialog.installAfterPick = true;
+                exeFileDialog.open();
+            }
         }
+    }
+
+    function runChosenInstaller() {
+        const path = installerField.text.trim();
+        runInstallerInPrefix(path, "", "", [], /\.msi$/i.test(path) ? "msiexec" : "");
     }
 
     function runInstallerInPrefix(exePath, launchOptions, finalExePath, envVars, installBinary) {
@@ -163,7 +187,7 @@ Kirigami.Dialog {
         if (installBinary) {
             // MSI installers aren't directly executable under Wine/Proton - run them through msiexec.
             runExe = installBinary;
-            opts = "%command% /i '" + exePath + "' " + opts;
+            opts = "%command% /i '" + exePath.replace(/'/g, "'\\''") + "' " + opts;
         }
         var app = {
             "name": nameField.text.trim(),
@@ -291,6 +315,26 @@ Kirigami.Dialog {
                 textRole: "name"
             }
 
+            RowLayout {
+                Kirigami.FormData.label: i18n("Installer:")
+                Layout.fillWidth: true
+                visible: selectedLauncher().key === ""
+                enabled: !dialog.installing
+
+                QQC2.TextField {
+                    id: installerField
+                    Layout.fillWidth: true
+                    placeholderText: i18n("Choose now, or after pressing Install")
+                }
+                QQC2.Button {
+                    icon.name: "document-open-symbolic"
+                    onClicked: {
+                        exeFileDialog.installAfterPick = false;
+                        exeFileDialog.open();
+                    }
+                }
+            }
+
             Kirigami.InlineMessage {
                 Layout.fillWidth: true
                 type: Kirigami.MessageType.Information
@@ -329,12 +373,15 @@ Kirigami.Dialog {
 
     FileDialog {
         id: exeFileDialog
+        property bool installAfterPick: false
         title: i18n("Select Installer Executable")
         currentFolder: "file://" + protonScanner.homePath()
         nameFilters: [i18n("Executables (*.exe *.msi)"), i18n("All files (*)")]
         onAccepted: {
             var path = decodeURIComponent(selectedFile.toString().replace("file://", ""));
-            dialog.runInstallerInPrefix(path, "", "");
+            installerField.text = path;
+            if (installAfterPick)
+                dialog.runChosenInstaller();
         }
     }
 
