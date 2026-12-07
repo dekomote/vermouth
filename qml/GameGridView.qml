@@ -62,6 +62,11 @@ GridView {
         policy: gridView.showScrollBar ? QQC2.ScrollBar.AsNeeded : QQC2.ScrollBar.AlwaysOff
     }
 
+    Kirigami.WheelHandler {
+        target: gridView
+        filterMouseEvents: true
+    }
+
     property int savedIndex: -1
 
     onActiveFocusChanged: {
