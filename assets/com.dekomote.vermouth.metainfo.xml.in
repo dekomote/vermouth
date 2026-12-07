@@ -49,6 +49,11 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="2.10.0" date="2026-12-07">
+        <description>
+          <p>This release adds an Install option when you open an exe or msi file by double-clicking it or dropping it on the window. It opens the install dialog with the installer filled in, and msi installers now run through msiexec. Games can be duplicated from their menu, keeping their settings, prefix, artwork and play time. Wine and Proton games have a working directory option in the advanced settings. Scrolling the game grid with the mouse wheel now follows the system scroll speed setting.</p>
+        </description>
+    </release>
     <release version="2.9.0" date="2026-11-25">
         <description>
           <p>This release adds backup and restore buttons in Settings for your settings and your game list. Restoring keeps a .bak copy of what it replaces. Proton-Wineland is now in the list of downloadable Proton builds. A running game is now tracked by its own entry instead of its exe path, so two entries that share an exe are shown as running, stopped and timed separately. The Nix flake now wraps the app so it uses its own Qt libraries.</p>

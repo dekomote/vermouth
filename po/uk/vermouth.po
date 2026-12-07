@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: vermouth\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-24 14:07+0100\n"
+"POT-Creation-Date: 2026-12-07 14:52+0100\n"
 "PO-Revision-Date: 2026-06-29 13:48+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,6 +17,161 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: po/../src/backupmanager.cpp:37
+msgid "There are no saved settings to back up yet."
+msgstr ""
+
+#: po/../src/backupmanager.cpp:38 po/../src/backupmanager.cpp:53
+#: po/../src/backupmanager.cpp:64 po/../src/backupmanager.cpp:91
+msgid "Could not write %1."
+msgstr ""
+
+#: po/../src/backupmanager.cpp:46
+msgid "%1 is not a Vermouth settings backup."
+msgstr ""
+
+#: po/../src/backupmanager.cpp:63
+msgid "There is no game list to back up yet."
+msgstr ""
+
+#: po/../src/backupmanager.cpp:72
+msgid "Could not read %1."
+msgstr ""
+
+#: po/../src/backupmanager.cpp:78 po/../src/backupmanager.cpp:81
+msgid "%1 is not a Vermouth game list backup."
+msgstr ""
+
+#: po/../src/main.cpp:73
+msgid "Vermouth"
+msgstr ""
+
+#: po/../src/main.cpp:78
+msgid "Lead Developer"
+msgstr ""
+
+#: po/../src/main.cpp:94
+msgid "Launch app by its config ID"
+msgstr ""
+
+#: po/../src/main.cpp:95
+msgid "Launch exe with Proton"
+msgstr ""
+
+#: po/../src/main.cpp:96
+msgid "Launch exe with Wine"
+msgstr ""
+
+#: po/../src/main.cpp:97
+msgid "Proton path"
+msgstr ""
+
+#: po/../src/main.cpp:98
+msgid "Wine binary path"
+msgstr ""
+
+#: po/../src/main.cpp:99
+msgid "Prefix path"
+msgstr ""
+
+#: po/../src/main.cpp:101
+#, no-c-format
+msgid "Launch options (use %command% as placeholder)"
+msgstr ""
+
+#: po/../src/main.cpp:102
+msgid "Enable logging to file"
+msgstr ""
+
+#: po/../src/main.cpp:103
+msgid "Start in Big Picture mode"
+msgstr ""
+
+#: po/../src/main.cpp:114
+msgid "File or URI to open"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:265
+msgid "Proton Wayland"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:265
+msgid "Run games with native Wayland instead of XWayland."
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:266
+msgid "HDR"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:267
+msgid "Turn on HDR output. Needs an HDR display and a Wayland session."
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:269
+msgid "Proton log"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:269
+msgid "Write a Proton debug log to your home folder."
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:270
+msgid "NTSYNC"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:271
+msgid ""
+"Use the kernel NTSYNC driver for faster synchronization. Needs a recent "
+"kernel."
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:273
+msgid "DLSS upgrade"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:274
+msgid ""
+"Download and use the newest DLSS libraries. Needs GE-Proton or Proton-"
+"CachyOS."
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:276
+msgid "NVIDIA Reflex"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:277
+msgid "Turn on NVIDIA Reflex low latency in DirectX games through DXVK-NVAPI."
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:279
+msgid "NVIDIA Smooth Motion"
+msgstr ""
+
+#: po/../src/settingsmanager.cpp:280
+msgid ""
+"Turn on NVIDIA Smooth Motion frame generation. Needs a recent NVIDIA driver."
+msgstr ""
+
+#: po/../src/storagemigrator.cpp:24
+msgid "The new folder can't be inside the old one."
+msgstr ""
+
+#: po/../src/storagemigrator.cpp:28
+msgid "Could not move %1 to %2."
+msgstr ""
+
+#: po/../src/storagemigrator.cpp:34
+msgid "%1 already contains %2."
+msgstr ""
+
+#: po/../src/storagemigrator.cpp:38
+msgid "Could not move %1."
+msgstr ""
+
+#: po/../src/updatechecker.cpp:118
+msgid "unknown version"
+msgstr ""
 
 #: po/../qml/AddAppDialog.qml:10
 msgid "Edit Game"
@@ -30,240 +185,240 @@ msgstr ""
 msgid "OK"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:481
-#: po/../qml/AppGridView.qml:518 po/../qml/EnvPresetDialog.qml:129
-#: po/../qml/InstallGameDialog.qml:260 po/../qml/RunExeStandaloneDialog.qml:27
+#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:486
+#: po/../qml/AppGridView.qml:523 po/../qml/EnvPresetDialog.qml:129
+#: po/../qml/InstallGameDialog.qml:284 po/../qml/RunExeStandaloneDialog.qml:27
 #: po/../qml/SteamGridDBPickerDialog.qml:349 po/../qml/StorageMoveDialog.qml:87
 msgid "Cancel"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:145
+#: po/../qml/AddAppDialog.qml:146
 msgid "Failed to start installer."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:245 po/../qml/InstallGameDialog.qml:135
+#: po/../qml/AddAppDialog.qml:247 po/../qml/InstallGameDialog.qml:149
 msgid "Name is required."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:249 po/../qml/RunExeStandaloneDialog.qml:46
+#: po/../qml/AddAppDialog.qml:251 po/../qml/RunExeStandaloneDialog.qml:46
 msgid "Executable path is required."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:258
+#: po/../qml/AddAppDialog.qml:260
 msgid "Please select a platform."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:262
+#: po/../qml/AddAppDialog.qml:264
 msgid "Invalid play time. Use the format H:MM:SS."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:353
+#: po/../qml/AddAppDialog.qml:356
 msgid "General"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:356
+#: po/../qml/AddAppDialog.qml:359
 msgid "Advanced"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:382
+#: po/../qml/AddAppDialog.qml:385
 msgid "Runtime Options"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:389
+#: po/../qml/AddAppDialog.qml:392
 msgid "Proton Prefix (optional):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:404
+#: po/../qml/AddAppDialog.qml:407
 msgid "Wine Prefix (WINEPREFIX):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:419
+#: po/../qml/AddAppDialog.qml:422
 msgid "Global Env Vars:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:428
+#: po/../qml/AddAppDialog.qml:431
 msgid "Game"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:434
+#: po/../qml/AddAppDialog.qml:437
 msgid "ROM File:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:434
+#: po/../qml/AddAppDialog.qml:437
 msgid "WAD File:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:434
+#: po/../qml/AddAppDialog.qml:437
 msgid "Game Folder / Program / Image:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:434
+#: po/../qml/AddAppDialog.qml:437
 msgid "Executable / AppImage:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:434 po/../qml/RunExeDialog.qml:37
+#: po/../qml/AddAppDialog.qml:437 po/../qml/RunExeDialog.qml:37
 msgid "Executable (.exe):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:448
+#: po/../qml/AddAppDialog.qml:451
 msgid "Pick a game folder"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:457
+#: po/../qml/AddAppDialog.qml:460
 msgid "Please enter the game name before running an installer"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:459
+#: po/../qml/AddAppDialog.qml:462
 msgid "Installing..."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:461
+#: po/../qml/AddAppDialog.qml:464
 msgid "Select Proton runtime first"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:463
+#: po/../qml/AddAppDialog.qml:466
 msgid "Select a Proton version first"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:464
+#: po/../qml/AddAppDialog.qml:467
 msgid "Run installer in prefix"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:476
+#: po/../qml/AddAppDialog.qml:479
 msgid "Name:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:477 po/../qml/InstallGameDialog.qml:283
+#: po/../qml/AddAppDialog.qml:480 po/../qml/InstallGameDialog.qml:307
 msgid "My Game"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:483
+#: po/../qml/AddAppDialog.qml:486
 msgid "Steam App ID:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:498
+#: po/../qml/AddAppDialog.qml:501
 msgid "Platform:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:510
+#: po/../qml/AddAppDialog.qml:513
 msgid "Mods:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:524
+#: po/../qml/AddAppDialog.qml:527
 msgid "Remove mod"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:531
+#: po/../qml/AddAppDialog.qml:534
 msgid "Add mod..."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:543
+#: po/../qml/AddAppDialog.qml:546
 msgid "Disc images:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:557
+#: po/../qml/AddAppDialog.qml:560
 msgid "Remove image"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:564
+#: po/../qml/AddAppDialog.qml:567
 msgid "Add disc image..."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:573
+#: po/../qml/AddAppDialog.qml:576
 msgid "Artwork"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:578
+#: po/../qml/AddAppDialog.qml:581
 msgid "SteamGridDB ID:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:582
+#: po/../qml/AddAppDialog.qml:585
 msgid "optional"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:591 po/../qml/AddAppDialog.qml:599
-#: po/../qml/AddAppDialog.qml:639 po/../qml/AddAppDialog.qml:712
-#: po/../qml/AddAppDialog.qml:740 po/../qml/AddAppDialog.qml:768
+#: po/../qml/AddAppDialog.qml:594 po/../qml/AddAppDialog.qml:602
+#: po/../qml/AddAppDialog.qml:642 po/../qml/AddAppDialog.qml:715
+#: po/../qml/AddAppDialog.qml:743 po/../qml/AddAppDialog.qml:771
 msgid "Set SteamGridDB API key in Settings"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:591
+#: po/../qml/AddAppDialog.qml:594
 msgid "Search SteamGridDB to set the ID"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:599
+#: po/../qml/AddAppDialog.qml:602
 msgid "Auto-download all art from SteamGridDB"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:626
+#: po/../qml/AddAppDialog.qml:629
 msgid "Icon (optional):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:639
+#: po/../qml/AddAppDialog.qml:642
 msgid "Download icon from SteamGridDB"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:654
+#: po/../qml/AddAppDialog.qml:657
 msgid "Hide Grid / Hero / Logo Art"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:654
+#: po/../qml/AddAppDialog.qml:657
 msgid "Show Grid / Hero / Logo Art"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:663
+#: po/../qml/AddAppDialog.qml:666
 msgid "Refresh artwork"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:675
+#: po/../qml/AddAppDialog.qml:678
 msgid "Set a SteamGridDB ID first"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:699
+#: po/../qml/AddAppDialog.qml:702
 msgid "Grid (optional):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:712
+#: po/../qml/AddAppDialog.qml:715
 msgid "Download grid from SteamGridDB"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:727
+#: po/../qml/AddAppDialog.qml:730
 msgid "Hero (optional):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:740
+#: po/../qml/AddAppDialog.qml:743
 msgid "Download hero from SteamGridDB"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:755
+#: po/../qml/AddAppDialog.qml:758
 msgid "Logo (optional):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:768
+#: po/../qml/AddAppDialog.qml:771
 msgid "Download logo from SteamGridDB"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:791
+#: po/../qml/AddAppDialog.qml:794
 msgid "Advanced Options"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:797
+#: po/../qml/AddAppDialog.qml:800
 msgid "Proton Game ID (GAMEID):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:798
+#: po/../qml/AddAppDialog.qml:801
 msgid "optional, e.g. 0 for a non-Steam game"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:804
+#: po/../qml/AddAppDialog.qml:807
 msgid "Prefer SDL input for Proton (PROTON_PREFER_SDL)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:810
+#: po/../qml/AddAppDialog.qml:813
 msgid "Join running container for this prefix (UMU_CONTAINER_NSENTER)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:812
+#: po/../qml/AddAppDialog.qml:815
 msgid ""
 "Starts this program inside the umu container that is already running for "
 "this prefix, instead of a new one. Needed for trainers, mod managers, cheat "
@@ -272,113 +427,121 @@ msgid ""
 "leave it off for normal games."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:821
+#: po/../qml/AddAppDialog.qml:824
 msgid "GPU:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:823
+#: po/../qml/AddAppDialog.qml:826
 msgid ""
 "Which GPU this game runs on. \"Global setting\" follows the default GPU in "
 "Settings."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:830
+#: po/../qml/AddAppDialog.qml:833
 msgid "Enable MangoHud overlay"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:836
+#: po/../qml/AddAppDialog.qml:839
 msgid "Enable GameMode (gamemoderun)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:842
+#: po/../qml/AddAppDialog.qml:845
 msgid "Auto-enable HDR while running"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:844
+#: po/../qml/AddAppDialog.qml:847
 msgid ""
 "Turns HDR on when launching. Steam runs the game itself, so Vermouth can't "
 "tell when it closes to turn HDR back off."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:844
+#: po/../qml/AddAppDialog.qml:847
 msgid "Turns HDR on when the game launches and off again when it closes."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:853
+#: po/../qml/AddAppDialog.qml:856
 msgid "Play Time (H:MM:SS):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:859 po/../qml/AppGridView.qml:133
+#: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:133
 #: po/../qml/RommView.qml:189
 msgid "Launch"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:868 po/../qml/RunExeStandaloneDialog.qml:125
+#: po/../qml/AddAppDialog.qml:871 po/../qml/RunExeStandaloneDialog.qml:125
 msgid "Launch Options (optional):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:869
+#: po/../qml/AddAppDialog.qml:872
 msgid "e.g. mangohud %command%"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:876
+#: po/../qml/AddAppDialog.qml:879
 msgid ""
 "Using the global launch options for this runtime (shown above). Type your "
 "own to override them."
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:876
+#: po/../qml/AddAppDialog.qml:879
 msgid "Overrides the global launch options: %1"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:887
+#: po/../qml/AddAppDialog.qml:889
+msgid "Working Directory:"
+msgstr ""
+
+#: po/../qml/AddAppDialog.qml:896
+msgid "Defaults to the executable's folder"
+msgstr ""
+
+#: po/../qml/AddAppDialog.qml:906
 msgid "Write output to log file"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:893
+#: po/../qml/AddAppDialog.qml:912
 msgid "Environment Variables"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:898 po/../qml/SettingsDialog.qml:680
+#: po/../qml/AddAppDialog.qml:917 po/../qml/SettingsDialog.qml:680
 msgid "Variables:"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:910 po/../qml/EnvPresetDialog.qml:242
+#: po/../qml/AddAppDialog.qml:929 po/../qml/EnvPresetDialog.qml:242
 #: po/../qml/SettingsDialog.qml:688
 msgid "KEY"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:919 po/../qml/EnvPresetDialog.qml:251
+#: po/../qml/AddAppDialog.qml:938 po/../qml/EnvPresetDialog.qml:251
 #: po/../qml/SettingsDialog.qml:697
 msgid "value"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:926 po/../qml/EnvPresetDialog.qml:258
+#: po/../qml/AddAppDialog.qml:945 po/../qml/EnvPresetDialog.qml:258
 msgid "Remove variable"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:935 po/../qml/EnvPresetDialog.qml:265
+#: po/../qml/AddAppDialog.qml:954 po/../qml/EnvPresetDialog.qml:265
 #: po/../qml/SettingsDialog.qml:711
 msgid "Add Variable"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:955 po/../qml/RunExeDialog.qml:53
+#: po/../qml/AddAppDialog.qml:974 po/../qml/RunExeDialog.qml:53
 #: po/../qml/RunExeStandaloneDialog.qml:133
 msgid "Select Executable"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:957 po/../qml/RunExeStandaloneDialog.qml:135
+#: po/../qml/AddAppDialog.qml:976 po/../qml/RunExeStandaloneDialog.qml:135
 msgid ""
 "Binaries, scripts & AppImages (*.sh *.py *.pl *.rb *.run *.bash *.zsh "
 "*.AppImage *.appimage *.desktop)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:957 po/../qml/AddAppDialog.qml:978
-#: po/../qml/AddAppDialog.qml:995 po/../qml/AddAppDialog.qml:1024
-#: po/../qml/AddAppDialog.qml:1039 po/../qml/AddAppDialog.qml:1054
-#: po/../qml/AddAppDialog.qml:1076 po/../qml/AddAppDialog.qml:1084
-#: po/../qml/AddAppDialog.qml:1092 po/../qml/CorePickerDialog.qml:111
-#: po/../qml/InstallGameDialog.qml:334 po/../qml/InstallGameDialog.qml:345
+#: po/../qml/AddAppDialog.qml:976 po/../qml/AddAppDialog.qml:997
+#: po/../qml/AddAppDialog.qml:1014 po/../qml/AddAppDialog.qml:1043
+#: po/../qml/AddAppDialog.qml:1058 po/../qml/AddAppDialog.qml:1073
+#: po/../qml/AddAppDialog.qml:1102 po/../qml/AddAppDialog.qml:1110
+#: po/../qml/AddAppDialog.qml:1118 po/../qml/CorePickerDialog.qml:111
+#: po/../qml/InstallGameDialog.qml:379 po/../qml/InstallGameDialog.qml:392
 #: po/../qml/RunExeDialog.qml:55 po/../qml/RunExeStandaloneDialog.qml:135
 #: po/../qml/RuntimePicker.qml:550 po/../qml/SettingsDialog.qml:962
 #: po/../qml/SettingsDialog.qml:971 po/../qml/SettingsDialog.qml:987
@@ -386,88 +549,92 @@ msgstr ""
 msgid "All files (*)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:957
+#: po/../qml/AddAppDialog.qml:976
 msgid "WAD files (*.wad)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:957
+#: po/../qml/AddAppDialog.qml:976
 msgid "DOS games (*.conf *.exe *.com *.bat *.iso *.cue *.img *.ima)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:957 po/../qml/AddAppDialog.qml:1024
+#: po/../qml/AddAppDialog.qml:976 po/../qml/AddAppDialog.qml:1043
 #: po/../qml/RunExeDialog.qml:55 po/../qml/RunExeStandaloneDialog.qml:135
 msgid "Executables (*.exe)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:966
+#: po/../qml/AddAppDialog.qml:985
 msgid "Select game folder"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:976
+#: po/../qml/AddAppDialog.qml:995
 msgid "Select mod (WAD or PK3)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:978
+#: po/../qml/AddAppDialog.qml:997
 msgid "WAD & PK3 files (*.wad *.pk3)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:993
+#: po/../qml/AddAppDialog.qml:1012
 msgid "Select disc image"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:995
+#: po/../qml/AddAppDialog.qml:1014
 msgid "Disc images (*.iso *.cue *.img *.ima)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1022
+#: po/../qml/AddAppDialog.qml:1041
 msgid "Select installer (exe)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1037
+#: po/../qml/AddAppDialog.qml:1056
 msgid "Select ROM"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1039
+#: po/../qml/AddAppDialog.qml:1058
 msgid ""
 "ROM files (*.rom *.bin *.iso *.smc *.sfc *.nes *.gba *.gbc *.gb *.nds *.3ds "
 "*.n64 *.z64 *.v64 *.md *.smd *.gen *.sms *.gg *.pce *.a26 *.a52 *.a78 *.ws "
 "*.wsc *.ngp *.ngc *.col *.msx *.sg *.sc *.mf *.vec *.ti *.exe)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1052
+#: po/../qml/AddAppDialog.qml:1071
 msgid "Select Icon"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1054
+#: po/../qml/AddAppDialog.qml:1073
 msgid "Images (*.png *.svg *.ico *.jpg)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1060
+#: po/../qml/AddAppDialog.qml:1079
+msgid "Select Working Directory"
+msgstr ""
+
+#: po/../qml/AddAppDialog.qml:1086
 msgid "Select Proton Prefix Folder"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1067
+#: po/../qml/AddAppDialog.qml:1093
 msgid "Select Wine Prefix Folder"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1074
+#: po/../qml/AddAppDialog.qml:1100
 msgid "Select Grid Image"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1076 po/../qml/AddAppDialog.qml:1084
-#: po/../qml/AddAppDialog.qml:1092
+#: po/../qml/AddAppDialog.qml:1102 po/../qml/AddAppDialog.qml:1110
+#: po/../qml/AddAppDialog.qml:1118
 msgid "Images (*.png *.jpg *.jpeg *.webp)"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1082
+#: po/../qml/AddAppDialog.qml:1108
 msgid "Select Hero Image"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1090
+#: po/../qml/AddAppDialog.qml:1116
 msgid "Select Logo Image"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:1127
+#: po/../qml/AddAppDialog.qml:1153
 msgid "Art downloaded!"
 msgstr ""
 
@@ -555,87 +722,95 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:328 po/../qml/AppGridView.qml:470
+#: po/../qml/AppGridView.qml:328
+msgid "Duplicate"
+msgstr ""
+
+#: po/../qml/AppGridView.qml:330
+msgid "%1 (copy)"
+msgstr ""
+
+#: po/../qml/AppGridView.qml:333 po/../qml/AppGridView.qml:475
 msgid "Delete"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:417
+#: po/../qml/AppGridView.qml:422
 msgid "Click again to stop"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:417
+#: po/../qml/AppGridView.qml:422
 msgid "Running"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:432
+#: po/../qml/AppGridView.qml:437
 msgid "Delete app and prefix?"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:445
+#: po/../qml/AppGridView.qml:450
 msgid ""
 "This permanently deletes the app and its prefix folder. This cannot be "
 "undone."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:456
+#: po/../qml/AppGridView.qml:461
 msgid "Type DELETE to confirm."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:461
+#: po/../qml/AppGridView.qml:466
 msgid "DELETE"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:492
+#: po/../qml/AppGridView.qml:497
 msgid "Delete app?"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:493
+#: po/../qml/AppGridView.qml:498
 msgid "Choose what to delete."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:498
+#: po/../qml/AppGridView.qml:503
 msgid "Delete App"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:508
+#: po/../qml/AppGridView.qml:513
 msgid "Delete App and Prefix"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:529
+#: po/../qml/AppGridView.qml:534
 msgid "Delete the app?"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:530
+#: po/../qml/AppGridView.qml:535
 msgid "This will delete the app from the library."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:530
+#: po/../qml/AppGridView.qml:535
 msgid "This will delete the app but preserve the prefix folder."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:541
+#: po/../qml/AppGridView.qml:546
 msgid "Winetricks not found"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:542
+#: po/../qml/AppGridView.qml:547
 msgid ""
 "Winetricks is not installed on your system. Please install it using your "
 "package manager."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:550
+#: po/../qml/AppGridView.qml:555
 msgid "No apps or games found"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:550
+#: po/../qml/AppGridView.qml:555
 msgid "No apps or games added yet"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:551
+#: po/../qml/AppGridView.qml:556
 msgid "Try a different search term or filter"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:551
+#: po/../qml/AppGridView.qml:556
 msgid "Click \"Add App/Game\" to get started"
 msgstr ""
 
@@ -874,7 +1049,8 @@ msgstr ""
 msgid "Play"
 msgstr ""
 
-#: po/../qml/GogView.qml:446 po/../qml/InstallGameDialog.qml:254
+#: po/../qml/GogView.qml:446 po/../qml/InstallGameDialog.qml:278
+#: po/../qml/Main.qml:982
 msgid "Install"
 msgstr ""
 
@@ -887,13 +1063,11 @@ msgid "Cancel download"
 msgstr ""
 
 #: po/../qml/GogView.qml:502
+#, javascript-format
 msgid "Downloading %1%"
 msgstr ""
 
-#: po/../qml/GogView.qml:504 po/../qml/InstallGameDialog.qml:254
-#: po/../src/dosboxdownloader.cpp:100 po/../src/protondownloader.cpp:202
-#: po/../src/umudownloader.cpp:107 po/../src/umudownloader.cpp:121
-#: po/../src/uzdoomdownloader.cpp:105
+#: po/../qml/GogView.qml:504 po/../qml/InstallGameDialog.qml:278
 msgid "Installing…"
 msgstr ""
 
@@ -985,59 +1159,66 @@ msgstr ""
 msgid "None - choose an installer exe"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:140
+#: po/../qml/InstallGameDialog.qml:154
 msgid "Set your default runtime (Proton or Wine) in Settings first."
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:151 po/../src/protondownloader.cpp:125
-#: po/../src/steamgriddb.cpp:375 po/../src/winedownloader.cpp:83
+#: po/../qml/InstallGameDialog.qml:165
 msgid "Downloading %1…"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:182
+#: po/../qml/InstallGameDialog.qml:206
 msgid "Installing in prefix…"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:188
+#: po/../qml/InstallGameDialog.qml:212
 msgid "Failed to start the installer."
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:206 po/../qml/InstallGameDialog.qml:249
+#: po/../qml/InstallGameDialog.qml:230 po/../qml/InstallGameDialog.qml:273
 msgid "Installer finished. Pick the installed executable."
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:282
+#: po/../qml/InstallGameDialog.qml:306
 msgid "Game name:"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:289
+#: po/../qml/InstallGameDialog.qml:313
 msgid "Launcher:"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:298
+#: po/../qml/InstallGameDialog.qml:319
+msgid "Installer:"
+msgstr ""
+
+#: po/../qml/InstallGameDialog.qml:327
+msgid "Choose now, or after pressing Install"
+msgstr ""
+
+#: po/../qml/InstallGameDialog.qml:342
 msgid ""
 "Use the default install paths in the launcher setup, and close the launcher "
 "when it first opens after installing — otherwise the game won't be added "
 "correctly."
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:305
+#: po/../qml/InstallGameDialog.qml:349
 msgid "Prefix: %1"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:332
+#: po/../qml/InstallGameDialog.qml:377
 msgid "Select Installer Executable"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:334 po/../qml/InstallGameDialog.qml:345
+#: po/../qml/InstallGameDialog.qml:379 po/../qml/InstallGameDialog.qml:392
 msgid "Executables (*.exe *.msi)"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:343
+#: po/../qml/InstallGameDialog.qml:390
 msgid "Select the Installed Executable"
 msgstr ""
 
-#: po/../qml/InstallGameDialog.qml:371
+#: po/../qml/InstallGameDialog.qml:418
 msgid "Could not download the launcher: %1"
 msgstr ""
 
@@ -1262,41 +1443,41 @@ msgstr ""
 msgid "Run Standalone"
 msgstr ""
 
-#: po/../qml/Main.qml:982
+#: po/../qml/Main.qml:991
 msgid "Add to Library"
 msgstr ""
 
-#: po/../qml/Main.qml:994
+#: po/../qml/Main.qml:1003
 msgid "Run without prefix commands?"
 msgstr ""
 
-#: po/../qml/Main.qml:1003
+#: po/../qml/Main.qml:1012
 msgid "Prefix not ready"
 msgstr ""
 
-#: po/../qml/Main.qml:1004
+#: po/../qml/Main.qml:1013
 msgid ""
 "The prefix for \"%1\" has not been created yet. Please launch the game at "
 "least once first."
 msgstr ""
 
-#: po/../qml/Main.qml:1032
+#: po/../qml/Main.qml:1041
 msgid "%1 ROMs"
 msgstr ""
 
-#: po/../qml/Main.qml:1041
+#: po/../qml/Main.qml:1050
 msgid "%1 — %2 games"
 msgstr ""
 
-#: po/../qml/Main.qml:1063
+#: po/../qml/Main.qml:1072
 msgid "%1 - %2"
 msgstr ""
 
-#: po/../qml/Main.qml:1256
+#: po/../qml/Main.qml:1265
 msgid "Error launching: %1"
 msgstr ""
 
-#: po/../qml/Main.qml:1312
+#: po/../qml/Main.qml:1321
 msgid "Auto downloading: %1"
 msgstr ""
 
@@ -1359,7 +1540,6 @@ msgid "Downloading %1"
 msgstr ""
 
 #: po/../qml/RommView.qml:265 po/../qml/SteamGridDBPickerDialog.qml:192
-#: po/../src/steamgriddb.cpp:170 po/../src/steamgriddb.cpp:348
 msgid "Downloading…"
 msgstr ""
 
@@ -2278,317 +2458,4 @@ msgstr ""
 
 #: po/../qml/WelcomeScreen.qml:257
 msgid "Get Started"
-msgstr ""
-
-#: po/../src/backupmanager.cpp:37
-msgid "There are no saved settings to back up yet."
-msgstr ""
-
-#: po/../src/backupmanager.cpp:38 po/../src/backupmanager.cpp:53
-#: po/../src/backupmanager.cpp:64 po/../src/backupmanager.cpp:91
-msgid "Could not write %1."
-msgstr ""
-
-#: po/../src/backupmanager.cpp:46
-msgid "%1 is not a Vermouth settings backup."
-msgstr ""
-
-#: po/../src/backupmanager.cpp:63
-msgid "There is no game list to back up yet."
-msgstr ""
-
-#: po/../src/backupmanager.cpp:72
-msgid "Could not read %1."
-msgstr ""
-
-#: po/../src/backupmanager.cpp:78 po/../src/backupmanager.cpp:81
-msgid "%1 is not a Vermouth game list backup."
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:40 po/../src/protondownloader.cpp:77
-#: po/../src/uzdoomdownloader.cpp:33 po/../src/winedownloader.cpp:33
-msgid "Checking latest release…"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:57 po/../src/protondownloader.cpp:95
-#: po/../src/umudownloader.cpp:42 po/../src/uzdoomdownloader.cpp:50
-#: po/../src/winedownloader.cpp:50
-msgid "Failed to fetch release info: %1"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:64 po/../src/protondownloader.cpp:106
-#: po/../src/umudownloader.cpp:53 po/../src/uzdoomdownloader.cpp:61
-#: po/../src/winedownloader.cpp:61
-msgid "Could not determine latest version"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:73 po/../src/protondownloader.cpp:114
-#: po/../src/uzdoomdownloader.cpp:73 po/../src/winedownloader.cpp:74
-msgid "Latest version (%1) is already installed"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:80
-msgid "Downloading DOSBox Staging %1…"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:97 po/../src/launcherdownloader.cpp:40
-#: po/../src/umudownloader.cpp:100 po/../src/umudownloader.cpp:116
-#: po/../src/uzdoomdownloader.cpp:100
-msgid "Download failed: %1"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:106
-msgid "Failed to write DOSBox Staging archive"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:119
-msgid "tar is needed to unpack DOSBox Staging"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:136
-msgid "Failed to unpack DOSBox Staging"
-msgstr ""
-
-#: po/../src/dosboxdownloader.cpp:145
-msgid "DOSBox Staging installed!"
-msgstr ""
-
-#: po/../src/launcherdownloader.cpp:26
-msgid "Downloading launcher…"
-msgstr ""
-
-#: po/../src/launcherdownloader.cpp:49
-msgid "Failed to write %1"
-msgstr ""
-
-#: po/../src/main.cpp:73
-msgid "Vermouth"
-msgstr ""
-
-#: po/../src/main.cpp:78
-msgid "Lead Developer"
-msgstr ""
-
-#: po/../src/main.cpp:94
-msgid "Launch app by its config ID"
-msgstr ""
-
-#: po/../src/main.cpp:95
-msgid "Launch exe with Proton"
-msgstr ""
-
-#: po/../src/main.cpp:96
-msgid "Launch exe with Wine"
-msgstr ""
-
-#: po/../src/main.cpp:97
-msgid "Proton path"
-msgstr ""
-
-#: po/../src/main.cpp:98
-msgid "Wine binary path"
-msgstr ""
-
-#: po/../src/main.cpp:99
-msgid "Prefix path"
-msgstr ""
-
-#: po/../src/main.cpp:101
-#, no-c-format
-msgid "Launch options (use %command% as placeholder)"
-msgstr ""
-
-#: po/../src/main.cpp:102
-msgid "Enable logging to file"
-msgstr ""
-
-#: po/../src/main.cpp:103
-msgid "Start in Big Picture mode"
-msgstr ""
-
-#: po/../src/main.cpp:114
-msgid "File or URI to open"
-msgstr ""
-
-#: po/../src/protondownloader.cpp:129 po/../src/umudownloader.cpp:79
-#: po/../src/winedownloader.cpp:87
-msgid "Failed to create temp file"
-msgstr ""
-
-#: po/../src/protondownloader.cpp:152 po/../src/winedownloader.cpp:110
-msgid "Download failed"
-msgstr ""
-
-#: po/../src/protondownloader.cpp:159 po/../src/winedownloader.cpp:117
-msgid "Extracting…"
-msgstr ""
-
-#: po/../src/protondownloader.cpp:197 po/../src/umudownloader.cpp:153
-#: po/../src/winedownloader.cpp:140
-msgid "Extraction failed"
-msgstr ""
-
-#: po/../src/protondownloader.cpp:211
-msgid "Installing failed"
-msgstr ""
-
-#: po/../src/protondownloader.cpp:216 po/../src/winedownloader.cpp:145
-msgid "Done!"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:265
-msgid "Proton Wayland"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:265
-msgid "Run games with native Wayland instead of XWayland."
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:266
-msgid "HDR"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:267
-msgid "Turn on HDR output. Needs an HDR display and a Wayland session."
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:269
-msgid "Proton log"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:269
-msgid "Write a Proton debug log to your home folder."
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:270
-msgid "NTSYNC"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:271
-msgid ""
-"Use the kernel NTSYNC driver for faster synchronization. Needs a recent "
-"kernel."
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:273
-msgid "DLSS upgrade"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:274
-msgid ""
-"Download and use the newest DLSS libraries. Needs GE-Proton or Proton-"
-"CachyOS."
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:276
-msgid "NVIDIA Reflex"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:277
-msgid "Turn on NVIDIA Reflex low latency in DirectX games through DXVK-NVAPI."
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:279
-msgid "NVIDIA Smooth Motion"
-msgstr ""
-
-#: po/../src/settingsmanager.cpp:280
-msgid ""
-"Turn on NVIDIA Smooth Motion frame generation. Needs a recent NVIDIA driver."
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:61
-msgid "Unknown API error"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:113
-msgid "Searching SteamGridDB…"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:133
-msgid "Fetching grids…"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:140
-msgid "Fetching heroes…"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:151
-msgid "Fetching icons…"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:159
-msgid "Fetching logos…"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:192
-msgid "Failed to write file"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:200
-msgid "Downloaded!"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:289
-msgid "Searching…"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:313
-msgid "Looking up game…"
-msgstr ""
-
-#: po/../src/steamgriddb.cpp:441
-msgid "Searching cover art…"
-msgstr ""
-
-#: po/../src/storagemigrator.cpp:24
-msgid "The new folder can't be inside the old one."
-msgstr ""
-
-#: po/../src/storagemigrator.cpp:28
-msgid "Could not move %1 to %2."
-msgstr ""
-
-#: po/../src/storagemigrator.cpp:34
-msgid "%1 already contains %2."
-msgstr ""
-
-#: po/../src/storagemigrator.cpp:38
-msgid "Could not move %1."
-msgstr ""
-
-#: po/../src/umudownloader.cpp:25
-msgid "Checking latest umu-launcher release…"
-msgstr ""
-
-#: po/../src/umudownloader.cpp:61
-msgid "Downloading umu-launcher %1…"
-msgstr ""
-
-#: po/../src/umudownloader.cpp:76
-msgid "Downloading umu-launcher %1 (tar)…"
-msgstr ""
-
-#: po/../src/umudownloader.cpp:127
-msgid "Failed to write umu-run"
-msgstr ""
-
-#: po/../src/umudownloader.cpp:137 po/../src/umudownloader.cpp:172
-msgid "umu-launcher installed!"
-msgstr ""
-
-#: po/../src/updatechecker.cpp:118
-msgid "unknown version"
-msgstr ""
-
-#: po/../src/uzdoomdownloader.cpp:82
-msgid "Downloading UZDOOM %1…"
-msgstr ""
-
-#: po/../src/uzdoomdownloader.cpp:111
-msgid "Failed to write UZDOOM AppImage"
-msgstr ""
-
-#: po/../src/uzdoomdownloader.cpp:124
-msgid "UZDOOM installed!"
 msgstr ""

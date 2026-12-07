@@ -1,5 +1,5 @@
 Name:           vermouth
-Version:        2.9.0
+Version:        2.10.0
 Release:        1%{?dist}
 Summary:        A no-frills Wine/Proton game launcher for KDE
 License:        MIT
@@ -76,6 +76,8 @@ RomM library with RetroArch - all from one place.
 %{_datadir}/locale/*/LC_MESSAGES/vermouth.mo
 
 %changelog
+* Mon Dec 07 2026 Dejan Noveski <deko@duck.com> - 2.10.0-1
+- Install option for opened exe and msi files, Duplicate in the game menu, working directory option for Wine and Proton games, wheel scrolling follows the system setting
 * Wed Nov 25 2026 Dejan Noveski <deko@duck.com> - 2.9.0-1
 - Settings and game list backup and restore, Proton-Wineland downloads, running games tracked per entry, Nix flake wraps Qt
 * Tue Nov 17 2026 Dejan Noveski <deko@duck.com> - 2.8.0-1
