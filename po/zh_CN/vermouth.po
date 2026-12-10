@@ -1100,7 +1100,7 @@ msgstr "安装 GOG 游戏需要 Wine，但系统中没有找到 Wine。请下载
 
 #: po/../qml/GogView.qml:540
 msgid "Download Wine (Wow64)"
-msgstr "下载 Wine（Wow64）"
+msgstr "下载 Wine（WoW64）"
 
 #: po/../qml/GogView.qml:547
 msgid "Download Wine (regular)"
@@ -1637,7 +1637,7 @@ msgstr "下载最新 Proton-CachyOS"
 
 #: po/../qml/RuntimePicker.qml:359
 msgid "Download latest Umu-Proton"
-msgstr "下载最新 Umu-Proton"
+msgstr "下载最新 UMU-Proton"
 
 #: po/../qml/RuntimePicker.qml:364
 msgid "Download latest Proton-EM"
@@ -1673,7 +1673,7 @@ msgstr "下载 Wine 版本"
 
 #: po/../qml/RuntimePicker.qml:430
 msgid "Download latest Kron4ek Wow64 build"
-msgstr "下载最新 Kron4ek Wow64 版本"
+msgstr "下载最新 Kron4ek WoW64 版本"
 
 #: po/../qml/RuntimePicker.qml:435
 msgid "Download latest Kron4ek regular build"
@@ -1685,7 +1685,7 @@ msgstr "下载最新 Kron4ek TKG 版本"
 
 #: po/../qml/RuntimePicker.qml:445
 msgid "Download latest Kron4ek TKG Wow64 build"
-msgstr "下载最新 Kron4ek TKG Wow64 版本"
+msgstr "下载最新 Kron4ek TKG WoW64 版本"
 
 #: po/../qml/RuntimePicker.qml:464
 msgid "UZDOOM AppImage:"
