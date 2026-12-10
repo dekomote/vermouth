@@ -20,403 +20,409 @@ msgstr ""
 
 #: po/../src/backupmanager.cpp:37
 msgid "There are no saved settings to back up yet."
-msgstr ""
+msgstr "Сохранённых настроек пока нет."
 
 #: po/../src/backupmanager.cpp:38 po/../src/backupmanager.cpp:53
 #: po/../src/backupmanager.cpp:64 po/../src/backupmanager.cpp:91
 msgid "Could not write %1."
-msgstr ""
+msgstr "Не удалось записать %1."
 
 #: po/../src/backupmanager.cpp:46
 msgid "%1 is not a Vermouth settings backup."
-msgstr ""
+msgstr "%1 не является резервной копией настроек Vermouth."
 
 #: po/../src/backupmanager.cpp:63
 msgid "There is no game list to back up yet."
-msgstr ""
+msgstr "Списка игр для резервного копирования пока нет."
 
 #: po/../src/backupmanager.cpp:72
 msgid "Could not read %1."
-msgstr ""
+msgstr "Не удалось прочитать %1."
 
 #: po/../src/backupmanager.cpp:78 po/../src/backupmanager.cpp:81
 msgid "%1 is not a Vermouth game list backup."
-msgstr ""
+msgstr "%1 не является резервной копией списка игр Vermouth."
 
 #: po/../src/main.cpp:73
 msgid "Vermouth"
-msgstr ""
+msgstr "Vermouth"
 
 #: po/../src/main.cpp:78
 msgid "Lead Developer"
-msgstr ""
+msgstr "Главный разработчик"
 
 #: po/../src/main.cpp:94
 msgid "Launch app by its config ID"
-msgstr ""
+msgstr "Запустить приложение по его ID конфигурации"
 
 #: po/../src/main.cpp:95
 msgid "Launch exe with Proton"
-msgstr ""
+msgstr "Запустить исполняемый файл с помощью Proton"
 
 #: po/../src/main.cpp:96
 msgid "Launch exe with Wine"
-msgstr ""
+msgstr "Запустить исполняемый файл с помощью Wine"
 
 #: po/../src/main.cpp:97
 msgid "Proton path"
-msgstr ""
+msgstr "Путь к Proton"
 
 #: po/../src/main.cpp:98
 msgid "Wine binary path"
-msgstr ""
+msgstr "Путь к исполняемому файлу Wine"
 
 #: po/../src/main.cpp:99
 msgid "Prefix path"
-msgstr ""
+msgstr "Путь к префиксу"
 
 #: po/../src/main.cpp:101
 #, no-c-format
 msgid "Launch options (use %command% as placeholder)"
-msgstr ""
+msgstr "Параметры запуска (используйте %command% как плейсхолдер)"
 
 #: po/../src/main.cpp:102
 msgid "Enable logging to file"
-msgstr ""
+msgstr "Включить запись журнала в файл"
 
 #: po/../src/main.cpp:103
 msgid "Start in Big Picture mode"
-msgstr ""
+msgstr "Запустить в режиме Big Picture"
 
 #: po/../src/main.cpp:114
 msgid "File or URI to open"
-msgstr ""
+msgstr "Файл или URI для открытия"
 
 #: po/../src/settingsmanager.cpp:265
 msgid "Proton Wayland"
-msgstr ""
+msgstr "Proton Wayland"
 
 #: po/../src/settingsmanager.cpp:265
 msgid "Run games with native Wayland instead of XWayland."
-msgstr ""
+msgstr "Запускать игры с помощью нативного Wayland вместо XWayland."
 
 #: po/../src/settingsmanager.cpp:266
 msgid "HDR"
-msgstr ""
+msgstr "HDR"
 
 #: po/../src/settingsmanager.cpp:267
 msgid "Turn on HDR output. Needs an HDR display and a Wayland session."
-msgstr ""
+msgstr "Включить вывод в режиме HDR. Нужен HDR-дисплей и сессия Wayland."
 
 #: po/../src/settingsmanager.cpp:269
 msgid "Proton log"
-msgstr ""
+msgstr "Журнал Proton"
 
 #: po/../src/settingsmanager.cpp:269
 msgid "Write a Proton debug log to your home folder."
-msgstr ""
+msgstr "Записывать отладочный журнал Proton в вашу домашнюю папку."
 
 #: po/../src/settingsmanager.cpp:270
 msgid "NTSYNC"
-msgstr ""
+msgstr "NTSYNC"
 
 #: po/../src/settingsmanager.cpp:271
 msgid ""
 "Use the kernel NTSYNC driver for faster synchronization. Needs a recent "
 "kernel."
 msgstr ""
+"Использовать ядро NTSYNC для более быстрой синхронизации. Требуется "
+"недавнее ядро."
 
 #: po/../src/settingsmanager.cpp:273
 msgid "DLSS upgrade"
-msgstr ""
+msgstr "Обновление DLSS"
 
 #: po/../src/settingsmanager.cpp:274
 msgid ""
 "Download and use the newest DLSS libraries. Needs GE-Proton or Proton-"
 "CachyOS."
 msgstr ""
+"Скачивать и использовать самые новые библиотеки DLSS. Требуется GE-Proton "
+"или Proton-CachyOS."
 
 #: po/../src/settingsmanager.cpp:276
 msgid "NVIDIA Reflex"
-msgstr ""
+msgstr "NVIDIA Reflex"
 
 #: po/../src/settingsmanager.cpp:277
 msgid "Turn on NVIDIA Reflex low latency in DirectX games through DXVK-NVAPI."
-msgstr ""
+msgstr "Включить низкую задержку NVIDIA Reflex в играх DirectX через DXVK-NVAPI."
 
 #: po/../src/settingsmanager.cpp:279
 msgid "NVIDIA Smooth Motion"
-msgstr ""
+msgstr "NVIDIA Smooth Motion"
 
 #: po/../src/settingsmanager.cpp:280
 msgid ""
 "Turn on NVIDIA Smooth Motion frame generation. Needs a recent NVIDIA driver."
 msgstr ""
+"Включить генерацию кадров NVIDIA Smooth Motion. Требуется недавний драйвер "
+"NVIDIA."
 
 #: po/../src/storagemigrator.cpp:24
 msgid "The new folder can't be inside the old one."
-msgstr ""
+msgstr "Новая папка не может находиться внутри старой."
 
 #: po/../src/storagemigrator.cpp:28
 msgid "Could not move %1 to %2."
-msgstr ""
+msgstr "Не удалось переместить %1 в %2."
 
 #: po/../src/storagemigrator.cpp:34
 msgid "%1 already contains %2."
-msgstr ""
+msgstr "%1 уже содержит %2."
 
 #: po/../src/storagemigrator.cpp:38
 msgid "Could not move %1."
-msgstr ""
+msgstr "Не удалось переместить %1."
 
 #: po/../src/updatechecker.cpp:118
 msgid "unknown version"
-msgstr ""
+msgstr "неизвестная версия"
 
 #: po/../qml/AddAppDialog.qml:10
 msgid "Edit Game"
-msgstr ""
+msgstr "Редактировать игру"
 
 #: po/../qml/AddAppDialog.qml:10
 msgid "Add Game"
-msgstr ""
+msgstr "Добавить игру"
 
 #: po/../qml/AddAppDialog.qml:18
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:486
 #: po/../qml/AppGridView.qml:523 po/../qml/EnvPresetDialog.qml:129
 #: po/../qml/InstallGameDialog.qml:284 po/../qml/RunExeStandaloneDialog.qml:27
 #: po/../qml/SteamGridDBPickerDialog.qml:349 po/../qml/StorageMoveDialog.qml:87
 msgid "Cancel"
-msgstr ""
+msgstr "Отмена"
 
 #: po/../qml/AddAppDialog.qml:146
 msgid "Failed to start installer."
-msgstr ""
+msgstr "Не удалось запустить установщик."
 
 #: po/../qml/AddAppDialog.qml:247 po/../qml/InstallGameDialog.qml:149
 msgid "Name is required."
-msgstr ""
+msgstr "Необходимо указать имя."
 
 #: po/../qml/AddAppDialog.qml:251 po/../qml/RunExeStandaloneDialog.qml:46
 msgid "Executable path is required."
-msgstr ""
+msgstr "Необходимо указать путь к исполняемому файлу."
 
 #: po/../qml/AddAppDialog.qml:260
 msgid "Please select a platform."
-msgstr ""
+msgstr "Пожалуйста, выберите платформу."
 
 #: po/../qml/AddAppDialog.qml:264
 msgid "Invalid play time. Use the format H:MM:SS."
-msgstr ""
+msgstr "Некорректное время игры. Используйте формат Ч:ММ:СС."
 
 #: po/../qml/AddAppDialog.qml:356
 msgid "General"
-msgstr ""
+msgstr "Общие"
 
 #: po/../qml/AddAppDialog.qml:359
 msgid "Advanced"
-msgstr ""
+msgstr "Дополнительно"
 
 #: po/../qml/AddAppDialog.qml:385
 msgid "Runtime Options"
-msgstr ""
+msgstr "Параметры среды запуска"
 
 #: po/../qml/AddAppDialog.qml:392
 msgid "Proton Prefix (optional):"
-msgstr ""
+msgstr "Префикс Proton (необязательно):"
 
 #: po/../qml/AddAppDialog.qml:407
 msgid "Wine Prefix (WINEPREFIX):"
-msgstr ""
+msgstr "Префикс Wine (WINEPREFIX):"
 
 #: po/../qml/AddAppDialog.qml:422
 msgid "Global Env Vars:"
-msgstr ""
+msgstr "Глобальные переменные окружения:"
 
 #: po/../qml/AddAppDialog.qml:431
 msgid "Game"
-msgstr ""
+msgstr "Игра"
 
 #: po/../qml/AddAppDialog.qml:437
 msgid "ROM File:"
-msgstr ""
+msgstr "Файл ROM:"
 
 #: po/../qml/AddAppDialog.qml:437
 msgid "WAD File:"
-msgstr ""
+msgstr "WAD-файл:"
 
 #: po/../qml/AddAppDialog.qml:437
 msgid "Game Folder / Program / Image:"
-msgstr ""
+msgstr "Папка игры / Программа / Образ:"
 
 #: po/../qml/AddAppDialog.qml:437
 msgid "Executable / AppImage:"
-msgstr ""
+msgstr "Исполняемый файл / AppImage:"
 
 #: po/../qml/AddAppDialog.qml:437 po/../qml/RunExeDialog.qml:37
 msgid "Executable (.exe):"
-msgstr ""
+msgstr "Исполняемый файл (.exe):"
 
 #: po/../qml/AddAppDialog.qml:451
 msgid "Pick a game folder"
-msgstr ""
+msgstr "Выбрать папку игры"
 
 #: po/../qml/AddAppDialog.qml:460
 msgid "Please enter the game name before running an installer"
-msgstr ""
+msgstr "Введите имя игры перед запуском установщика"
 
 #: po/../qml/AddAppDialog.qml:462
 msgid "Installing..."
-msgstr ""
+msgstr "Установка..."
 
 #: po/../qml/AddAppDialog.qml:464
 msgid "Select Proton runtime first"
-msgstr ""
+msgstr "Сначала выберите среду Proton"
 
 #: po/../qml/AddAppDialog.qml:466
 msgid "Select a Proton version first"
-msgstr ""
+msgstr "Сначала выберите версию Proton"
 
 #: po/../qml/AddAppDialog.qml:467
 msgid "Run installer in prefix"
-msgstr ""
+msgstr "Запустить установщик в префиксе"
 
 #: po/../qml/AddAppDialog.qml:479
 msgid "Name:"
-msgstr ""
+msgstr "Имя:"
 
 #: po/../qml/AddAppDialog.qml:480 po/../qml/InstallGameDialog.qml:307
 msgid "My Game"
-msgstr ""
+msgstr "Моя игра"
 
 #: po/../qml/AddAppDialog.qml:486
 msgid "Steam App ID:"
-msgstr ""
+msgstr "ID приложения Steam:"
 
 #: po/../qml/AddAppDialog.qml:501
 msgid "Platform:"
-msgstr ""
+msgstr "Платформа:"
 
 #: po/../qml/AddAppDialog.qml:513
 msgid "Mods:"
-msgstr ""
+msgstr "Моды:"
 
 #: po/../qml/AddAppDialog.qml:527
 msgid "Remove mod"
-msgstr ""
+msgstr "Удалить мод"
 
 #: po/../qml/AddAppDialog.qml:534
 msgid "Add mod..."
-msgstr ""
+msgstr "Добавить мод..."
 
 #: po/../qml/AddAppDialog.qml:546
 msgid "Disc images:"
-msgstr ""
+msgstr "Образы дисков:"
 
 #: po/../qml/AddAppDialog.qml:560
 msgid "Remove image"
-msgstr ""
+msgstr "Удалить образ"
 
 #: po/../qml/AddAppDialog.qml:567
 msgid "Add disc image..."
-msgstr ""
+msgstr "Добавить образ диска..."
 
 #: po/../qml/AddAppDialog.qml:576
 msgid "Artwork"
-msgstr ""
+msgstr "Обложки"
 
 #: po/../qml/AddAppDialog.qml:581
 msgid "SteamGridDB ID:"
-msgstr ""
+msgstr "ID SteamGridDB:"
 
 #: po/../qml/AddAppDialog.qml:585
 msgid "optional"
-msgstr ""
+msgstr "необязательно"
 
 #: po/../qml/AddAppDialog.qml:594 po/../qml/AddAppDialog.qml:602
 #: po/../qml/AddAppDialog.qml:642 po/../qml/AddAppDialog.qml:715
 #: po/../qml/AddAppDialog.qml:743 po/../qml/AddAppDialog.qml:771
 msgid "Set SteamGridDB API key in Settings"
-msgstr ""
+msgstr "Укажите ключ API SteamGridDB в настройках"
 
 #: po/../qml/AddAppDialog.qml:594
 msgid "Search SteamGridDB to set the ID"
-msgstr ""
+msgstr "Найдите в SteamGridDB, чтобы задать ID"
 
 #: po/../qml/AddAppDialog.qml:602
 msgid "Auto-download all art from SteamGridDB"
-msgstr ""
+msgstr "Автоматически загружать все обложки из SteamGridDB"
 
 #: po/../qml/AddAppDialog.qml:629
 msgid "Icon (optional):"
-msgstr ""
+msgstr "Иконка (необязательно):"
 
 #: po/../qml/AddAppDialog.qml:642
 msgid "Download icon from SteamGridDB"
-msgstr ""
+msgstr "Загрузить иконку из SteamGridDB"
 
 #: po/../qml/AddAppDialog.qml:657
 msgid "Hide Grid / Hero / Logo Art"
-msgstr ""
+msgstr "Скрыть обложки Grid / Hero / Logo"
 
 #: po/../qml/AddAppDialog.qml:657
 msgid "Show Grid / Hero / Logo Art"
-msgstr ""
+msgstr "Показать обложки Grid / Hero / Logo"
 
 #: po/../qml/AddAppDialog.qml:666
 msgid "Refresh artwork"
-msgstr ""
+msgstr "Обновить обложки"
 
 #: po/../qml/AddAppDialog.qml:678
 msgid "Set a SteamGridDB ID first"
-msgstr ""
+msgstr "Сначала задайте ID SteamGridDB"
 
 #: po/../qml/AddAppDialog.qml:702
 msgid "Grid (optional):"
-msgstr ""
+msgstr "Grid (необязательно):"
 
 #: po/../qml/AddAppDialog.qml:715
 msgid "Download grid from SteamGridDB"
-msgstr ""
+msgstr "Загрузить grid из SteamGridDB"
 
 #: po/../qml/AddAppDialog.qml:730
 msgid "Hero (optional):"
-msgstr ""
+msgstr "Hero (необязательно):"
 
 #: po/../qml/AddAppDialog.qml:743
 msgid "Download hero from SteamGridDB"
-msgstr ""
+msgstr "Загрузить hero из SteamGridDB"
 
 #: po/../qml/AddAppDialog.qml:758
 msgid "Logo (optional):"
-msgstr ""
+msgstr "Логотип (необязательно):"
 
 #: po/../qml/AddAppDialog.qml:771
 msgid "Download logo from SteamGridDB"
-msgstr ""
+msgstr "Загрузить логотип из SteamGridDB"
 
 #: po/../qml/AddAppDialog.qml:794
 msgid "Advanced Options"
-msgstr ""
+msgstr "Дополнительные параметры"
 
 #: po/../qml/AddAppDialog.qml:800
 msgid "Proton Game ID (GAMEID):"
-msgstr ""
+msgstr "ID игры Proton (GAMEID):"
 
 #: po/../qml/AddAppDialog.qml:801
 msgid "optional, e.g. 0 for a non-Steam game"
-msgstr ""
+msgstr "необязательно, например 0 для игры вне Steam"
 
 #: po/../qml/AddAppDialog.qml:807
 msgid "Prefer SDL input for Proton (PROTON_PREFER_SDL)"
-msgstr ""
+msgstr "Предпочитать ввод SDL для Proton (PROTON_PREFER_SDL)"
 
 #: po/../qml/AddAppDialog.qml:813
 msgid "Join running container for this prefix (UMU_CONTAINER_NSENTER)"
-msgstr ""
+msgstr "Подключиться к работающему контейнеру этого префикса (UMU_CONTAINER_NSENTER)"
 
 #: po/../qml/AddAppDialog.qml:815
 msgid ""
@@ -426,115 +432,128 @@ msgid ""
 "running. Adds several seconds to launch when no container is running, so "
 "leave it off for normal games."
 msgstr ""
+"Запускает эту программу внутри уже работающего контейнера umu для этого "
+"префикса, а не в новом. Нужно для тренировщиков, менеджеров модов, чит-утилит "
+"и всего остального, что должно видеть или общаться с уже запущенной игрой. "
+"Добавляет несколько секунд к запуску, если контейнер не запущен, поэтому "
+"оставьте выключенным для обычных игр."
 
 #: po/../qml/AddAppDialog.qml:824
 msgid "GPU:"
-msgstr ""
+msgstr "GPU:"
 
 #: po/../qml/AddAppDialog.qml:826
 msgid ""
 "Which GPU this game runs on. \"Global setting\" follows the default GPU in "
 "Settings."
 msgstr ""
+"На каком GPU запускается эта игра. «Глобальная настройка» следует "
+"настройке GPU по умолчанию."
 
 #: po/../qml/AddAppDialog.qml:833
 msgid "Enable MangoHud overlay"
-msgstr ""
+msgstr "Включить оверлей MangoHud"
 
 #: po/../qml/AddAppDialog.qml:839
 msgid "Enable GameMode (gamemoderun)"
-msgstr ""
+msgstr "Включить GameMode (gamemoderun)"
 
 #: po/../qml/AddAppDialog.qml:845
 msgid "Auto-enable HDR while running"
-msgstr ""
+msgstr "Автоматически включать HDR во время работы"
 
 #: po/../qml/AddAppDialog.qml:847
 msgid ""
 "Turns HDR on when launching. Steam runs the game itself, so Vermouth can't "
 "tell when it closes to turn HDR back off."
 msgstr ""
+"Включает HDR при запуске. Игру сам запускает Steam, поэтому Vermouth не "
+"может узнать, когда она закроется, чтобы выключить HDR."
 
 #: po/../qml/AddAppDialog.qml:847
 msgid "Turns HDR on when the game launches and off again when it closes."
-msgstr ""
+msgstr "Включает HDR при запуске игры и выключает, когда игра закрывается."
 
 #: po/../qml/AddAppDialog.qml:856
 msgid "Play Time (H:MM:SS):"
-msgstr ""
+msgstr "Время игры (Ч:ММ:СС):"
 
 #: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:133
 #: po/../qml/RommView.qml:189
 msgid "Launch"
-msgstr ""
+msgstr "Запустить"
 
 #: po/../qml/AddAppDialog.qml:871 po/../qml/RunExeStandaloneDialog.qml:125
 msgid "Launch Options (optional):"
-msgstr ""
+msgstr "Параметры запуска (необязательно):"
 
 #: po/../qml/AddAppDialog.qml:872
 msgid "e.g. mangohud %command%"
-msgstr ""
+msgstr "например, mangohud %command%"
 
 #: po/../qml/AddAppDialog.qml:879
 msgid ""
 "Using the global launch options for this runtime (shown above). Type your "
 "own to override them."
 msgstr ""
+"Используются глобальные параметры запуска для этой среды (показаны выше). "
+"Введите свои, чтобы переопределить их."
 
 #: po/../qml/AddAppDialog.qml:879
 msgid "Overrides the global launch options: %1"
-msgstr ""
+msgstr "Переопределяет глобальные параметры запуска: %1"
 
 #: po/../qml/AddAppDialog.qml:889
 msgid "Working Directory:"
-msgstr ""
+msgstr "Рабочая директория:"
 
 #: po/../qml/AddAppDialog.qml:896
 msgid "Defaults to the executable's folder"
-msgstr ""
+msgstr "По умолчанию — папка исполняемого файла"
 
 #: po/../qml/AddAppDialog.qml:906
 msgid "Write output to log file"
-msgstr ""
+msgstr "Записывать вывод в файл журнала"
 
 #: po/../qml/AddAppDialog.qml:912
 msgid "Environment Variables"
-msgstr ""
+msgstr "Переменные окружения"
 
 #: po/../qml/AddAppDialog.qml:917 po/../qml/SettingsDialog.qml:680
 msgid "Variables:"
-msgstr ""
+msgstr "Переменные:"
 
 #: po/../qml/AddAppDialog.qml:929 po/../qml/EnvPresetDialog.qml:242
 #: po/../qml/SettingsDialog.qml:688
 msgid "KEY"
-msgstr ""
+msgstr "КЛЮЧ"
 
 #: po/../qml/AddAppDialog.qml:938 po/../qml/EnvPresetDialog.qml:251
 #: po/../qml/SettingsDialog.qml:697
 msgid "value"
-msgstr ""
+msgstr "значение"
 
 #: po/../qml/AddAppDialog.qml:945 po/../qml/EnvPresetDialog.qml:258
 msgid "Remove variable"
-msgstr ""
+msgstr "Удалить переменную"
 
 #: po/../qml/AddAppDialog.qml:954 po/../qml/EnvPresetDialog.qml:265
 #: po/../qml/SettingsDialog.qml:711
 msgid "Add Variable"
-msgstr ""
+msgstr "Добавить переменную"
 
 #: po/../qml/AddAppDialog.qml:974 po/../qml/RunExeDialog.qml:53
 #: po/../qml/RunExeStandaloneDialog.qml:133
 msgid "Select Executable"
-msgstr ""
+msgstr "Выбрать исполняемый файл"
 
 #: po/../qml/AddAppDialog.qml:976 po/../qml/RunExeStandaloneDialog.qml:135
 msgid ""
 "Binaries, scripts & AppImages (*.sh *.py *.pl *.rb *.run *.bash *.zsh "
 "*.AppImage *.appimage *.desktop)"
 msgstr ""
+"Бинарники, скрипты и AppImages (*.sh *.py *.pl *.rb *.run *.bash *.zsh "
+"*.AppImage *.appimage *.desktop)"
 
 #: po/../qml/AddAppDialog.qml:976 po/../qml/AddAppDialog.qml:997
 #: po/../qml/AddAppDialog.qml:1014 po/../qml/AddAppDialog.qml:1043
@@ -547,48 +566,48 @@ msgstr ""
 #: po/../qml/SettingsDialog.qml:971 po/../qml/SettingsDialog.qml:987
 #: po/../qml/SettingsDialog.qml:996
 msgid "All files (*)"
-msgstr ""
+msgstr "Все файлы (*)"
 
 #: po/../qml/AddAppDialog.qml:976
 msgid "WAD files (*.wad)"
-msgstr ""
+msgstr "WAD-файлы (*.wad)"
 
 #: po/../qml/AddAppDialog.qml:976
 msgid "DOS games (*.conf *.exe *.com *.bat *.iso *.cue *.img *.ima)"
-msgstr ""
+msgstr "DOS-игры (*.conf *.exe *.com *.bat *.iso *.cue *.img *.ima)"
 
 #: po/../qml/AddAppDialog.qml:976 po/../qml/AddAppDialog.qml:1043
 #: po/../qml/RunExeDialog.qml:55 po/../qml/RunExeStandaloneDialog.qml:135
 msgid "Executables (*.exe)"
-msgstr ""
+msgstr "Исполняемые файлы (*.exe)"
 
 #: po/../qml/AddAppDialog.qml:985
 msgid "Select game folder"
-msgstr ""
+msgstr "Выбрать папку игры"
 
 #: po/../qml/AddAppDialog.qml:995
 msgid "Select mod (WAD or PK3)"
-msgstr ""
+msgstr "Выбрать мод (WAD или PK3)"
 
 #: po/../qml/AddAppDialog.qml:997
 msgid "WAD & PK3 files (*.wad *.pk3)"
-msgstr ""
+msgstr "WAD и PK3 файлы (*.wad *.pk3)"
 
 #: po/../qml/AddAppDialog.qml:1012
 msgid "Select disc image"
-msgstr ""
+msgstr "Выбрать образ диска"
 
 #: po/../qml/AddAppDialog.qml:1014
 msgid "Disc images (*.iso *.cue *.img *.ima)"
-msgstr ""
+msgstr "Образы дисков (*.iso *.cue *.img *.ima)"
 
 #: po/../qml/AddAppDialog.qml:1041
 msgid "Select installer (exe)"
-msgstr ""
+msgstr "Выбрать установщик (exe)"
 
 #: po/../qml/AddAppDialog.qml:1056
 msgid "Select ROM"
-msgstr ""
+msgstr "Выбрать ROM"
 
 #: po/../qml/AddAppDialog.qml:1058
 msgid ""
@@ -596,299 +615,306 @@ msgid ""
 "*.n64 *.z64 *.v64 *.md *.smd *.gen *.sms *.gg *.pce *.a26 *.a52 *.a78 *.ws "
 "*.wsc *.ngp *.ngc *.col *.msx *.sg *.sc *.mf *.vec *.ti *.exe)"
 msgstr ""
+"ROM-файлы (*.rom *.bin *.iso *.smc *.sfc *.nes *.gba *.gbc *.gb *.nds *.3ds "
+"*.n64 *.z64 *.v64 *.md *.smd *.gen *.sms *.gg *.pce *.a26 *.a52 *.a78 *.ws "
+"*.wsc *.ngp *.ngc *.col *.msx *.sg *.sc *.mf *.vec *.ti *.exe)"
 
 #: po/../qml/AddAppDialog.qml:1071
 msgid "Select Icon"
-msgstr ""
+msgstr "Выбрать иконку"
 
 #: po/../qml/AddAppDialog.qml:1073
 msgid "Images (*.png *.svg *.ico *.jpg)"
-msgstr ""
+msgstr "Изображения (*.png *.svg *.ico *.jpg)"
 
 #: po/../qml/AddAppDialog.qml:1079
 msgid "Select Working Directory"
-msgstr ""
+msgstr "Выбрать рабочую директорию"
 
 #: po/../qml/AddAppDialog.qml:1086
 msgid "Select Proton Prefix Folder"
-msgstr ""
+msgstr "Выбрать папку префикса Proton"
 
 #: po/../qml/AddAppDialog.qml:1093
 msgid "Select Wine Prefix Folder"
-msgstr ""
+msgstr "Выбрать папку префикса Wine"
 
 #: po/../qml/AddAppDialog.qml:1100
 msgid "Select Grid Image"
-msgstr ""
+msgstr "Выбрать изображение Grid"
 
 #: po/../qml/AddAppDialog.qml:1102 po/../qml/AddAppDialog.qml:1110
 #: po/../qml/AddAppDialog.qml:1118
 msgid "Images (*.png *.jpg *.jpeg *.webp)"
-msgstr ""
+msgstr "Изображения (*.png *.jpg *.jpeg *.webp)"
 
 #: po/../qml/AddAppDialog.qml:1108
 msgid "Select Hero Image"
-msgstr ""
+msgstr "Выбрать изображение Hero"
 
 #: po/../qml/AddAppDialog.qml:1116
 msgid "Select Logo Image"
-msgstr ""
+msgstr "Выбрать изображение логотипа"
 
 #: po/../qml/AddAppDialog.qml:1153
 msgid "Art downloaded!"
-msgstr ""
+msgstr "Обложка загружена!"
 
 #: po/../qml/AppGridView.qml:133
 msgid "Stop"
-msgstr ""
+msgstr "Стоп"
 
 #: po/../qml/AppGridView.qml:148
 msgid "View in Steam"
-msgstr ""
+msgstr "Посмотреть в Steam"
 
 #: po/../qml/AppGridView.qml:155 po/../qml/RommView.qml:219
 msgid "Change Core…"
-msgstr ""
+msgstr "Сменить ядро…"
 
 #: po/../qml/AppGridView.qml:169 po/../qml/RommView.qml:236
 msgid "Copy Launch Command"
-msgstr ""
+msgstr "Скопировать команду запуска"
 
 #: po/../qml/AppGridView.qml:188
 msgid "Launch with logging"
-msgstr ""
+msgstr "Запустить с журналом"
 
 #: po/../qml/AppGridView.qml:202
 msgid "Run another EXE in this prefix"
-msgstr ""
+msgstr "Запустить другой EXE в этом префиксе"
 
 #: po/../qml/AppGridView.qml:214
 msgid "Create shortcut"
-msgstr ""
+msgstr "Создать ярлык"
 
 #: po/../qml/AppGridView.qml:218
 msgid "Create start menu entry"
-msgstr ""
+msgstr "Создать пункт в меню «Пуск»"
 
 #: po/../qml/AppGridView.qml:226
 msgid "Create desktop shortcut"
-msgstr ""
+msgstr "Создать ярлык на рабочем столе"
 
 #: po/../qml/AppGridView.qml:234
 msgid "Create Steam shortcut"
-msgstr ""
+msgstr "Создать ярлык Steam"
 
 #: po/../qml/AppGridView.qml:247
 msgid "&Wine Utilities"
-msgstr ""
+msgstr "Утилиты &Wine"
 
 #: po/../qml/AppGridView.qml:251
 msgid "Run Winecfg"
-msgstr ""
+msgstr "Запустить Winecfg"
 
 #: po/../qml/AppGridView.qml:259
 msgid "Run Regedit"
-msgstr ""
+msgstr "Запустить Regedit"
 
 #: po/../qml/AppGridView.qml:267
 msgid "Run Winetricks"
-msgstr ""
+msgstr "Запустить Winetricks"
 
 #: po/../qml/AppGridView.qml:281
 msgid "Folders"
-msgstr ""
+msgstr "Папки"
 
 #: po/../qml/AppGridView.qml:287
 msgid "Open install folder"
-msgstr ""
+msgstr "Открыть папку установки"
 
 #: po/../qml/AppGridView.qml:297 po/../qml/RommView.qml:231
 msgid "Open log folder"
-msgstr ""
+msgstr "Открыть папку журнала"
 
 #: po/../qml/AppGridView.qml:304
 msgid "Open prefix folder"
-msgstr ""
+msgstr "Открыть папку префикса"
 
 #: po/../qml/AppGridView.qml:316
 msgid "Unhide"
-msgstr ""
+msgstr "Показать"
 
 #: po/../qml/AppGridView.qml:316 po/../qml/Main.qml:459 po/../qml/Main.qml:774
 msgid "Hide"
-msgstr ""
+msgstr "Скрыть"
 
 #: po/../qml/AppGridView.qml:323
 msgid "Edit"
-msgstr ""
+msgstr "Изменить"
 
 #: po/../qml/AppGridView.qml:328
 msgid "Duplicate"
-msgstr ""
+msgstr "Дублировать"
 
 #: po/../qml/AppGridView.qml:330
 msgid "%1 (copy)"
-msgstr ""
+msgstr "%1 (копия)"
 
 #: po/../qml/AppGridView.qml:333 po/../qml/AppGridView.qml:475
 msgid "Delete"
-msgstr ""
+msgstr "Удалить"
 
 #: po/../qml/AppGridView.qml:422
 msgid "Click again to stop"
-msgstr ""
+msgstr "Кликните ещё раз, чтобы остановить"
 
 #: po/../qml/AppGridView.qml:422
 msgid "Running"
-msgstr ""
+msgstr "Запущено"
 
 #: po/../qml/AppGridView.qml:437
 msgid "Delete app and prefix?"
-msgstr ""
+msgstr "Удалить приложение и префикс?"
 
 #: po/../qml/AppGridView.qml:450
 msgid ""
 "This permanently deletes the app and its prefix folder. This cannot be "
 "undone."
 msgstr ""
+"Это безвозвратно удалит приложение и папку его префикса. Это действие "
+"нельзя отменить."
 
 #: po/../qml/AppGridView.qml:461
 msgid "Type DELETE to confirm."
-msgstr ""
+msgstr "Введите DELETE для подтверждения."
 
 #: po/../qml/AppGridView.qml:466
 msgid "DELETE"
-msgstr ""
+msgstr "DELETE"
 
 #: po/../qml/AppGridView.qml:497
 msgid "Delete app?"
-msgstr ""
+msgstr "Удалить приложение?"
 
 #: po/../qml/AppGridView.qml:498
 msgid "Choose what to delete."
-msgstr ""
+msgstr "Выберите, что удалить."
 
 #: po/../qml/AppGridView.qml:503
 msgid "Delete App"
-msgstr ""
+msgstr "Удалить приложение"
 
 #: po/../qml/AppGridView.qml:513
 msgid "Delete App and Prefix"
-msgstr ""
+msgstr "Удалить приложение и префикс"
 
 #: po/../qml/AppGridView.qml:534
 msgid "Delete the app?"
-msgstr ""
+msgstr "Удалить приложение?"
 
 #: po/../qml/AppGridView.qml:535
 msgid "This will delete the app from the library."
-msgstr ""
+msgstr "Приложение будет удалено из библиотеки."
 
 #: po/../qml/AppGridView.qml:535
 msgid "This will delete the app but preserve the prefix folder."
-msgstr ""
+msgstr "Приложение будет удалено, но папка префикса сохранится."
 
 #: po/../qml/AppGridView.qml:546
 msgid "Winetricks not found"
-msgstr ""
+msgstr "Winetricks не найден"
 
 #: po/../qml/AppGridView.qml:547
 msgid ""
 "Winetricks is not installed on your system. Please install it using your "
 "package manager."
 msgstr ""
+"Winetricks не установлен на вашей системе. Установите его через "
+"пакетный менеджер."
 
 #: po/../qml/AppGridView.qml:555
 msgid "No apps or games found"
-msgstr ""
+msgstr "Приложения и игры не найдены"
 
 #: po/../qml/AppGridView.qml:555
 msgid "No apps or games added yet"
-msgstr ""
+msgstr "Приложения и игры ещё не добавлены"
 
 #: po/../qml/AppGridView.qml:556
 msgid "Try a different search term or filter"
-msgstr ""
+msgstr "Попробуйте другой поисковый запрос или фильтр"
 
 #: po/../qml/AppGridView.qml:556
 msgid "Click \"Add App/Game\" to get started"
-msgstr ""
+msgstr "Нажмите «Добавить приложение/игру», чтобы начать"
 
 #: po/../qml/CorePickerDialog.qml:25
 msgid "Select core for \"%1\""
-msgstr ""
+msgstr "Выбрать ядро для «%1»"
 
 #: po/../qml/CorePickerDialog.qml:25 po/../qml/CorePickerDialog.qml:110
 msgid "Select RetroArch Core"
-msgstr ""
+msgstr "Выбрать ядро RetroArch"
 
 #: po/../qml/CorePickerDialog.qml:26
 msgid "Platform: %1"
-msgstr ""
+msgstr "Платформа: %1"
 
 #: po/../qml/CorePickerDialog.qml:85
 msgid "No cores found automatically for this platform."
-msgstr ""
+msgstr "Ядра для этой платформы не найдены автоматически."
 
 #: po/../qml/CorePickerDialog.qml:89
 msgid "Or use a custom core:"
-msgstr ""
+msgstr "Или используйте собственное ядро:"
 
 #: po/../qml/CorePickerDialog.qml:89
 msgid "Browse for a core file:"
-msgstr ""
+msgstr "Выбрать файл ядра:"
 
 #: po/../qml/CorePickerDialog.qml:98
 msgid "Path to .so core file"
-msgstr ""
+msgstr "Путь к файлу ядра .so"
 
 #: po/../qml/CorePickerDialog.qml:111
 msgid "RetroArch cores (*.so)"
-msgstr ""
+msgstr "Ядра RetroArch (*.so)"
 
 #: po/../qml/EnvPresetButton.qml:10
 msgid "Add Preset"
-msgstr ""
+msgstr "Добавить пресет"
 
 #: po/../qml/EnvPresetDialog.qml:13
 msgid "Environment Variable Presets"
-msgstr ""
+msgstr "Пресеты переменных окружения"
 
 #: po/../qml/EnvPresetDialog.qml:111
 msgid "Add to Variables"
-msgstr ""
+msgstr "Добавить в переменные"
 
 #: po/../qml/EnvPresetDialog.qml:121 po/../qml/Main.qml:704
 msgid "Save"
-msgstr ""
+msgstr "Сохранить"
 
 #: po/../qml/EnvPresetDialog.qml:159
 msgid "(unnamed)"
-msgstr ""
+msgstr "(без имени)"
 
 #: po/../qml/EnvPresetDialog.qml:171
 msgid "New"
-msgstr ""
+msgstr "Новый"
 
 #: po/../qml/EnvPresetDialog.qml:176
 msgid "New preset"
-msgstr ""
+msgstr "Новый пресет"
 
 #: po/../qml/EnvPresetDialog.qml:186
 msgid "Remove preset"
-msgstr ""
+msgstr "Удалить пресет"
 
 #: po/../qml/EnvPresetDialog.qml:198
 msgid "Restore default presets"
-msgstr ""
+msgstr "Восстановить пресеты по умолчанию"
 
 #: po/../qml/EnvPresetDialog.qml:213
 msgid "Preset name"
-msgstr ""
+msgstr "Имя пресета"
 
 #: po/../qml/EnvPresetDialog.qml:219
 msgid "Description"
-msgstr ""
+msgstr "Описание"
 
 #: po/../qml/FlatpakHostHint.qml:17
 msgid ""
@@ -897,235 +923,246 @@ msgid ""
 "talk to the host and restart it - otherwise feel free to ignore this. To "
 "enable, run:"
 msgstr ""
+"Необязательно: поддержка HDR и RetroArch при запуске как Flatpak требует "
+"доступа к хосту. Если хотите их использовать, вы можете выдать Vermouth "
+"право взаимодействия с хостом и перезапустить его — в противном случае "
+"просто проигнорируйте это. Для включения выполните:"
 
 #: po/../qml/FlatpakHostHint.qml:33
 msgid "Copy command"
-msgstr ""
+msgstr "Скопировать команду"
 
 #: po/../qml/GogImportDialog.qml:10 po/../qml/Main.qml:414
 msgid "Import GOG games"
-msgstr ""
+msgstr "Импорт игр GOG"
 
 #: po/../qml/GogImportDialog.qml:24 po/../qml/SteamImportDialog.qml:16
 msgid "Import Selected"
-msgstr ""
+msgstr "Импортировать выбранные"
 
 #: po/../qml/GogImportDialog.qml:30 po/../qml/SteamGridDBPickerDialog.qml:357
 #: po/../qml/SteamImportDialog.qml:22
 msgid "Close"
-msgstr ""
+msgstr "Закрыть"
 
 #: po/../qml/GogImportDialog.qml:104 po/../qml/SteamImportDialog.qml:91
 msgid "Downloading artwork…"
-msgstr ""
+msgstr "Загрузка обложек…"
 
 #: po/../qml/GogImportDialog.qml:118 po/../qml/SteamImportDialog.qml:105
 msgid "Downloading artwork for %1…"
-msgstr ""
+msgstr "Загрузка обложек для %1…"
 
 #: po/../qml/GogImportDialog.qml:140
 msgid ""
 "Select a folder containing your installed GOG games - either a single game "
 "directory or a parent folder with multiple games."
 msgstr ""
+"Выберите папку с установленными играми GOG — папку с одной игрой или "
+"родительскую папку с несколькими играми."
 
 #: po/../qml/GogImportDialog.qml:151
 msgid "GOG games folder..."
-msgstr ""
+msgstr "Папка с играми GOG..."
 
 #: po/../qml/GogImportDialog.qml:170
 msgid "Search GOG games…"
-msgstr ""
+msgstr "Поиск игр GOG…"
 
 #: po/../qml/GogImportDialog.qml:177 po/../qml/SteamImportDialog.qml:132
 msgid "Scanning…"
-msgstr ""
+msgstr "Сканирование…"
 
 #: po/../qml/GogImportDialog.qml:177 po/../qml/SteamImportDialog.qml:132
 msgid "%1 game selected"
 msgid_plural "%1 games selected"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Выбрана 1 игра"
+msgstr[1] "Выбраны %1 игры"
+msgstr[2] "Выбрано %1 игр"
 
 #: po/../qml/GogImportDialog.qml:177 po/../qml/SteamImportDialog.qml:132
 msgid "%1 game found"
 msgid_plural "%1 games found"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Найдена 1 игра"
+msgstr[1] "Найдены %1 игры"
+msgstr[2] "Найдено %1 игр"
 
 #: po/../qml/GogImportDialog.qml:185 po/../qml/SteamImportDialog.qml:140
 msgid "Select All"
-msgstr ""
+msgstr "Выбрать все"
 
 #: po/../qml/GogImportDialog.qml:196 po/../qml/SteamImportDialog.qml:151
 msgid "Deselect All"
-msgstr ""
+msgstr "Снять выделение со всех"
 
 #: po/../qml/GogImportDialog.qml:260
 msgid "Imported"
-msgstr ""
+msgstr "Импортировано"
 
 #: po/../qml/GogImportDialog.qml:260 po/../qml/GogView.qml:365
 #: po/../qml/Main.qml:605
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: po/../qml/GogImportDialog.qml:260 po/../qml/GogView.qml:370
 #: po/../qml/Main.qml:609
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #: po/../qml/GogImportDialog.qml:285
 msgid "Select GOG Games Folder"
-msgstr ""
+msgstr "Выбрать папку с играми GOG"
 
 #: po/../qml/GogView.qml:70
 msgid "A download or install is already in progress"
-msgstr ""
+msgstr "Загрузка или установка уже выполняется"
 
 #: po/../qml/GogView.qml:117
 msgid "No Wine version found. Add one in Settings first."
-msgstr ""
+msgstr "ВЕРСИЯ Wine не найдена. Сначала добавьте её в настройках."
 
 #: po/../qml/GogView.qml:131
 msgid "No Proton version found. Download GE Proton in Settings first."
-msgstr ""
+msgstr "ВЕРСИЯ Proton не найдена. Сначала скачайте GE Proton в настройках."
 
 #: po/../qml/GogView.qml:153 po/../qml/GogView.qml:176
 msgid "GOG error: %1"
-msgstr ""
+msgstr "Ошибка GOG: %1"
 
 #: po/../qml/GogView.qml:167
 msgid "GOG login failed: %1"
-msgstr ""
+msgstr "Ошибка входа в GOG: %1"
 
 #: po/../qml/GogView.qml:183
 msgid "No installer available for this game"
-msgstr ""
+msgstr "Установщик для этой игры недоступен"
 
 #: po/../qml/GogView.qml:199
 msgid "Download produced no installer file"
-msgstr ""
+msgstr "Загрузка не дала файл установщика"
 
 #: po/../qml/GogView.qml:223
 msgid "Download error: %1 (you can retry to resume)"
-msgstr ""
+msgstr "Ошибка загрузки: %1 (можно повторить, чтобы продолжить)"
 
 #: po/../qml/GogView.qml:242
 msgid "%1 was not installed."
-msgstr ""
+msgstr "%1 не была установлена."
 
 #: po/../qml/GogView.qml:276 po/../qml/Main.qml:942
 msgid "%1 installed"
-msgstr ""
+msgstr "%1 установлено"
 
 #: po/../qml/GogView.qml:289
 msgid "Install error: %1"
-msgstr ""
+msgstr "Ошибка установки: %1"
 
 #: po/../qml/GogView.qml:307
 msgid "Log in to your GOG account to see your library"
-msgstr ""
+msgstr "Войдите в аккаунт GOG, чтобы увидеть библиотеку"
 
 #: po/../qml/GogView.qml:310 po/../qml/GogView.qml:581
 msgid "Log in to GOG"
-msgstr ""
+msgstr "Войти в GOG"
 
 #: po/../qml/GogView.qml:318
 msgid "No games match your search"
-msgstr ""
+msgstr "Игры не найдены по запросу"
 
 #: po/../qml/GogView.qml:318
 msgid "No games in your GOG library"
-msgstr ""
+msgstr "В вашей библиотеке GOG нет игр"
 
 #: po/../qml/GogView.qml:436
 msgid "Installed — double-click to play"
-msgstr ""
+msgstr "Установлено — двойной щелчок для запуска"
 
 #: po/../qml/GogView.qml:446
 msgid "Play"
-msgstr ""
+msgstr "Играть"
 
 #: po/../qml/GogView.qml:446 po/../qml/InstallGameDialog.qml:278
 #: po/../qml/Main.qml:982
 msgid "Install"
-msgstr ""
+msgstr "Установить"
 
 #: po/../qml/GogView.qml:455
 msgid "Custom install…"
-msgstr ""
+msgstr "Установка вручную…"
 
 #: po/../qml/GogView.qml:463
 msgid "Cancel download"
-msgstr ""
+msgstr "Отменить загрузку"
 
 #: po/../qml/GogView.qml:502
 #, javascript-format
 msgid "Downloading %1%"
-msgstr ""
+msgstr "Загрузка %1%"
 
 #: po/../qml/GogView.qml:504 po/../qml/InstallGameDialog.qml:278
 msgid "Installing…"
-msgstr ""
+msgstr "Установка…"
 
 #: po/../qml/GogView.qml:505
 msgid "Preparing…"
-msgstr ""
+msgstr "Подготовка…"
 
 #: po/../qml/GogView.qml:517
 msgid "Manual installation"
-msgstr ""
+msgstr "Ручная установка"
 
 #: po/../qml/GogView.qml:518
 msgid ""
 "%1 will open its installer. Keep the default location (C:\\GOG Games) or use "
 "C:\\game so it can be imported automatically."
 msgstr ""
+"Программа %1 откроет свой установщик. Оставьте расположение по умолчанию "
+"(C:\\GOG Games) или используйте C:\\game, чтобы игру можно было импортировать "
+"автоматически."
 
 #: po/../qml/GogView.qml:526
 msgid "Wine required"
-msgstr ""
+msgstr "Требуется Wine"
 
 #: po/../qml/GogView.qml:536
 msgid ""
 "Installing GOG games needs Wine, but none was found. Download a build to "
 "continue, then start the installation again."
 msgstr ""
+"Для установки игр GOG нужен Wine, но он не найден. Скачайте сборку, чтобы "
+"продолжить, затем запустите установку снова."
 
 #: po/../qml/GogView.qml:540
 msgid "Download Wine (Wow64)"
-msgstr ""
+msgstr "Скачать Wine (Wow64)"
 
 #: po/../qml/GogView.qml:547
 msgid "Download Wine (regular)"
-msgstr ""
+msgstr "Скачать Wine (обычную)"
 
 #: po/../qml/GogView.qml:574
 msgid "Wine downloaded - start the installation again."
-msgstr ""
+msgstr "Wine загружен — запустите установку снова."
 
 #: po/../qml/GogView.qml:585
 msgid "Log in"
-msgstr ""
+msgstr "Войти"
 
 #: po/../qml/GogView.qml:597
 msgid "Open GOG login page"
-msgstr ""
+msgstr "Открыть страницу входа в GOG"
 
 #: po/../qml/GogView.qml:605
 msgid "or if it doesn't open:"
-msgstr ""
+msgstr "или, если она не откроется:"
 
 #: po/../qml/GogView.qml:613
 msgid "Copy login URL to clipboard"
-msgstr ""
+msgstr "Скопировать URL входа в буфер обмена"
 
 #: po/../qml/GogView.qml:617
 msgid "Login URL copied to clipboard"
-msgstr ""
+msgstr "URL входа скопирован в буфер обмена"
 
 #: po/../qml/GogView.qml:626
 msgid ""
@@ -1133,67 +1170,70 @@ msgid ""
 "2. After signing in you'll land on a blank page.\n"
 "3. Copy that page's full address from the browser and paste it below."
 msgstr ""
+"1. Нажмите кнопку выше и войдите в GOG.\n"
+"2. После входа вы окажетесь на пустой странице.\n"
+"3. Скопируйте полный адрес этой страницы из браузера и вставьте его ниже."
 
 #: po/../qml/GogView.qml:631
 msgid "Paste the redirect URL here…"
-msgstr ""
+msgstr "Вставьте URL перенаправления здесь…"
 
 #: po/../qml/GpuPicker.qml:25
 msgid "Global setting"
-msgstr ""
+msgstr "Глобальная настройка"
 
 #: po/../qml/GpuPicker.qml:29 po/../qml/GpuPicker.qml:34
 msgid "System default"
-msgstr ""
+msgstr "Системное значение по умолчанию"
 
 #: po/../qml/GpuPicker.qml:49
 msgid "%1 (not detected)"
-msgstr ""
+msgstr "%1 (не определено)"
 
 #: po/../qml/InstallGameDialog.qml:9 po/../qml/Main.qml:396
 #: po/../qml/WelcomeScreen.qml:232
 msgid "Install a Game"
-msgstr ""
+msgstr "Установка игры"
 
 #: po/../qml/InstallGameDialog.qml:32
 msgid "None - choose an installer exe"
-msgstr ""
+msgstr "Нет — выберите exe-установщик"
 
 #: po/../qml/InstallGameDialog.qml:154
 msgid "Set your default runtime (Proton or Wine) in Settings first."
-msgstr ""
+msgstr "Сначала задайте среду по умолчанию (Proton или Wine) в настройках."
 
 #: po/../qml/InstallGameDialog.qml:165
 msgid "Downloading %1…"
-msgstr ""
+msgstr "Загрузка %1…"
 
 #: po/../qml/InstallGameDialog.qml:206
 msgid "Installing in prefix…"
-msgstr ""
+msgstr "Установка в префикс…"
 
 #: po/../qml/InstallGameDialog.qml:212
 msgid "Failed to start the installer."
-msgstr ""
+msgstr "Не удалось запустить установщик."
 
 #: po/../qml/InstallGameDialog.qml:230 po/../qml/InstallGameDialog.qml:273
 msgid "Installer finished. Pick the installed executable."
-msgstr ""
+msgstr "Установщик завершён. Выберите установленный исполняемый файл."
 
 #: po/../qml/InstallGameDialog.qml:306
 msgid "Game name:"
-msgstr ""
+msgstr "Имя игры:"
 
 #: po/../qml/InstallGameDialog.qml:313
 msgid "Launcher:"
-msgstr ""
+msgstr "Лаунчер:"
 
 #: po/../qml/InstallGameDialog.qml:319
 msgid "Installer:"
-msgstr ""
+msgstr "Установщик:"
 
 #: po/../qml/InstallGameDialog.qml:327
 msgid "Choose now, or after pressing Install"
-msgstr ""
+msgstr "Выбрать сейчас или после нажатия «Установить»"
 
 #: po/../qml/InstallGameDialog.qml:342
 msgid ""
@@ -1201,550 +1241,558 @@ msgid ""
 "when it first opens after installing — otherwise the game won't be added "
 "correctly."
 msgstr ""
+"Используйте пути установки по умолчанию в настройках лаунчера и закройте "
+"лаунчер после первого запуска после установки — иначе игра не добавится "
+"корректно."
 
 #: po/../qml/InstallGameDialog.qml:349
 msgid "Prefix: %1"
-msgstr ""
+msgstr "Префикс: %1"
 
 #: po/../qml/InstallGameDialog.qml:377
 msgid "Select Installer Executable"
-msgstr ""
+msgstr "Выбрать установочный исполняемый файл"
 
 #: po/../qml/InstallGameDialog.qml:379 po/../qml/InstallGameDialog.qml:392
 msgid "Executables (*.exe *.msi)"
-msgstr ""
+msgstr "Исполняемые файлы (*.exe *.msi)"
 
 #: po/../qml/InstallGameDialog.qml:390
 msgid "Select the Installed Executable"
-msgstr ""
+msgstr "Выбрать установленный исполняемый файл"
 
 #: po/../qml/InstallGameDialog.qml:418
 msgid "Could not download the launcher: %1"
-msgstr ""
+msgstr "Не удалось загрузить лаунчер: %1"
 
 #: po/../qml/LogDialog.qml:8 po/../qml/Main.qml:468
 msgid "Game Logs"
-msgstr ""
+msgstr "Логи игр"
 
 #: po/../qml/LogDialog.qml:64
 msgid "No logged sessions yet"
-msgstr ""
+msgstr "Записанных сессий пока нет"
 
 #: po/../qml/LogDialog.qml:69
 msgid "Copy"
-msgstr ""
+msgstr "Копировать"
 
 #: po/../qml/LogDialog.qml:75
 msgid "Clear"
-msgstr ""
+msgstr "Очистить"
 
 #: po/../qml/LogDialog.qml:84
 msgid "Open folder"
-msgstr ""
+msgstr "Открыть папку"
 
 #: po/../qml/LogDialog.qml:100
 msgid "Launch a game with logging to see its output here."
-msgstr ""
+msgstr "Запустите игру с логированием, чтобы увидеть её вывод здесь."
 
 #: po/../qml/Main.qml:25
 msgid "Games"
-msgstr ""
+msgstr "Игры"
 
 #: po/../qml/Main.qml:33
 msgid "RomM Library"
-msgstr ""
+msgstr "Библиотека RomM"
 
 #: po/../qml/Main.qml:42
 msgid "GOG Library"
-msgstr ""
+msgstr "Библиотека GOG"
 
 #: po/../qml/Main.qml:51
 msgid "About Vermouth"
-msgstr ""
+msgstr "О Vermouth"
 
 #: po/../qml/Main.qml:59 po/../qml/SettingsDialog.qml:9
 msgid "Settings"
-msgstr ""
+msgstr "Настройки"
 
 #: po/../qml/Main.qml:67 po/../qml/WelcomeScreen.qml:8
 msgid "Welcome to Vermouth"
-msgstr ""
+msgstr "Добро пожаловать в Vermouth"
 
 #: po/../qml/Main.qml:234 po/../qml/Main.qml:810
 msgid "Icon view"
-msgstr ""
+msgstr "Вид: значки"
 
 #: po/../qml/Main.qml:241 po/../qml/Main.qml:821
 msgid "Cover art view"
-msgstr ""
+msgstr "Вид: обложки"
 
 #: po/../qml/Main.qml:248 po/../qml/Main.qml:832
 msgid "Hero art view"
-msgstr ""
+msgstr "Вид: баннеры"
 
 #: po/../qml/Main.qml:256 po/../qml/Main.qml:843
 msgid "Show names"
-msgstr ""
+msgstr "Показывать названия"
 
 #: po/../qml/Main.qml:263
 msgid "Show play time"
-msgstr ""
+msgstr "Показывать время игры"
 
 #: po/../qml/Main.qml:270
 msgid "Show runner icons"
-msgstr ""
+msgstr "Показывать иконки рантаймов"
 
 #: po/../qml/Main.qml:277
 msgid "Show scroll bar"
-msgstr ""
+msgstr "Показывать полосу прокрутки"
 
 #: po/../qml/Main.qml:314 po/../qml/Main.qml:852 po/../qml/Main.qml:858
 msgid "Sort By"
-msgstr ""
+msgstr "Сортировать по"
 
 #: po/../qml/Main.qml:317 po/../qml/Main.qml:861
 msgid "Name"
-msgstr ""
+msgstr "Название"
 
 #: po/../qml/Main.qml:323 po/../qml/Main.qml:867 po/../qml/RuntimePicker.qml:16
 msgid "Runtime"
-msgstr ""
+msgstr "Среда запуска"
 
 #: po/../qml/Main.qml:329 po/../qml/Main.qml:873
 msgid "Date Added"
-msgstr ""
+msgstr "Дата добавления"
 
 #: po/../qml/Main.qml:335 po/../qml/Main.qml:879
 msgid "Play Time"
-msgstr ""
+msgstr "Время игры"
 
 #: po/../qml/Main.qml:341 po/../qml/Main.qml:885
 msgid "Last Played"
-msgstr ""
+msgstr "Последний запуск"
 
 #: po/../qml/Main.qml:348 po/../qml/Main.qml:892
 msgid "A–Z"
-msgstr ""
+msgstr "А–Я"
 
 #: po/../qml/Main.qml:354 po/../qml/Main.qml:898
 msgid "Z–A"
-msgstr ""
+msgstr "Я–А"
 
 #: po/../qml/Main.qml:390 po/../qml/WelcomeScreen.qml:227
 msgid "Add a Game"
-msgstr ""
+msgstr "Добавить игру"
 
 #: po/../qml/Main.qml:402
 msgid "Run a Standalone EXE"
-msgstr ""
+msgstr "Запустить отдельный EXE"
 
 #: po/../qml/Main.qml:408 po/../qml/SteamImportDialog.qml:8
 #: po/../qml/WelcomeScreen.qml:237
 msgid "Import Steam games"
-msgstr ""
+msgstr "Импорт игр Steam"
 
 #: po/../qml/Main.qml:421 po/../qml/Main.qml:785
 msgid "Allow Sleep"
-msgstr ""
+msgstr "Разрешить сон"
 
 #: po/../qml/Main.qml:421 po/../qml/Main.qml:785
 msgid "Prevent Sleep"
-msgstr ""
+msgstr "Предотвращать сон"
 
 #: po/../qml/Main.qml:427 po/../qml/Main.qml:798
 msgid "Disable HDR"
-msgstr ""
+msgstr "Отключить HDR"
 
 #: po/../qml/Main.qml:427 po/../qml/Main.qml:798
 msgid "Enable HDR"
-msgstr ""
+msgstr "Включить HDR"
 
 #: po/../qml/Main.qml:435
 msgid "Lights On"
-msgstr ""
+msgstr "Свет вкл."
 
 #: po/../qml/Main.qml:435
 msgid "Lights Out"
-msgstr ""
+msgstr "Свет выкл."
 
 #: po/../qml/Main.qml:442
 msgid "Exit Big Picture"
-msgstr ""
+msgstr "Выйти из Big Picture"
 
 #: po/../qml/Main.qml:442
 msgid "Big Picture"
-msgstr ""
+msgstr "Big Picture"
 
 #: po/../qml/Main.qml:459 po/../qml/Main.qml:774
 msgid "Show Hidden"
-msgstr ""
+msgstr "Показывать скрытые"
 
 #: po/../qml/Main.qml:474
 msgid "&Settings"
-msgstr ""
+msgstr "&Настройки"
 
 #: po/../qml/Main.qml:485
 msgid "&About Vermouth"
-msgstr ""
+msgstr "О Vermouth (&A)"
 
 #: po/../qml/Main.qml:493
 msgid "Quit"
-msgstr ""
+msgstr "Выход"
 
 #: po/../qml/Main.qml:518
 msgid "Unpin sidebar"
-msgstr ""
+msgstr "Открепить боковую панель"
 
 #: po/../qml/Main.qml:518
 msgid "Pin sidebar"
-msgstr ""
+msgstr "Закрепить боковую панель"
 
 #: po/../qml/Main.qml:566 po/../qml/SteamGridDBPickerDialog.qml:336
 msgid "Back"
-msgstr ""
+msgstr "Назад"
 
 #: po/../qml/Main.qml:613
 msgid "Retro"
-msgstr ""
+msgstr "Retro"
 
 #: po/../qml/Main.qml:617
 msgid "DOSBox"
-msgstr ""
+msgstr "DOSBox"
 
 #: po/../qml/Main.qml:621
 msgid "UZDOOM"
-msgstr ""
+msgstr "UZDOOM"
 
 #: po/../qml/Main.qml:638
 msgid "All"
-msgstr ""
+msgstr "Все"
 
 #: po/../qml/Main.qml:679
 msgid "Select platform..."
-msgstr ""
+msgstr "Выбрать платформу..."
 
 #: po/../qml/Main.qml:708
 msgid "Settings saved"
-msgstr ""
+msgstr "Настройки сохранены"
 
 #: po/../qml/Main.qml:729
 msgid "Steam shortcut added for %1 - restart Steam to see it."
-msgstr ""
+msgstr "Ярлык Steam для %1 добавлен — перезапустите Steam, чтобы увидеть его."
 
 #: po/../qml/Main.qml:843
 msgid "Hide names"
-msgstr ""
+msgstr "Скрывать названия"
 
 #: po/../qml/Main.qml:969
 msgid "Open Executable"
-msgstr ""
+msgstr "Открыть исполняемый файл"
 
 #: po/../qml/Main.qml:974 po/../qml/RunExeStandaloneDialog.qml:9
 msgid "Run Standalone"
-msgstr ""
+msgstr "Запустить отдельно"
 
 #: po/../qml/Main.qml:991
 msgid "Add to Library"
-msgstr ""
+msgstr "Добавить в библиотеку"
 
 #: po/../qml/Main.qml:1003
 msgid "Run without prefix commands?"
-msgstr ""
+msgstr "Запустить без команд префикса?"
 
 #: po/../qml/Main.qml:1012
 msgid "Prefix not ready"
-msgstr ""
+msgstr "Префикс не готов"
 
 #: po/../qml/Main.qml:1013
 msgid ""
 "The prefix for \"%1\" has not been created yet. Please launch the game at "
 "least once first."
 msgstr ""
+"Префикс для «%1» ещё не создан. Сначала запустите игру хотя бы раз."
 
 #: po/../qml/Main.qml:1041
 msgid "%1 ROMs"
-msgstr ""
+msgstr "%1 ROM"
 
 #: po/../qml/Main.qml:1050
 msgid "%1 — %2 games"
-msgstr ""
+msgstr "%1 — %2 игр"
 
 #: po/../qml/Main.qml:1072
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: po/../qml/Main.qml:1265
 msgid "Error launching: %1"
-msgstr ""
+msgstr "Ошибка запуска: %1"
 
 #: po/../qml/Main.qml:1321
 msgid "Auto downloading: %1"
-msgstr ""
+msgstr "Автозагрузка: %1"
 
 #: po/../qml/RommView.qml:71
 msgid "A download is already in progress"
-msgstr ""
+msgstr "Загрузка уже выполняется"
 
 #: po/../qml/RommView.qml:91
 msgid "All Platforms"
-msgstr ""
+msgstr "Все платформы"
 
 #: po/../qml/RommView.qml:101
 msgid "RomM error: %1"
-msgstr ""
+msgstr "Ошибка RomM: %1"
 
 #: po/../qml/RommView.qml:128
 msgid "Download error: %1"
-msgstr ""
+msgstr "Ошибка загрузки: %1"
 
 #: po/../qml/RommView.qml:142
 msgid "No ROMs found"
-msgstr ""
+msgstr "ROM не найдены"
 
 #: po/../qml/RommView.qml:149
 msgid "Select a platform"
-msgstr ""
+msgstr "Выберите платформу"
 
 #: po/../qml/RommView.qml:156
 msgid "No platforms"
-msgstr ""
+msgstr "Платформ нет"
 
 #: po/../qml/RommView.qml:156
 msgid ""
 "Configure RomM\n"
 "in Settings"
 msgstr ""
+"Настройте RomM\n"
+"в Настройках"
 
 #: po/../qml/RommView.qml:197
 msgid "Launch with Log"
-msgstr ""
+msgstr "Запуск с логом"
 
 #: po/../qml/RommView.qml:206
 msgid "ROM cached locally"
-msgstr ""
+msgstr "ROM сохранён локально"
 
 #: po/../qml/RommView.qml:206
 msgid "Download ROM (%1 MB)"
-msgstr ""
+msgstr "Загрузить ROM (%1 МБ)"
 
 #: po/../qml/RommView.qml:246
 msgid "Launch command copied to clipboard"
-msgstr ""
+msgstr "Команда запуска скопирована в буфер обмена"
 
 #: po/../qml/RommView.qml:248
 msgid "RetroArch not found"
-msgstr ""
+msgstr "RetroArch не найден"
 
 #: po/../qml/RommView.qml:265
 msgid "Downloading %1"
-msgstr ""
+msgstr "Загрузка: %1"
 
 #: po/../qml/RommView.qml:265 po/../qml/SteamGridDBPickerDialog.qml:192
 msgid "Downloading…"
-msgstr ""
+msgstr "Загрузка…"
 
 #: po/../qml/RommView.qml:289
 msgid "Select file to download"
-msgstr ""
+msgstr "Выберите файл для загрузки"
 
 #: po/../qml/RunExeDialog.qml:9
 msgid "Run EXE in Prefix"
-msgstr ""
+msgstr "Запустить EXE в префиксе"
 
 #: po/../qml/RunExeDialog.qml:29
 msgid "Run an executable using the same prefix as \"%1\""
-msgstr ""
+msgstr "Запустить исполняемый файл с тем же префиксом, что и у «%1»"
 
 #: po/../qml/RunExeStandaloneDialog.qml:17
 msgid "Run"
-msgstr ""
+msgstr "Запустить"
 
 #: po/../qml/RunExeStandaloneDialog.qml:96
 msgid "Executable:"
-msgstr ""
+msgstr "Исполняемый файл:"
 
 #: po/../qml/RunExeStandaloneDialog.qml:120
 msgid "Options"
-msgstr ""
+msgstr "Параметры"
 
 #: po/../qml/RunExeStandaloneDialog.qml:126
 msgid "e.g ENV_VAR1=2"
-msgstr ""
+msgstr "например, ENV_VAR1=2"
 
 #: po/../qml/RuntimePicker.qml:41 po/../qml/SettingsDialog.qml:174
 #: po/../qml/WelcomeScreen.qml:146
 msgid "Default Runtime"
-msgstr ""
+msgstr "Среда запуска по умолчанию"
 
 #: po/../qml/RuntimePicker.qml:137
 msgid "Please select a Proton version."
-msgstr ""
+msgstr "Пожалуйста, выберите версию Proton."
 
 #: po/../qml/RuntimePicker.qml:140
 msgid "Please select a Wine version."
-msgstr ""
+msgstr "Пожалуйста, выберите версию Wine."
 
 #: po/../qml/RuntimePicker.qml:143
 msgid "Please select or download the UZDOOM AppImage."
-msgstr ""
+msgstr "Пожалуйста, выберите или скачайте AppImage UZDOOM."
 
 #: po/../qml/RuntimePicker.qml:146
 msgid "Please select or download DOSBox Staging."
-msgstr ""
+msgstr "Пожалуйста, выберите или скачайте DOSBox Staging."
 
 #: po/../qml/RuntimePicker.qml:149
 msgid "The default runtime is not fully configured in Settings."
-msgstr ""
+msgstr "Среда запуска по умолчанию не полностью настроена в Настройках."
 
 #: po/../qml/RuntimePicker.qml:297
 msgid "Runtime:"
-msgstr ""
+msgstr "Среда запуска:"
 
 #: po/../qml/RuntimePicker.qml:312
 msgid "Proton Version:"
-msgstr ""
+msgstr "Версия Proton:"
 
 #: po/../qml/RuntimePicker.qml:318 po/../qml/RuntimePicker.qml:320
 msgid ""
 "No Proton versions found. Download GE Proton to get started - no Steam or "
 "manual setup needed."
 msgstr ""
+"Версии Proton не найдены. Скачайте GE Proton, чтобы начать — не нужны "
+"Steam или ручная настройка."
 
 #: po/../qml/RuntimePicker.qml:329
 msgid "Open Vermouth Proton folder (%1)"
-msgstr ""
+msgstr "Открыть папку Proton Vermouth (%1)"
 
 #: po/../qml/RuntimePicker.qml:335
 msgid "Refresh Proton versions"
-msgstr ""
+msgstr "Обновить версии Proton"
 
 #: po/../qml/RuntimePicker.qml:343
 msgid "Download Proton build"
-msgstr ""
+msgstr "Скачать сборку Proton"
 
 #: po/../qml/RuntimePicker.qml:349
 msgid "Download latest GE Proton"
-msgstr ""
+msgstr "Скачать последнюю версию GE Proton"
 
 #: po/../qml/RuntimePicker.qml:354
 msgid "Download latest Proton-CachyOS"
-msgstr ""
+msgstr "Скачать последнюю версию Proton-CachyOS"
 
 #: po/../qml/RuntimePicker.qml:359
 msgid "Download latest Umu-Proton"
-msgstr ""
+msgstr "Скачать последнюю версию Umu-Proton"
 
 #: po/../qml/RuntimePicker.qml:364
 msgid "Download latest Proton-EM"
-msgstr ""
+msgstr "Скачать последнюю версию Proton-EM"
 
 #: po/../qml/RuntimePicker.qml:369
 msgid "Download latest DWProton"
-msgstr ""
+msgstr "Скачать последнюю версию DWProton"
 
 #: po/../qml/RuntimePicker.qml:374
 msgid "Download latest Proton-Wineland"
-msgstr ""
+msgstr "Скачать последнюю версию Proton-Wineland"
 
 #: po/../qml/RuntimePicker.qml:393
 msgid "Wine Version:"
-msgstr ""
+msgstr "Версия Wine:"
 
 #: po/../qml/RuntimePicker.qml:399 po/../qml/RuntimePicker.qml:401
 msgid "No Wine versions found. Download a build to get started."
-msgstr ""
+msgstr "Версии Wine не найдены. Скачайте сборку, чтобы начать."
 
 #: po/../qml/RuntimePicker.qml:410
 msgid "Open Vermouth Wine folder (%1)"
-msgstr ""
+msgstr "Открыть папку Wine Vermouth (%1)"
 
 #: po/../qml/RuntimePicker.qml:416
 msgid "Refresh Wine versions"
-msgstr ""
+msgstr "Обновить версии Wine"
 
 #: po/../qml/RuntimePicker.qml:424
 msgid "Download Wine build"
-msgstr ""
+msgstr "Скачать сборку Wine"
 
 #: po/../qml/RuntimePicker.qml:430
 msgid "Download latest Kron4ek Wow64 build"
-msgstr ""
+msgstr "Скачать последнюю сборку Kron4ek Wow64"
 
 #: po/../qml/RuntimePicker.qml:435
 msgid "Download latest Kron4ek regular build"
-msgstr ""
+msgstr "Скачать последнюю обычную сборку Kron4ek"
 
 #: po/../qml/RuntimePicker.qml:440
 msgid "Download latest Kron4ek TKG build"
-msgstr ""
+msgstr "Скачать последнюю сборку Kron4ek TKG"
 
 #: po/../qml/RuntimePicker.qml:445
 msgid "Download latest Kron4ek TKG Wow64 build"
-msgstr ""
+msgstr "Скачать последнюю сборку Kron4ek TKG Wow64"
 
 #: po/../qml/RuntimePicker.qml:464
 msgid "UZDOOM AppImage:"
-msgstr ""
+msgstr "AppImage UZDOOM:"
 
 #: po/../qml/RuntimePicker.qml:468
 msgid "/path/to/UZDOOM.AppImage"
-msgstr ""
+msgstr "/path/to/UZDOOM.AppImage"
 
 #: po/../qml/RuntimePicker.qml:478
 msgid "Browse for UZDOOM AppImage"
-msgstr ""
+msgstr "Выбрать AppImage UZDOOM"
 
 #: po/../qml/RuntimePicker.qml:486
 msgid "Download latest UZDOOM AppImage"
-msgstr ""
+msgstr "Скачать последнюю версию AppImage UZDOOM"
 
 #: po/../qml/RuntimePicker.qml:502 po/../qml/SettingsDialog.qml:770
 msgid "DOSBox Staging:"
-msgstr ""
+msgstr "DOSBox Staging:"
 
 #: po/../qml/RuntimePicker.qml:506
 msgid "/path/to/dosbox"
-msgstr ""
+msgstr "/path/to/dosbox"
 
 #: po/../qml/RuntimePicker.qml:515
 msgid "Browse for the DOSBox Staging binary"
-msgstr ""
+msgstr "Выбрать исполняемый файл DOSBox Staging"
 
 #: po/../qml/RuntimePicker.qml:522
 msgid "Download latest DOSBox Staging"
-msgstr ""
+msgstr "Скачать последнюю версию DOSBox Staging"
 
 #: po/../qml/RuntimePicker.qml:538
 msgid "Select DOSBox Staging binary"
-msgstr ""
+msgstr "Выбрать исполняемый файл DOSBox Staging"
 
 #: po/../qml/RuntimePicker.qml:548
 msgid "Select UZDOOM AppImage"
-msgstr ""
+msgstr "Выбрать AppImage UZDOOM"
 
 #: po/../qml/RuntimePicker.qml:550
 msgid "AppImage (*.AppImage *.appimage)"
-msgstr ""
+msgstr "AppImage (*.AppImage *.appimage)"
 
 #: po/../qml/SettingsDialog.qml:20
 msgid "Assets"
-msgstr ""
+msgstr "Ресурсы"
 
 #: po/../qml/SettingsDialog.qml:27 po/../qml/SettingsDialog.qml:244
 msgid "Prefixes"
-msgstr ""
+msgstr "Префиксы"
 
 #: po/../qml/SettingsDialog.qml:34
 msgid "Local Proton"
-msgstr ""
+msgstr "Локальный Proton"
 
 #: po/../qml/SettingsDialog.qml:41
 msgid "Local Wine"
-msgstr ""
+msgstr "Локальный Wine"
 
 #: po/../qml/SettingsDialog.qml:183
 msgid "umu-launcher"
-msgstr ""
+msgstr "umu-launcher"
 
 #: po/../qml/SettingsDialog.qml:188
 msgid ""
@@ -1752,69 +1800,79 @@ msgid ""
 "significantly improves game compatibility - especially for games with video "
 "cutscenes or anti-cheat. Strongly recommended."
 msgstr ""
+"umu-launcher запускает Proton через Steam Runtime (pressure-vessel), что "
+"существенно повышает совместимость игр — особенно для игр с видеороликами "
+"или античитом. Настоятельно рекомендуется."
 
 #: po/../qml/SettingsDialog.qml:200
 msgid "umu-run path:"
-msgstr ""
+msgstr "Путь к umu-run:"
 
 #: po/../qml/SettingsDialog.qml:204
 msgid "Auto-detect (umu-run in PATH)"
-msgstr ""
+msgstr "Автоматически (umu-run в PATH)"
 
 #: po/../qml/SettingsDialog.qml:214
 msgid "Download latest umu-launcher"
-msgstr ""
+msgstr "Скачать последнюю версию umu-launcher"
 
 #: po/../qml/SettingsDialog.qml:249
 msgid "Default Prefix Parent Folder:"
-msgstr ""
+msgstr "Основная папка для префиксов по умолчанию:"
 
 #: po/../qml/SettingsDialog.qml:260
 msgid ""
 "This is the folder where Vermouth stores all the created prefixes by default."
 msgstr ""
+"Это папка, где Vermouth по умолчанию хранит все созданные префиксы."
 
 #: po/../qml/SettingsDialog.qml:267
 msgid "Assets Folder:"
-msgstr ""
+msgstr "Папка с ресурсами:"
 
 #: po/../qml/SettingsDialog.qml:278
 msgid ""
 "Where Vermouth keeps game art, extracted icons, and the DOSBox and UZDOOM it "
 "downloads. Leave empty for the default."
 msgstr ""
+"Здесь Vermouth хранит обложки игр, извлечённые иконки, а также скачанные "
+"DOSBox и UZDOOM. Оставьте пустым для значения по умолчанию."
 
 #: po/../qml/SettingsDialog.qml:285
 msgid "Local Proton Folder:"
-msgstr ""
+msgstr "Папка локального Proton:"
 
 #: po/../qml/SettingsDialog.qml:300
 msgid "Use Steam's compatibilitytools.d folder"
-msgstr ""
+msgstr "Использовать папку compatibilitytools.d от Steam"
 
 #: po/../qml/SettingsDialog.qml:322
 msgid ""
 "Where Vermouth downloads Proton builds and umu-launcher, and the folder it "
 "scans for them. Leave empty for the default."
 msgstr ""
+"Здесь Vermouth скачивает сборки Proton и umu-launcher, а также сканирует эту "
+"папку при поиске. Оставьте пустым для значения по умолчанию."
 
 #: po/../qml/SettingsDialog.qml:329
 msgid "Local Wine Folder:"
-msgstr ""
+msgstr "Папка локального Wine:"
 
 #: po/../qml/SettingsDialog.qml:340
 msgid ""
 "Where Vermouth downloads Wine builds, and the folder it scans for them. "
 "Leave empty for the default."
 msgstr ""
+"Здесь Vermouth скачивает сборки Wine и сканирует эту папку при их поиске. "
+"Оставьте пустым для значения по умолчанию."
 
 #: po/../qml/SettingsDialog.qml:347
 msgid "Default Proton Prefix:"
-msgstr ""
+msgstr "Префикс Proton по умолчанию:"
 
 #: po/../qml/SettingsDialog.qml:351
 msgid "Auto-generate per Proton game"
-msgstr ""
+msgstr "Автоматически — отдельный для каждой игры Proton"
 
 #: po/../qml/SettingsDialog.qml:358
 msgid ""
@@ -1823,60 +1881,71 @@ msgid ""
 "prefix per game. You can still use separate prefix per game, but you have to "
 "set it explicitly."
 msgstr ""
+"Задайте это, если хотите, чтобы все игры Proton разделяли один общий префикс "
+"(например, одна среда Proton для всего). Оставьте пустым, чтобы "
+"автоматически создавать отдельный префикс для каждой игры. Отдельный префикс "
+"для каждой игры тоже можно, но тогда его нужно задать явно."
 
 #: po/../qml/SettingsDialog.qml:365
 msgid "Default Wine Prefix:"
-msgstr ""
+msgstr "Префикс Wine по умолчанию:"
 
 #: po/../qml/SettingsDialog.qml:369
 msgid "Auto-generate per Wine game"
-msgstr ""
+msgstr "Автоматически — отдельный для каждой игры Wine"
 
 #: po/../qml/SettingsDialog.qml:376
 msgid ""
 "Set this if you want all Wine games to share a single prefix. Leave empty to "
 "auto-generate a separate Wine prefix per game under the 'wines/' subfolder."
 msgstr ""
+"Задайте это, если хотите, чтобы все игры Wine разделяли один общий префикс. "
+"Оставьте пустым, чтобы автоматически создавать отдельный префикс Wine для "
+"каждой игры в подпапке 'wines/'."
 
 #: po/../qml/SettingsDialog.qml:383
 msgid "SteamGridDB"
-msgstr ""
+msgstr "SteamGridDB"
 
 #: po/../qml/SettingsDialog.qml:388
 msgid ""
 "SteamGridDB API key is required to download game art. You can get a free key "
 "from steamgriddb.com/profile/preferences/api"
 msgstr ""
+"Для загрузки обложек игр нужен API-ключ SteamGridDB. Бесплатный ключ можно "
+"получить на steamgriddb.com/profile/preferences/api"
 
 #: po/../qml/SettingsDialog.qml:399 po/../qml/SettingsDialog.qml:473
 msgid "API Key:"
-msgstr ""
+msgstr "API-ключ:"
 
 #: po/../qml/SettingsDialog.qml:402
 msgid "Paste your SteamGridDB API key"
-msgstr ""
+msgstr "Вставьте ваш API-ключ SteamGridDB"
 
 #: po/../qml/SettingsDialog.qml:407
 msgid "Auto-download Art:"
-msgstr ""
+msgstr "Автозагрузка обложек:"
 
 #: po/../qml/SettingsDialog.qml:414
 msgid "Automatically download icon, grid, hero and logo when adding a game."
-msgstr ""
+msgstr "Автоматически загружать значок, сетку, баннер и логотип при добавлении игры."
 
 #: po/../qml/SettingsDialog.qml:421
 msgid "Steam Shortcuts"
-msgstr ""
+msgstr "Ярлыки Steam"
 
 #: po/../qml/SettingsDialog.qml:426
 msgid ""
 "Adds games to your Steam library as non-Steam shortcuts by rewriting Steam's "
 "shortcuts.vdf."
 msgstr ""
+"Добавляет игры в библиотеку Steam как ярлыки не-Steam игр, переписывая файл "
+"shortcuts.vdf."
 
 #: po/../qml/SettingsDialog.qml:437
 msgid "Add to Steam:"
-msgstr ""
+msgstr "Добавлять в Steam:"
 
 #: po/../qml/SettingsDialog.qml:443
 msgid ""
@@ -1884,145 +1953,153 @@ msgid ""
 "existing Steam shortcuts. Make sure Steam is closed and back up "
 "shortcuts.vdf before using it."
 msgstr ""
+"Экспериментально: это переписывает ваш файл shortcuts.vdf Steam и может "
+"испортить существующие ярлыки Steam. Убедитесь, что Steam закрыт, и сделайте "
+"резервную копию shortcuts.vdf перед использованием."
 
 #: po/../qml/SettingsDialog.qml:450
 msgid "RomM"
-msgstr ""
+msgstr "RomM"
 
 #: po/../qml/SettingsDialog.qml:455
 msgid ""
 "RomM is a self-hosted ROM manager. Set your server URL and API key to browse "
 "and launch ROMs via RetroArch."
 msgstr ""
+"RomM — это self-hosted менеджер ROM. Укажите URL сервера и API-ключ, чтобы "
+"просматривать и запускать ROM через RetroArch."
 
 #: po/../qml/SettingsDialog.qml:466
 msgid "Server URL:"
-msgstr ""
+msgstr "URL сервера:"
 
 #: po/../qml/SettingsDialog.qml:476
 msgid "Your RomM API key"
-msgstr ""
+msgstr "Ваш API-ключ RomM"
 
 #: po/../qml/SettingsDialog.qml:481
 msgid "ROM Cache Folder:"
-msgstr ""
+msgstr "Папка кэша ROM:"
 
 #: po/../qml/SettingsDialog.qml:485
 msgid "Default: AppData/romm"
-msgstr ""
+msgstr "По умолчанию: AppData/romm"
 
 #: po/../qml/SettingsDialog.qml:495
 msgid "GOG"
-msgstr ""
+msgstr "GOG"
 
 #: po/../qml/SettingsDialog.qml:500
 msgid "GOG Library:"
-msgstr ""
+msgstr "Библиотека GOG:"
 
 #: po/../qml/SettingsDialog.qml:501
 msgid "Enable"
-msgstr ""
+msgstr "Включено"
 
 #: po/../qml/SettingsDialog.qml:507
 msgid ""
 "Log in from the GOG Library tab to browse and install your owned GOG games."
-msgstr ""
+msgstr "Войдите на вкладке «Библиотека GOG», чтобы просматривать и устанавливать ваши игры GOG."
 
 #: po/../qml/SettingsDialog.qml:519
 msgid "Account:"
-msgstr ""
+msgstr "Аккаунт:"
 
 #: po/../qml/SettingsDialog.qml:523
 msgid "Logged in as %1"
-msgstr ""
+msgstr "Вход выполнен как %1"
 
 #: po/../qml/SettingsDialog.qml:523
 msgid "Logged in"
-msgstr ""
+msgstr "Вход выполнен"
 
 #: po/../qml/SettingsDialog.qml:523
 msgid "Not logged in"
-msgstr ""
+msgstr "Не вошёл"
 
 #: po/../qml/SettingsDialog.qml:526
 msgid "Log out"
-msgstr ""
+msgstr "Выйти"
 
 #: po/../qml/SettingsDialog.qml:536
 msgid "Download Folder:"
-msgstr ""
+msgstr "Папка для загрузок:"
 
 #: po/../qml/SettingsDialog.qml:540
 msgid "Default: AppData/gog"
-msgstr ""
+msgstr "По умолчанию: AppData/gog"
 
 #: po/../qml/SettingsDialog.qml:547
 msgid "Where GOG installers are downloaded before installation."
-msgstr ""
+msgstr "Здесь скачиваются установщики GOG перед установкой."
 
 #: po/../qml/SettingsDialog.qml:555
 msgid "Install Folder:"
-msgstr ""
+msgstr "Папка установки:"
 
 #: po/../qml/SettingsDialog.qml:559
 msgid "Default: ~/GOG Games"
-msgstr ""
+msgstr "По умолчанию: ~/GOG Games"
 
 #: po/../qml/SettingsDialog.qml:566
 msgid "Where GOG games are installed."
-msgstr ""
+msgstr "Здесь устанавливаются игры GOG."
 
 #: po/../qml/SettingsDialog.qml:573
 msgid "RetroArch"
-msgstr ""
+msgstr "RetroArch"
 
 #: po/../qml/SettingsDialog.qml:578
 msgid ""
 "RetroArch is used to launch ROMs. It will be auto-detected if installed in "
 "your PATH or as a Flatpak."
 msgstr ""
+"RetroArch используется для запуска ROM. Он будет определён автоматически, "
+"если установлен в PATH или как Flatpak."
 
 #: po/../qml/SettingsDialog.qml:595
 msgid "RetroArch binary:"
-msgstr ""
+msgstr "Исполняемый файл RetroArch:"
 
 #: po/../qml/SettingsDialog.qml:599
 msgid "Auto-detect"
-msgstr ""
+msgstr "Автоматически"
 
 #: po/../qml/SettingsDialog.qml:607
 msgid "Auto-detect RetroArch"
-msgstr ""
+msgstr "Автопоиск RetroArch"
 
 #: po/../qml/SettingsDialog.qml:620
 msgid "Extra Proton Scan Paths"
-msgstr ""
+msgstr "Дополнительные пути для поиска Proton"
 
 #: po/../qml/SettingsDialog.qml:625
 msgid ""
 "Folders to scan for Proton installations, in addition to Steam and local "
 "paths."
 msgstr ""
+"Папки для поиска установок Proton, помимо папок Steam и локальных путей."
 
 #: po/../qml/SettingsDialog.qml:635
 msgid "Scan Folders:"
-msgstr ""
+msgstr "Папки для сканирования:"
 
 #: po/../qml/SettingsDialog.qml:657
 msgid "Add Path..."
-msgstr ""
+msgstr "Добавить путь..."
 
 #: po/../qml/SettingsDialog.qml:665
 msgid "Global Environment Variables"
-msgstr ""
+msgstr "Глобальные переменные окружения"
 
 #: po/../qml/SettingsDialog.qml:670
 msgid "Applied to every game. Per-game launch options can override these."
-msgstr ""
+msgstr "Применяется ко всем играм. Параметры запуска отдельной игры могут переопределять их."
 
 #: po/../qml/SettingsDialog.qml:726
 msgid "Global Launch Options"
-msgstr ""
+msgstr "Глобальные параметры запуска"
 
 #: po/../qml/SettingsDialog.qml:731
 msgid ""
@@ -2030,123 +2107,130 @@ msgid ""
 "replace these. Use %command% to place the game's command, e.g. gamemoderun "
 "%command%."
 msgstr ""
+"Применяются ко всем играм, использующим эту среду запуска. Собственные "
+"параметры запуска игры заменяют их. Используйте %command%, чтобы вставить "
+"команду игры, например gamemoderun %command%."
 
 #: po/../qml/SettingsDialog.qml:742
 msgid "Proton:"
-msgstr ""
+msgstr "Proton:"
 
 #: po/../qml/SettingsDialog.qml:744 po/../qml/SettingsDialog.qml:751
 #: po/../qml/SettingsDialog.qml:758 po/../qml/SettingsDialog.qml:779
 msgid "e.g. gamemoderun %command%"
-msgstr ""
+msgstr "например, gamemoderun %command%"
 
 #: po/../qml/SettingsDialog.qml:749
 msgid "Wine:"
-msgstr ""
+msgstr "Wine:"
 
 #: po/../qml/SettingsDialog.qml:756
 msgid "Native:"
-msgstr ""
+msgstr "Нативный:"
 
 #: po/../qml/SettingsDialog.qml:763
 msgid "UZDOOM:"
-msgstr ""
+msgstr "UZDOOM:"
 
 #: po/../qml/SettingsDialog.qml:765
 msgid "e.g. -skill 3"
-msgstr ""
+msgstr "например, -skill 3"
 
 #: po/../qml/SettingsDialog.qml:772
 msgid "e.g. --fullscreen"
-msgstr ""
+msgstr "например, --fullscreen"
 
 #: po/../qml/SettingsDialog.qml:777
 msgid "Steam:"
-msgstr ""
+msgstr "Steam:"
 
 #: po/../qml/SettingsDialog.qml:784
 msgid "Graphics"
-msgstr ""
+msgstr "Графика"
 
 #: po/../qml/SettingsDialog.qml:790
 msgid "Default GPU:"
-msgstr ""
+msgstr "GPU по умолчанию:"
 
 #: po/../qml/SettingsDialog.qml:793
 msgid ""
 "The GPU games run on unless a game picks its own. Not used for Steam and "
 "RetroArch games."
 msgstr ""
+"GPU, на котором запускаются игры, если игра не выбирает свой собственный. Не "
+"используется для игр Steam и RetroArch."
 
 #: po/../qml/SettingsDialog.qml:800
 msgid "Appearance"
-msgstr ""
+msgstr "Оформление"
 
 #: po/../qml/SettingsDialog.qml:805
 msgid "Alt. Grid background:"
-msgstr ""
+msgstr "Альтернативный фон сетки:"
 
 #: po/../qml/SettingsDialog.qml:811
 msgid ""
 "Use the alternative background color for the grid view. It's lighter on "
 "Breeze light and darker on Breeze dark."
 msgstr ""
+"Использовать альтернативный цвет фона для вида сетки. Он светлее в Breeze "
+"light и темнее в Breeze dark."
 
 #: po/../qml/SettingsDialog.qml:818
 msgid "Show scroll bar:"
-msgstr ""
+msgstr "Показывать полосу прокрутки:"
 
 #: po/../qml/SettingsDialog.qml:824
 msgid "Show a vertical scroll bar on the game grids."
-msgstr ""
+msgstr "Показывать вертикальную полосу прокрутки на сетках игр."
 
 #: po/../qml/SettingsDialog.qml:831
 msgid "Theme:"
-msgstr ""
+msgstr "Тема:"
 
 #: po/../qml/SettingsDialog.qml:842
 msgid "Dark Theme:"
-msgstr ""
+msgstr "Тёмная тема:"
 
 #: po/../qml/SettingsDialog.qml:850
 msgid "Used in Lights Out and Big Screen mode."
-msgstr ""
+msgstr "Используется в режиме «Свет выкл.» и Big Screen."
 
 #: po/../qml/SettingsDialog.qml:857
 msgid "Tips"
-msgstr ""
+msgstr "Подсказки"
 
 #: po/../qml/SettingsDialog.qml:862
 msgid "Show Tips:"
-msgstr ""
+msgstr "Показывать подсказки:"
 
 #: po/../qml/SettingsDialog.qml:868
 msgid "Show helpful prompts like the Steam import suggestion on first launch."
-msgstr ""
+msgstr "Показывать полезные подсказки, например предложение импорта Steam при первом запуске."
 
 #: po/../qml/SettingsDialog.qml:875
 msgid "Gamepad"
-msgstr ""
+msgstr "Геймпад"
 
 #: po/../qml/SettingsDialog.qml:880
 msgid "Fullscreen Toggle:"
-msgstr ""
+msgstr "Переключение полноэкранного режима:"
 
 #: po/../qml/SettingsDialog.qml:883
 msgid "Guide (default)"
-msgstr ""
+msgstr "Guide (по умолчанию)"
 
 #: po/../qml/SettingsDialog.qml:887
 msgid "Select + L2"
-msgstr ""
+msgstr "Select + L2"
 
 #: po/../qml/SettingsDialog.qml:891
 msgid "L3 + R3"
-msgstr ""
+msgstr "L3 + R3"
 
 #: po/../qml/SettingsDialog.qml:901
 msgid "Backup"
-msgstr ""
+msgstr "Резервные копии"
 
 #: po/../qml/SettingsDialog.qml:906
 msgid ""
@@ -2155,184 +2239,190 @@ msgid ""
 "Restoring first keeps a copy of the current file next to it with a .bak "
 "ending."
 msgstr ""
+"Сохраняйте настройки или список игр в файл, либо восстанавливайте из файла. "
+"Резервные копии настроек содержат API-ключи и данные входа, поэтому храните "
+"их в тайне. При восстановлении сначала создаётся копия текущего файла рядом "
+"с ним с расширением .bak."
 
 #: po/../qml/SettingsDialog.qml:916
 msgid "Settings:"
-msgstr ""
+msgstr "Настройки:"
 
 #: po/../qml/SettingsDialog.qml:918 po/../qml/SettingsDialog.qml:932
 msgid "Back Up…"
-msgstr ""
+msgstr "Резервная копия…"
 
 #: po/../qml/SettingsDialog.qml:923 po/../qml/SettingsDialog.qml:937
 msgid "Restore…"
-msgstr ""
+msgstr "Восстановить…"
 
 #: po/../qml/SettingsDialog.qml:930
 msgid "Game list:"
-msgstr ""
+msgstr "Список игр:"
 
 #: po/../qml/SettingsDialog.qml:958
 msgid "Back Up Settings"
-msgstr ""
+msgstr "Резервная копия настроек"
 
 #: po/../qml/SettingsDialog.qml:962 po/../qml/SettingsDialog.qml:971
 msgid "Settings backup (*.conf)"
-msgstr ""
+msgstr "Резервная копия настроек (*.conf)"
 
 #: po/../qml/SettingsDialog.qml:963
 msgid "Settings backed up"
-msgstr ""
+msgstr "Настройки сохранены в резервную копию"
 
 #: po/../qml/SettingsDialog.qml:968
 msgid "Restore Settings"
-msgstr ""
+msgstr "Восстановление настроек"
 
 #: po/../qml/SettingsDialog.qml:983
 msgid "Back Up Game List"
-msgstr ""
+msgstr "Резервная копия списка игр"
 
 #: po/../qml/SettingsDialog.qml:987 po/../qml/SettingsDialog.qml:996
 msgid "Game list backup (*.json)"
-msgstr ""
+msgstr "Резервная копия списка игр (*.json)"
 
 #: po/../qml/SettingsDialog.qml:988
 msgid "Game list backed up"
-msgstr ""
+msgstr "Список игр сохранён в резервную копию"
 
 #: po/../qml/SettingsDialog.qml:993
 msgid "Restore Game List"
-msgstr ""
+msgstr "Восстановление списка игр"
 
 #: po/../qml/SettingsDialog.qml:997
 msgid "Game list restored"
-msgstr ""
+msgstr "Список игр восстановлен"
 
 #: po/../qml/SettingsDialog.qml:1002
 msgid "Settings Restored"
-msgstr ""
+msgstr "Настройки восстановлены"
 
 #: po/../qml/SettingsDialog.qml:1003
 msgid ""
 "Vermouth has to restart to apply the restored settings. It will close now; "
 "start it again afterwards."
 msgstr ""
+"Vermouth нужно перезапустить, чтобы применить восстановленные настройки. "
+"Приложение сейчас закроется; запустите его снова после этого."
 
 #: po/../qml/SettingsDialog.qml:1010
 msgid "Select umu-run binary"
-msgstr ""
+msgstr "Выбрать исполняемый файл umu-run"
 
 #: po/../qml/SettingsDialog.qml:1025
 msgid "Select Assets Folder"
-msgstr ""
+msgstr "Выбрать папку с ресурсами"
 
 #: po/../qml/SettingsDialog.qml:1032
 msgid "Select Local Proton Folder"
-msgstr ""
+msgstr "Выбрать папку локального Proton"
 
 #: po/../qml/SettingsDialog.qml:1039
 msgid "Select Local Wine Folder"
-msgstr ""
+msgstr "Выбрать папку локального Wine"
 
 #: po/../qml/SettingsDialog.qml:1046
 msgid "Select Default Prefix Folder"
-msgstr ""
+msgstr "Выбрать основную папку для префиксов"
 
 #: po/../qml/SettingsDialog.qml:1053
 msgid "Select Default App/Game Prefix"
-msgstr ""
+msgstr "Выбрать префикс приложения/игры по умолчанию"
 
 #: po/../qml/SettingsDialog.qml:1060
 msgid "Select Default Wine Prefix"
-msgstr ""
+msgstr "Выбрать префикс Wine по умолчанию"
 
 #: po/../qml/SettingsDialog.qml:1067
 msgid "Select Proton Scan Folder"
-msgstr ""
+msgstr "Выбрать папку для поиска Proton"
 
 #: po/../qml/SettingsDialog.qml:1080
 msgid "Select RetroArch binary"
-msgstr ""
+msgstr "Выбрать исполняемый файл RetroArch"
 
 #: po/../qml/SettingsDialog.qml:1087
 msgid "Select ROM Cache Folder"
-msgstr ""
+msgstr "Выбрать папку кэша ROM"
 
 #: po/../qml/SettingsDialog.qml:1094
 msgid "Select GOG Download Folder"
-msgstr ""
+msgstr "Выбрать папку загрузок GOG"
 
 #: po/../qml/SettingsDialog.qml:1101
 msgid "Select GOG Install Folder"
-msgstr ""
+msgstr "Выбрать папку установки GOG"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:8
 msgid "Download from SteamGridDB"
-msgstr ""
+msgstr "Загрузить из SteamGridDB"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:184
 msgid "Searching for '%1'…"
-msgstr ""
+msgstr "Поиск «%1»…"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:186
 msgid "Select a game:"
-msgstr ""
+msgstr "Выберите игру:"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:188
 msgid "Loading %1 art…"
-msgstr ""
+msgstr "Загрузка обложек «%1»…"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:190
 msgid "Select a %1 image for %2: (%3 results)"
-msgstr ""
+msgstr "Выберите %1 для %2: (найдено: %3)"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:194
 msgid "No games found for '%1'."
-msgstr ""
+msgstr "По запросу «%1» ничего не найдено."
 
 #: po/../qml/SteamGridDBPickerDialog.qml:196
 msgid "No %1 art found for this game."
-msgstr ""
+msgstr "Для этой игры не найдено обложек «%1»."
 
 #: po/../qml/SteamGridDBPickerDialog.qml:198
 msgid "Error:"
-msgstr ""
+msgstr "Ошибка:"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:257
 msgid "✓ Verified"
-msgstr ""
+msgstr "✓ Проверено"
 
 #: po/../qml/SteamGridDBPickerDialog.qml:257
 msgid "Unverified"
-msgstr ""
+msgstr "Не проверено"
 
 #: po/../qml/SteamImportDialog.qml:127
 msgid "Search Steam games…"
-msgstr ""
+msgstr "Поиск игр Steam…"
 
 #: po/../qml/StorageMoveDialog.qml:20
 msgid "Change Folders"
-msgstr ""
+msgstr "Сменить папки"
 
 #: po/../qml/StorageMoveDialog.qml:29
 msgid "Folders moved and games updated"
-msgstr ""
+msgstr "Папки перемещены, игры обновлены"
 
 #: po/../qml/StorageMoveDialog.qml:29
 msgid "Games updated"
-msgstr ""
+msgstr "Игры обновлены"
 
 #: po/../qml/StorageMoveDialog.qml:55
 msgid "Move Files and Games"
-msgstr ""
+msgstr "Переместить файлы и игры"
 
 #: po/../qml/StorageMoveDialog.qml:66
 msgid "Move Only Games"
-msgstr ""
+msgstr "Переместить только игры"
 
 #: po/../qml/StorageMoveDialog.qml:77
 msgid "Don't Move Anything"
-msgstr ""
+msgstr "Ничего не перемещать"
 
 #: po/../qml/StorageMoveDialog.qml:103
 msgid ""
@@ -2343,119 +2433,136 @@ msgid ""
 "files alone, for when you already moved them yourself. Don't Move Anything "
 "only changes the folder. Don't move files while a game is running."
 msgstr ""
+"Что делать с файлами в старых папках?\n"
+"\n"
+"«Переместить файлы и игры» перемещает файлы и обновляет игры и настройки, "
+"ссылающиеся на них. «Переместить только игры» обновляет игры и настройки, "
+"не трогая файлы — для случая, когда вы уже переместили их сами. «Ничего не "
+"перемещать» меняет только папку. Не перемещайте файлы, пока игра запущена."
 
 #: po/../qml/StorageMoveDialog.qml:119 po/../qml/UpdateDialog.qml:72
 msgid "%1 → %2"
-msgstr ""
+msgstr "%1 → %2"
 
 #: po/../qml/UpdateDialog.qml:9
 msgid "Updates Available"
-msgstr ""
+msgstr "Доступны обновления"
 
 #: po/../qml/UpdateDialog.qml:22
 msgid "Updates installed"
-msgstr ""
+msgstr "Обновления установлены"
 
 #: po/../qml/UpdateDialog.qml:28
 msgid "Update"
-msgstr ""
+msgstr "Обновить"
 
 #: po/../qml/UpdateDialog.qml:34
 msgid "Skip These Versions"
-msgstr ""
+msgstr "Пропустить эти версии"
 
 #: po/../qml/UpdateDialog.qml:43
 msgid "Later"
-msgstr ""
+msgstr "Позже"
 
 #: po/../qml/UpdateDialog.qml:56
 msgid ""
 "Newer versions of the tools Vermouth uses to run your games are available."
 msgstr ""
+"Доступны более новые версии инструментов, которые Vermouth использует для "
+"запуска ваших игр."
 
 #: po/../qml/ViewModeButton.qml:11
 msgid "Switch view type"
-msgstr ""
+msgstr "Переключить тип вида"
 
 #: po/../qml/WelcomeScreen.qml:59
 msgid "Could not download GE-Proton: %1"
-msgstr ""
+msgstr "Не удалось загрузить GE-Proton: %1"
 
 #: po/../qml/WelcomeScreen.qml:73
 msgid "Could not download umu-launcher: %1"
-msgstr ""
+msgstr "Не удалось загрузить umu-launcher: %1"
 
 #: po/../qml/WelcomeScreen.qml:84
 msgid ""
 "Welcome to Vermouth! This screen will help you get set up for playing your "
 "games."
 msgstr ""
+"Добро пожаловать в Vermouth! Этот экран поможет вам настроить всё для "
+"игры."
 
 #: po/../qml/WelcomeScreen.qml:97
 msgid ""
 "Want to get going quickly? Setting up your runtime automatically downloads "
 "the latest GE-Proton and umu-launcher and sets them as your defaults."
 msgstr ""
+"Хотите настроиться быстрее? Автоматическая настройка среды запуска сама "
+"скачает последние версии GE-Proton и umu-launcher и установит их по "
+"умолчанию."
 
 #: po/../qml/WelcomeScreen.qml:103
 msgid "Setting up…"
-msgstr ""
+msgstr "Настройка…"
 
 #: po/../qml/WelcomeScreen.qml:103
 msgid "Retry: Set Up Runtime Automatically"
-msgstr ""
+msgstr "Повторить: автоматическая настройка среды запуска"
 
 #: po/../qml/WelcomeScreen.qml:103
 msgid "Set Up Runtime Automatically"
-msgstr ""
+msgstr "Автоматически настроить среду запуска"
 
 #: po/../qml/WelcomeScreen.qml:111
 msgid "Step 1 of 2: GE-Proton. "
-msgstr ""
+msgstr "Шаг 1 из 2: GE-Proton. "
 
 #: po/../qml/WelcomeScreen.qml:111
 msgid "Step 2 of 2: umu-launcher. "
-msgstr ""
+msgstr "Шаг 2 из 2: umu-launcher. "
 
 #: po/../qml/WelcomeScreen.qml:124
 msgid "Hide Manual Setup"
-msgstr ""
+msgstr "Скрыть ручную настройку"
 
 #: po/../qml/WelcomeScreen.qml:124
 msgid "Or Set up Manually"
-msgstr ""
+msgstr "Или настроить вручную"
 
 #: po/../qml/WelcomeScreen.qml:133
 msgid ""
 "You're all set! GE-Proton and umu-launcher are installed and ready to go."
 msgstr ""
+"Всё готово! GE-Proton и umu-launcher установлены и готовы к работе."
 
 #: po/../qml/WelcomeScreen.qml:162
 msgid "umu-launcher helps your games run better. Highly recommended."
-msgstr ""
+msgstr "umu-launcher помогает играм работать лучше. Настоятельно рекомендуется."
 
 #: po/../qml/WelcomeScreen.qml:172
 msgid "Downloading umu-launcher…"
-msgstr ""
+msgstr "Загрузка umu-launcher…"
 
 #: po/../qml/WelcomeScreen.qml:172
 msgid "Download umu-launcher"
-msgstr ""
+msgstr "Скачать umu-launcher"
 
 #: po/../qml/WelcomeScreen.qml:193
 msgid ""
 "Game covers make your library look amazing. Get a free SteamGridDB account "
 "and add your API key in Settings to auto-download artwork."
 msgstr ""
+"Обложки делают вашу библиотеку великолепной. Создайте бесплатный аккаунт "
+"SteamGridDB и добавьте ваш API-ключ в настройках, чтобы автоматически "
+"загружать обложки."
 
 #: po/../qml/WelcomeScreen.qml:201
 msgid "Open Settings"
-msgstr ""
+msgstr "Открыть настройки"
 
 #: po/../qml/WelcomeScreen.qml:218
 msgid "Add your games:"
-msgstr ""
+msgstr "Добавьте свои игры:"
 
 #: po/../qml/WelcomeScreen.qml:257
 msgid "Get Started"
-msgstr ""
+msgstr "Начать"
