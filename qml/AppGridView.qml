@@ -97,6 +97,7 @@ GameGridView {
         }
         iconFallback: iconPath !== "" ? (iconPath.startsWith("/") ? "file://" + iconPath : "image://icon/" + iconPath) : ""
         heroLogo: logoPath !== "" ? "file://" + logoPath : ""
+        lastPlayedDate: lastPlayed
 
         required property string appId
         required property string name
@@ -120,6 +121,7 @@ GameGridView {
         required property var uzdoomMods
         required property bool hidden
         required property int playTime
+        required property var lastPlayed
 
         readonly property bool hasPrefix: runtimeType === "proton" || runtimeType === "wine"
         readonly property string resolvedRuntimeType: runtimeType === "default" ? settingsManager.defaultRuntimeType : runtimeType

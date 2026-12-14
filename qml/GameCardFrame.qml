@@ -16,6 +16,40 @@ Item {
     property string iconFallback: ""
     property string heroLogo: ""
     property string platformLogo: ""
+    // When the game was last launched; null or an invalid date when it never was.
+    property var lastPlayedDate: null
+    readonly property bool hasLastPlayed: lastPlayedDate instanceof Date && !isNaN(lastPlayedDate.getTime())
+    // Bumped once a minute so "5m ago" keeps up without waiting for the model to change.
+    property int relativeTick: 0
+
+    function relativeLastPlayed() {
+        relativeTick; // re-evaluate bindings when the tick changes
+        if (!hasLastPlayed)
+            return "";
+        const mins = Math.max(0, Math.floor((Date.now() - lastPlayedDate.getTime()) / 60000));
+        if (mins < 1)
+            return i18n("just now");
+        if (mins < 60)
+            return i18n("%1 min ago", mins);
+        const hours = Math.floor(mins / 60);
+        if (hours < 24)
+            return i18n("%1 hr ago", hours);
+        const days = Math.floor(hours / 24);
+        if (days < 30)
+            return i18n("%1 d ago", days);
+        if (days < 365)
+            return i18n("%1 mo ago", Math.floor(days / 30));
+        const years = Math.floor(days / 365);
+        const months = Math.min(11, Math.floor((days % 365) / 30));
+        return months > 0 ? i18n("%1 y %2 mo ago", years, months) : i18n("%1 y ago", years);
+    }
+
+    Timer {
+        interval: 60000
+        repeat: true
+        running: frameRoot.hasLastPlayed && frameRoot.gv && frameRoot.gv.showPlayTime && frameRoot.gv.viewType !== "icon"
+        onTriggered: frameRoot.relativeTick++
+    }
 
     signal launched
     signal contextMenuRequested
@@ -277,33 +311,57 @@ Item {
 
             Rectangle {
                 id: playTimeChip
-                visible: frameRoot.gv && frameRoot.gv.viewType !== "icon" && frameRoot.gv.showPlayTime && frameRoot.playTime > 0
+                visible: frameRoot.gv && frameRoot.gv.viewType !== "icon" && frameRoot.gv.showPlayTime && (frameRoot.playTime > 0 || frameRoot.hasLastPlayed)
                 anchors.bottom: artNameOverlay.visible ? artNameOverlay.top : parent.bottom
                 anchors.right: parent.right
                 anchors.bottomMargin: Kirigami.Units.smallSpacing
                 anchors.rightMargin: Kirigami.Units.smallSpacing
-                height: playTimeLabel.implicitHeight + Kirigami.Units.smallSpacing * 2
-                width: playTimeRow.implicitWidth + Kirigami.Units.smallSpacing * 2
+                height: chipColumn.implicitHeight + Kirigami.Units.smallSpacing * 2
+                width: chipColumn.implicitWidth + Kirigami.Units.smallSpacing * 2
                 radius: Kirigami.Units.cornerRadius
                 color: Qt.rgba(0, 0, 0, 0.65)
 
-                Row {
-                    id: playTimeRow
+                ColumnLayout {
+                    id: chipColumn
                     anchors.centerIn: parent
-                    spacing: Kirigami.Units.smallSpacing
+                    spacing: Kirigami.Units.smallSpacing / 2
 
-                    Kirigami.Icon {
-                        anchors.verticalCenter: parent.verticalCenter
-                        width: 12 * frameRoot.gv.scaleFactor
-                        height: 12 * frameRoot.gv.scaleFactor
-                        source: "clock-symbolic"
-                        color: "#ffffff"
+                    Row {
+                        visible: frameRoot.hasLastPlayed
+                        Layout.alignment: Qt.AlignRight
+                        spacing: Kirigami.Units.smallSpacing
+
+                        Kirigami.Icon {
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: 12 * frameRoot.gv.scaleFactor
+                            height: 12 * frameRoot.gv.scaleFactor
+                            source: "view-calendar-symbolic"
+                            color: "#ffffff"
+                        }
+                        QQC2.Label {
+                            text: frameRoot.relativeLastPlayed()
+                            color: "#ffffff"
+                            font.pixelSize: 10 * frameRoot.gv.scaleFactor
+                        }
                     }
-                    QQC2.Label {
-                        id: playTimeLabel
-                        text: TimeUtils.formatPlayTime(frameRoot.playTime)
-                        color: "#ffffff"
-                        font.pixelSize: 10 * frameRoot.gv.scaleFactor
+
+                    Row {
+                        visible: frameRoot.playTime > 0
+                        Layout.alignment: Qt.AlignRight
+                        spacing: Kirigami.Units.smallSpacing
+
+                        Kirigami.Icon {
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: 12 * frameRoot.gv.scaleFactor
+                            height: 12 * frameRoot.gv.scaleFactor
+                            source: "clock-symbolic"
+                            color: "#ffffff"
+                        }
+                        QQC2.Label {
+                            text: TimeUtils.formatPlayTime(frameRoot.playTime)
+                            color: "#ffffff"
+                            font.pixelSize: 10 * frameRoot.gv.scaleFactor
+                        }
                     }
                 }
             }
