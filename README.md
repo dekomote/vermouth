@@ -415,6 +415,8 @@ chmod +x Vermouth-*.AppImage
 ./Vermouth-*.AppImage
 ```
 
+The AppImage uses your system's `libxkbcommon` and `libxkbcommon-x11` instead of bundling them. Most desktops already have both. If Vermouth fails to start with `Could not load the Qt platform plugin "xcb"`, install `libxkbcommon-x11-0` (Ubuntu, Debian, openSUSE) or `libxkbcommon-x11` (Fedora, Arch).
+
 ---
 
 For icon extraction from `.exe` files, install `icoutils` (provides `wrestool` and `icotool`).

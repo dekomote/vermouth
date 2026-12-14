@@ -375,6 +375,8 @@ build_appimage() {
             export QML_MODULES_PATHS=/usr/lib/x86_64-linux-gnu/qt6/qml
             export EXTRA_QT_MODULES='xcbintegration;waylandcompositor;svg;qml;platform'
             export DEPLOY_PLATFORM_THEMES=1
+            # Use the host libxkbcommon: a newer host SDL3 (loaded through sdl2-compat) aborts with an older bundled one
+            export LINUXDEPLOY_EXCLUDED_LIBRARIES='libxkbcommon.so*;libxkbcommon-x11.so*'
             export APPIMAGE_EXTRACT_AND_RUN=1
             export VERSION=${VERSION}
 

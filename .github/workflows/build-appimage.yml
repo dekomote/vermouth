@@ -59,6 +59,8 @@ jobs:
           QMAKE: /usr/bin/qmake6
           EXTRA_QT_PLUGINS: svg;wayland-shell-integration;wayland-graphics-integration-client
           APPIMAGE_EXTRACT_AND_RUN: 1
+          # Use the host libxkbcommon: a newer host SDL3 (loaded through sdl2-compat) aborts with an older bundled one
+          LINUXDEPLOY_EXCLUDED_LIBRARIES: "libxkbcommon.so*;libxkbcommon-x11.so*"
         run: |
           export VERSION="${{ env.VERSION }}"
           ./linuxdeploy-extracted/AppRun --appdir AppDir \
