@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: vermouth\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 14:52+0100\n"
+"POT-Creation-Date: 2026-12-14 13:37+0300\n"
 "PO-Revision-Date: 2026-06-29 13:48+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -184,8 +184,8 @@ msgstr ""
 msgid "OK"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:486
-#: po/../qml/AppGridView.qml:523 po/../qml/EnvPresetDialog.qml:129
+#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:487
+#: po/../qml/AppGridView.qml:524 po/../qml/EnvPresetDialog.qml:129
 #: po/../qml/InstallGameDialog.qml:284 po/../qml/RunExeStandaloneDialog.qml:27
 #: po/../qml/SteamGridDBPickerDialog.qml:349 po/../qml/StorageMoveDialog.qml:87
 msgid "Cancel"
@@ -462,7 +462,7 @@ msgstr ""
 msgid "Play Time (H:MM:SS):"
 msgstr ""
 
-#: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:133
+#: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:134
 #: po/../qml/RommView.qml:189
 msgid "Launch"
 msgstr ""
@@ -637,179 +637,179 @@ msgstr ""
 msgid "Art downloaded!"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:133
+#: po/../qml/AppGridView.qml:134
 msgid "Stop"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:148
+#: po/../qml/AppGridView.qml:149
 msgid "View in Steam"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:155 po/../qml/RommView.qml:219
+#: po/../qml/AppGridView.qml:156 po/../qml/RommView.qml:219
 msgid "Change Core…"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:169 po/../qml/RommView.qml:236
+#: po/../qml/AppGridView.qml:170 po/../qml/RommView.qml:236
 msgid "Copy Launch Command"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:188
+#: po/../qml/AppGridView.qml:189
 msgid "Launch with logging"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:202
+#: po/../qml/AppGridView.qml:203
 msgid "Run another EXE in this prefix"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:214
+#: po/../qml/AppGridView.qml:215
 msgid "Create shortcut"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:218
+#: po/../qml/AppGridView.qml:219
 msgid "Create start menu entry"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:226
+#: po/../qml/AppGridView.qml:227
 msgid "Create desktop shortcut"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:234
+#: po/../qml/AppGridView.qml:235
 msgid "Create Steam shortcut"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:247
+#: po/../qml/AppGridView.qml:248
 msgid "&Wine Utilities"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:251
+#: po/../qml/AppGridView.qml:252
 msgid "Run Winecfg"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:259
+#: po/../qml/AppGridView.qml:260
 msgid "Run Regedit"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:267
+#: po/../qml/AppGridView.qml:268
 msgid "Run Winetricks"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:281
+#: po/../qml/AppGridView.qml:282
 msgid "Folders"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:287
+#: po/../qml/AppGridView.qml:288
 msgid "Open install folder"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:297 po/../qml/RommView.qml:231
+#: po/../qml/AppGridView.qml:298 po/../qml/RommView.qml:231
 msgid "Open log folder"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:304
+#: po/../qml/AppGridView.qml:305
 msgid "Open prefix folder"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:316
+#: po/../qml/AppGridView.qml:317
 msgid "Unhide"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:316 po/../qml/Main.qml:459 po/../qml/Main.qml:774
+#: po/../qml/AppGridView.qml:317 po/../qml/Main.qml:459 po/../qml/Main.qml:774
 msgid "Hide"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:323
+#: po/../qml/AppGridView.qml:324
 msgid "Edit"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:328
+#: po/../qml/AppGridView.qml:329
 msgid "Duplicate"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:330
+#: po/../qml/AppGridView.qml:331
 msgid "%1 (copy)"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:333 po/../qml/AppGridView.qml:475
+#: po/../qml/AppGridView.qml:334 po/../qml/AppGridView.qml:476
 msgid "Delete"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:422
+#: po/../qml/AppGridView.qml:423
 msgid "Click again to stop"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:422
+#: po/../qml/AppGridView.qml:423
 msgid "Running"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:437
+#: po/../qml/AppGridView.qml:438
 msgid "Delete app and prefix?"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:450
+#: po/../qml/AppGridView.qml:451
 msgid ""
 "This permanently deletes the app and its prefix folder. This cannot be "
 "undone."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:461
+#: po/../qml/AppGridView.qml:462
 msgid "Type DELETE to confirm."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:466
+#: po/../qml/AppGridView.qml:467
 msgid "DELETE"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:497
+#: po/../qml/AppGridView.qml:498
 msgid "Delete app?"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:498
+#: po/../qml/AppGridView.qml:499
 msgid "Choose what to delete."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:503
+#: po/../qml/AppGridView.qml:504
 msgid "Delete App"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:513
+#: po/../qml/AppGridView.qml:514
 msgid "Delete App and Prefix"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:534
+#: po/../qml/AppGridView.qml:535
 msgid "Delete the app?"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:535
+#: po/../qml/AppGridView.qml:536
 msgid "This will delete the app from the library."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:535
+#: po/../qml/AppGridView.qml:536
 msgid "This will delete the app but preserve the prefix folder."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:546
+#: po/../qml/AppGridView.qml:547
 msgid "Winetricks not found"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:547
+#: po/../qml/AppGridView.qml:548
 msgid ""
 "Winetricks is not installed on your system. Please install it using your "
 "package manager."
 msgstr ""
 
-#: po/../qml/AppGridView.qml:555
+#: po/../qml/AppGridView.qml:556
 msgid "No apps or games found"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:555
+#: po/../qml/AppGridView.qml:556
 msgid "No apps or games added yet"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:556
+#: po/../qml/AppGridView.qml:557
 msgid "Try a different search term or filter"
 msgstr ""
 
-#: po/../qml/AppGridView.qml:556
+#: po/../qml/AppGridView.qml:557
 msgid "Click \"Add App/Game\" to get started"
 msgstr ""
 
@@ -899,6 +899,34 @@ msgstr ""
 
 #: po/../qml/FlatpakHostHint.qml:33
 msgid "Copy command"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:34
+msgid "just now"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:36
+msgid "%1 min ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:38
+msgid "%1 hr ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:40
+msgid "%1 d ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:42
+msgid "%1 mo ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:44
+msgid "%1 y %2 mo ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:45
+msgid "%1 y ago"
 msgstr ""
 
 #: po/../qml/GogImportDialog.qml:10 po/../qml/Main.qml:414
