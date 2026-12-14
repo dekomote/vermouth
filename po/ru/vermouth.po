@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: vermouth\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 14:52+0100\n"
+"POT-Creation-Date: 2026-12-14 17:48+0100\n"
 "PO-Revision-Date: 2026-06-29 13:48+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -125,8 +125,8 @@ msgid ""
 "Use the kernel NTSYNC driver for faster synchronization. Needs a recent "
 "kernel."
 msgstr ""
-"Использовать ядро NTSYNC для более быстрой синхронизации. Требуется "
-"недавнее ядро."
+"Использовать ядро NTSYNC для более быстрой синхронизации. Требуется недавнее "
+"ядро."
 
 #: po/../src/settingsmanager.cpp:273
 msgid "DLSS upgrade"
@@ -146,7 +146,8 @@ msgstr "NVIDIA Reflex"
 
 #: po/../src/settingsmanager.cpp:277
 msgid "Turn on NVIDIA Reflex low latency in DirectX games through DXVK-NVAPI."
-msgstr "Включить низкую задержку NVIDIA Reflex в играх DirectX через DXVK-NVAPI."
+msgstr ""
+"Включить низкую задержку NVIDIA Reflex в играх DirectX через DXVK-NVAPI."
 
 #: po/../src/settingsmanager.cpp:279
 msgid "NVIDIA Smooth Motion"
@@ -191,8 +192,8 @@ msgstr "Добавить игру"
 msgid "OK"
 msgstr "OK"
 
-#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:486
-#: po/../qml/AppGridView.qml:523 po/../qml/EnvPresetDialog.qml:129
+#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:488
+#: po/../qml/AppGridView.qml:525 po/../qml/EnvPresetDialog.qml:129
 #: po/../qml/InstallGameDialog.qml:284 po/../qml/RunExeStandaloneDialog.qml:27
 #: po/../qml/SteamGridDBPickerDialog.qml:349 po/../qml/StorageMoveDialog.qml:87
 msgid "Cancel"
@@ -422,7 +423,8 @@ msgstr "Предпочитать ввод SDL для Proton (PROTON_PREFER_SDL)"
 
 #: po/../qml/AddAppDialog.qml:813
 msgid "Join running container for this prefix (UMU_CONTAINER_NSENTER)"
-msgstr "Подключиться к работающему контейнеру этого префикса (UMU_CONTAINER_NSENTER)"
+msgstr ""
+"Подключиться к работающему контейнеру этого префикса (UMU_CONTAINER_NSENTER)"
 
 #: po/../qml/AddAppDialog.qml:815
 msgid ""
@@ -433,10 +435,10 @@ msgid ""
 "leave it off for normal games."
 msgstr ""
 "Запускает эту программу внутри уже работающего контейнера umu для этого "
-"префикса, а не в новом. Нужно для тренировщиков, менеджеров модов, чит-утилит "
-"и всего остального, что должно видеть или общаться с уже запущенной игрой. "
-"Добавляет несколько секунд к запуску, если контейнер не запущен, поэтому "
-"оставьте выключенным для обычных игр."
+"префикса, а не в новом. Нужно для тренировщиков, менеджеров модов, чит-"
+"утилит и всего остального, что должно видеть или общаться с уже запущенной "
+"игрой. Добавляет несколько секунд к запуску, если контейнер не запущен, "
+"поэтому оставьте выключенным для обычных игр."
 
 #: po/../qml/AddAppDialog.qml:824
 msgid "GPU:"
@@ -447,8 +449,8 @@ msgid ""
 "Which GPU this game runs on. \"Global setting\" follows the default GPU in "
 "Settings."
 msgstr ""
-"На каком GPU запускается эта игра. «Глобальная настройка» следует "
-"настройке GPU по умолчанию."
+"На каком GPU запускается эта игра. «Глобальная настройка» следует настройке "
+"GPU по умолчанию."
 
 #: po/../qml/AddAppDialog.qml:833
 msgid "Enable MangoHud overlay"
@@ -478,7 +480,7 @@ msgstr "Включает HDR при запуске игры и выключае�
 msgid "Play Time (H:MM:SS):"
 msgstr "Время игры (Ч:ММ:СС):"
 
-#: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:133
+#: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:135
 #: po/../qml/RommView.qml:189
 msgid "Launch"
 msgstr "Запустить"
@@ -660,183 +662,183 @@ msgstr "Выбрать изображение логотипа"
 msgid "Art downloaded!"
 msgstr "Обложка загружена!"
 
-#: po/../qml/AppGridView.qml:133
+#: po/../qml/AppGridView.qml:135
 msgid "Stop"
 msgstr "Стоп"
 
-#: po/../qml/AppGridView.qml:148
+#: po/../qml/AppGridView.qml:150
 msgid "View in Steam"
 msgstr "Посмотреть в Steam"
 
-#: po/../qml/AppGridView.qml:155 po/../qml/RommView.qml:219
+#: po/../qml/AppGridView.qml:157 po/../qml/RommView.qml:219
 msgid "Change Core…"
 msgstr "Сменить ядро…"
 
-#: po/../qml/AppGridView.qml:169 po/../qml/RommView.qml:236
+#: po/../qml/AppGridView.qml:171 po/../qml/RommView.qml:236
 msgid "Copy Launch Command"
 msgstr "Скопировать команду запуска"
 
-#: po/../qml/AppGridView.qml:188
+#: po/../qml/AppGridView.qml:190
 msgid "Launch with logging"
 msgstr "Запустить с журналом"
 
-#: po/../qml/AppGridView.qml:202
+#: po/../qml/AppGridView.qml:204
 msgid "Run another EXE in this prefix"
 msgstr "Запустить другой EXE в этом префиксе"
 
-#: po/../qml/AppGridView.qml:214
+#: po/../qml/AppGridView.qml:216
 msgid "Create shortcut"
 msgstr "Создать ярлык"
 
-#: po/../qml/AppGridView.qml:218
+#: po/../qml/AppGridView.qml:220
 msgid "Create start menu entry"
 msgstr "Создать пункт в меню «Пуск»"
 
-#: po/../qml/AppGridView.qml:226
+#: po/../qml/AppGridView.qml:228
 msgid "Create desktop shortcut"
 msgstr "Создать ярлык на рабочем столе"
 
-#: po/../qml/AppGridView.qml:234
+#: po/../qml/AppGridView.qml:236
 msgid "Create Steam shortcut"
 msgstr "Создать ярлык Steam"
 
-#: po/../qml/AppGridView.qml:247
+#: po/../qml/AppGridView.qml:249
 msgid "&Wine Utilities"
 msgstr "Утилиты &Wine"
 
-#: po/../qml/AppGridView.qml:251
+#: po/../qml/AppGridView.qml:253
 msgid "Run Winecfg"
 msgstr "Запустить Winecfg"
 
-#: po/../qml/AppGridView.qml:259
+#: po/../qml/AppGridView.qml:261
 msgid "Run Regedit"
 msgstr "Запустить Regedit"
 
-#: po/../qml/AppGridView.qml:267
+#: po/../qml/AppGridView.qml:269
 msgid "Run Winetricks"
 msgstr "Запустить Winetricks"
 
-#: po/../qml/AppGridView.qml:281
+#: po/../qml/AppGridView.qml:283
 msgid "Folders"
 msgstr "Папки"
 
-#: po/../qml/AppGridView.qml:287
+#: po/../qml/AppGridView.qml:289
 msgid "Open install folder"
 msgstr "Открыть папку установки"
 
-#: po/../qml/AppGridView.qml:297 po/../qml/RommView.qml:231
+#: po/../qml/AppGridView.qml:299 po/../qml/RommView.qml:231
 msgid "Open log folder"
 msgstr "Открыть папку журнала"
 
-#: po/../qml/AppGridView.qml:304
+#: po/../qml/AppGridView.qml:306
 msgid "Open prefix folder"
 msgstr "Открыть папку префикса"
 
-#: po/../qml/AppGridView.qml:316
+#: po/../qml/AppGridView.qml:318
 msgid "Unhide"
 msgstr "Показать"
 
-#: po/../qml/AppGridView.qml:316 po/../qml/Main.qml:459 po/../qml/Main.qml:774
+#: po/../qml/AppGridView.qml:318 po/../qml/Main.qml:459 po/../qml/Main.qml:774
 msgid "Hide"
 msgstr "Скрыть"
 
-#: po/../qml/AppGridView.qml:323
+#: po/../qml/AppGridView.qml:325
 msgid "Edit"
 msgstr "Изменить"
 
-#: po/../qml/AppGridView.qml:328
+#: po/../qml/AppGridView.qml:330
 msgid "Duplicate"
 msgstr "Дублировать"
 
-#: po/../qml/AppGridView.qml:330
+#: po/../qml/AppGridView.qml:332
 msgid "%1 (copy)"
 msgstr "%1 (копия)"
 
-#: po/../qml/AppGridView.qml:333 po/../qml/AppGridView.qml:475
+#: po/../qml/AppGridView.qml:335 po/../qml/AppGridView.qml:477
 msgid "Delete"
 msgstr "Удалить"
 
-#: po/../qml/AppGridView.qml:422
+#: po/../qml/AppGridView.qml:424
 msgid "Click again to stop"
 msgstr "Кликните ещё раз, чтобы остановить"
 
-#: po/../qml/AppGridView.qml:422
+#: po/../qml/AppGridView.qml:424
 msgid "Running"
 msgstr "Запущено"
 
-#: po/../qml/AppGridView.qml:437
+#: po/../qml/AppGridView.qml:439
 msgid "Delete app and prefix?"
 msgstr "Удалить приложение и префикс?"
 
-#: po/../qml/AppGridView.qml:450
+#: po/../qml/AppGridView.qml:452
 msgid ""
 "This permanently deletes the app and its prefix folder. This cannot be "
 "undone."
 msgstr ""
-"Это безвозвратно удалит приложение и папку его префикса. Это действие "
-"нельзя отменить."
+"Это безвозвратно удалит приложение и папку его префикса. Это действие нельзя "
+"отменить."
 
-#: po/../qml/AppGridView.qml:461
+#: po/../qml/AppGridView.qml:463
 msgid "Type DELETE to confirm."
 msgstr "Введите DELETE для подтверждения."
 
-#: po/../qml/AppGridView.qml:466
+#: po/../qml/AppGridView.qml:468
 msgid "DELETE"
 msgstr "DELETE"
 
-#: po/../qml/AppGridView.qml:497
+#: po/../qml/AppGridView.qml:499
 msgid "Delete app?"
 msgstr "Удалить приложение?"
 
-#: po/../qml/AppGridView.qml:498
+#: po/../qml/AppGridView.qml:500
 msgid "Choose what to delete."
 msgstr "Выберите, что удалить."
 
-#: po/../qml/AppGridView.qml:503
+#: po/../qml/AppGridView.qml:505
 msgid "Delete App"
 msgstr "Удалить приложение"
 
-#: po/../qml/AppGridView.qml:513
+#: po/../qml/AppGridView.qml:515
 msgid "Delete App and Prefix"
 msgstr "Удалить приложение и префикс"
 
-#: po/../qml/AppGridView.qml:534
+#: po/../qml/AppGridView.qml:536
 msgid "Delete the app?"
 msgstr "Удалить приложение?"
 
-#: po/../qml/AppGridView.qml:535
+#: po/../qml/AppGridView.qml:537
 msgid "This will delete the app from the library."
 msgstr "Приложение будет удалено из библиотеки."
 
-#: po/../qml/AppGridView.qml:535
+#: po/../qml/AppGridView.qml:537
 msgid "This will delete the app but preserve the prefix folder."
 msgstr "Приложение будет удалено, но папка префикса сохранится."
 
-#: po/../qml/AppGridView.qml:546
+#: po/../qml/AppGridView.qml:548
 msgid "Winetricks not found"
 msgstr "Winetricks не найден"
 
-#: po/../qml/AppGridView.qml:547
+#: po/../qml/AppGridView.qml:549
 msgid ""
 "Winetricks is not installed on your system. Please install it using your "
 "package manager."
 msgstr ""
-"Winetricks не установлен на вашей системе. Установите его через "
-"пакетный менеджер."
+"Winetricks не установлен на вашей системе. Установите его через пакетный "
+"менеджер."
 
-#: po/../qml/AppGridView.qml:555
+#: po/../qml/AppGridView.qml:557
 msgid "No apps or games found"
 msgstr "Приложения и игры не найдены"
 
-#: po/../qml/AppGridView.qml:555
+#: po/../qml/AppGridView.qml:557
 msgid "No apps or games added yet"
 msgstr "Приложения и игры ещё не добавлены"
 
-#: po/../qml/AppGridView.qml:556
+#: po/../qml/AppGridView.qml:558
 msgid "Try a different search term or filter"
 msgstr "Попробуйте другой поисковый запрос или фильтр"
 
-#: po/../qml/AppGridView.qml:556
+#: po/../qml/AppGridView.qml:558
 msgid "Click \"Add App/Game\" to get started"
 msgstr "Нажмите «Добавить приложение/игру», чтобы начать"
 
@@ -931,6 +933,34 @@ msgstr ""
 #: po/../qml/FlatpakHostHint.qml:33
 msgid "Copy command"
 msgstr "Скопировать команду"
+
+#: po/../qml/GameCardFrame.qml:31
+msgid "just now"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:33
+msgid "%1 min ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:36
+msgid "%1 hr ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:39
+msgid "%1 d ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:41
+msgid "%1 mo ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:44
+msgid "%1 y %2 mo ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:44
+msgid "%1 y ago"
+msgstr ""
 
 #: po/../qml/GogImportDialog.qml:10 po/../qml/Main.qml:414
 msgid "Import GOG games"
@@ -1116,8 +1146,8 @@ msgid ""
 "%1 will open its installer. Keep the default location (C:\\GOG Games) or use "
 "C:\\game so it can be imported automatically."
 msgstr ""
-"Программа %1 откроет свой установщик. Оставьте расположение по умолчанию "
-"(C:\\GOG Games) или используйте C:\\game, чтобы игру можно было импортировать "
+"Программа %1 откроет свой установщик. Оставьте расположение по умолчанию (C:"
+"\\GOG Games) или используйте C:\\game, чтобы игру можно было импортировать "
 "автоматически."
 
 #: po/../qml/GogView.qml:526
@@ -1502,8 +1532,7 @@ msgstr "Префикс не готов"
 msgid ""
 "The prefix for \"%1\" has not been created yet. Please launch the game at "
 "least once first."
-msgstr ""
-"Префикс для «%1» ещё не создан. Сначала запустите игру хотя бы раз."
+msgstr "Префикс для «%1» ещё не создан. Сначала запустите игру хотя бы раз."
 
 #: po/../qml/Main.qml:1041
 msgid "%1 ROMs"
@@ -1655,8 +1684,8 @@ msgid ""
 "No Proton versions found. Download GE Proton to get started - no Steam or "
 "manual setup needed."
 msgstr ""
-"Версии Proton не найдены. Скачайте GE Proton, чтобы начать — не нужны "
-"Steam или ручная настройка."
+"Версии Proton не найдены. Скачайте GE Proton, чтобы начать — не нужны Steam "
+"или ручная настройка."
 
 #: po/../qml/RuntimePicker.qml:329
 msgid "Open Vermouth Proton folder (%1)"
@@ -1823,8 +1852,7 @@ msgstr "Основная папка для префиксов по умолча�
 #: po/../qml/SettingsDialog.qml:260
 msgid ""
 "This is the folder where Vermouth stores all the created prefixes by default."
-msgstr ""
-"Это папка, где Vermouth по умолчанию хранит все созданные префиксы."
+msgstr "Это папка, где Vermouth по умолчанию хранит все созданные префиксы."
 
 #: po/../qml/SettingsDialog.qml:267
 msgid "Assets Folder:"
@@ -1929,7 +1957,8 @@ msgstr "Автозагрузка обложек:"
 
 #: po/../qml/SettingsDialog.qml:414
 msgid "Automatically download icon, grid, hero and logo when adding a game."
-msgstr "Автоматически загружать значок, сетку, баннер и логотип при добавлении игры."
+msgstr ""
+"Автоматически загружать значок, сетку, баннер и логотип при добавлении игры."
 
 #: po/../qml/SettingsDialog.qml:421
 msgid "Steam Shortcuts"
@@ -2000,7 +2029,9 @@ msgstr "Включено"
 #: po/../qml/SettingsDialog.qml:507
 msgid ""
 "Log in from the GOG Library tab to browse and install your owned GOG games."
-msgstr "Войдите на вкладке «Библиотека GOG», чтобы просматривать и устанавливать ваши игры GOG."
+msgstr ""
+"Войдите на вкладке «Библиотека GOG», чтобы просматривать и устанавливать "
+"ваши игры GOG."
 
 #: po/../qml/SettingsDialog.qml:519
 msgid "Account:"
@@ -2095,7 +2126,9 @@ msgstr "Глобальные переменные окружения"
 
 #: po/../qml/SettingsDialog.qml:670
 msgid "Applied to every game. Per-game launch options can override these."
-msgstr "Применяется ко всем играм. Параметры запуска отдельной игры могут переопределять их."
+msgstr ""
+"Применяется ко всем играм. Параметры запуска отдельной игры могут "
+"переопределять их."
 
 #: po/../qml/SettingsDialog.qml:726
 msgid "Global Launch Options"
@@ -2206,7 +2239,9 @@ msgstr "Показывать подсказки:"
 
 #: po/../qml/SettingsDialog.qml:868
 msgid "Show helpful prompts like the Steam import suggestion on first launch."
-msgstr "Показывать полезные подсказки, например предложение импорта Steam при первом запуске."
+msgstr ""
+"Показывать полезные подсказки, например предложение импорта Steam при первом "
+"запуске."
 
 #: po/../qml/SettingsDialog.qml:875
 msgid "Gamepad"
@@ -2436,8 +2471,8 @@ msgstr ""
 "Что делать с файлами в старых папках?\n"
 "\n"
 "«Переместить файлы и игры» перемещает файлы и обновляет игры и настройки, "
-"ссылающиеся на них. «Переместить только игры» обновляет игры и настройки, "
-"не трогая файлы — для случая, когда вы уже переместили их сами. «Ничего не "
+"ссылающиеся на них. «Переместить только игры» обновляет игры и настройки, не "
+"трогая файлы — для случая, когда вы уже переместили их сами. «Ничего не "
 "перемещать» меняет только папку. Не перемещайте файлы, пока игра запущена."
 
 #: po/../qml/StorageMoveDialog.qml:119 po/../qml/UpdateDialog.qml:72
@@ -2488,8 +2523,7 @@ msgid ""
 "Welcome to Vermouth! This screen will help you get set up for playing your "
 "games."
 msgstr ""
-"Добро пожаловать в Vermouth! Этот экран поможет вам настроить всё для "
-"игры."
+"Добро пожаловать в Vermouth! Этот экран поможет вам настроить всё для игры."
 
 #: po/../qml/WelcomeScreen.qml:97
 msgid ""
@@ -2531,12 +2565,12 @@ msgstr "Или настроить вручную"
 #: po/../qml/WelcomeScreen.qml:133
 msgid ""
 "You're all set! GE-Proton and umu-launcher are installed and ready to go."
-msgstr ""
-"Всё готово! GE-Proton и umu-launcher установлены и готовы к работе."
+msgstr "Всё готово! GE-Proton и umu-launcher установлены и готовы к работе."
 
 #: po/../qml/WelcomeScreen.qml:162
 msgid "umu-launcher helps your games run better. Highly recommended."
-msgstr "umu-launcher помогает играм работать лучше. Настоятельно рекомендуется."
+msgstr ""
+"umu-launcher помогает играм работать лучше. Настоятельно рекомендуется."
 
 #: po/../qml/WelcomeScreen.qml:172
 msgid "Downloading umu-launcher…"

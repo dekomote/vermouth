@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: vermouth\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 14:52+0100\n"
+"POT-Creation-Date: 2026-12-14 17:48+0100\n"
 "PO-Revision-Date: 2026-12-10 12:00+0000\n"
 "Last-Translator: KFERMercer\n"
 "Language-Team: Chinese (Simplified)\n"
@@ -185,8 +185,8 @@ msgstr "添加游戏"
 msgid "OK"
 msgstr "确定"
 
-#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:486
-#: po/../qml/AppGridView.qml:523 po/../qml/EnvPresetDialog.qml:129
+#: po/../qml/AddAppDialog.qml:28 po/../qml/AppGridView.qml:488
+#: po/../qml/AppGridView.qml:525 po/../qml/EnvPresetDialog.qml:129
 #: po/../qml/InstallGameDialog.qml:284 po/../qml/RunExeStandaloneDialog.qml:27
 #: po/../qml/SteamGridDBPickerDialog.qml:349 po/../qml/StorageMoveDialog.qml:87
 msgid "Cancel"
@@ -425,9 +425,10 @@ msgid ""
 "tools and anything else that has to see or talk to a game that is already "
 "running. Adds several seconds to launch when no container is running, so "
 "leave it off for normal games."
-msgstr "此选项让程序在当前前缀已运行的 umu 容器中启动，不新建容器。修改器、模组管理器和作弊工具等程"
-"序需要访问正在运行的游戏，此选项可让它们与游戏通信。没有运行中的容器时，启动会多等几秒钟，"
-"普通游戏请勿开启。"
+msgstr ""
+"此选项让程序在当前前缀已运行的 umu 容器中启动，不新建容器。修改器、模组管理器"
+"和作弊工具等程序需要访问正在运行的游戏，此选项可让它们与游戏通信。没有运行中"
+"的容器时，启动会多等几秒钟，普通游戏请勿开启。"
 
 #: po/../qml/AddAppDialog.qml:824
 msgid "GPU:"
@@ -455,8 +456,9 @@ msgstr "游戏运行时自动开启 HDR"
 msgid ""
 "Turns HDR on when launching. Steam runs the game itself, so Vermouth can't "
 "tell when it closes to turn HDR back off."
-msgstr "启动游戏时打开 HDR。Steam 游戏由 Steam 自己运行，Vermouth 不知道游戏什么时候结束，无法自动"
-"关闭 HDR。"
+msgstr ""
+"启动游戏时打开 HDR。Steam 游戏由 Steam 自己运行，Vermouth 不知道游戏什么时候"
+"结束，无法自动关闭 HDR。"
 
 #: po/../qml/AddAppDialog.qml:847
 msgid "Turns HDR on when the game launches and off again when it closes."
@@ -466,7 +468,7 @@ msgstr "游戏启动时打开 HDR，游戏关闭时关闭 HDR。"
 msgid "Play Time (H:MM:SS):"
 msgstr "游玩时间（H:MM:SS）："
 
-#: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:133
+#: po/../qml/AddAppDialog.qml:862 po/../qml/AppGridView.qml:135
 #: po/../qml/RommView.qml:189
 msgid "Launch"
 msgstr "启动"
@@ -537,8 +539,9 @@ msgstr "选择可执行文件"
 msgid ""
 "Binaries, scripts & AppImages (*.sh *.py *.pl *.rb *.run *.bash *.zsh "
 "*.AppImage *.appimage *.desktop)"
-msgstr "可执行文件、脚本和 AppImage (*.sh *.py *.pl *.rb *.run *.bash *.zsh *.AppImage *.appimage *"
-".desktop)"
+msgstr ""
+"可执行文件、脚本和 AppImage (*.sh *.py *.pl *.rb *.run *.bash *.zsh "
+"*.AppImage *.appimage *.desktop)"
 
 #: po/../qml/AddAppDialog.qml:976 po/../qml/AddAppDialog.qml:997
 #: po/../qml/AddAppDialog.qml:1014 po/../qml/AddAppDialog.qml:1043
@@ -599,9 +602,10 @@ msgid ""
 "ROM files (*.rom *.bin *.iso *.smc *.sfc *.nes *.gba *.gbc *.gb *.nds *.3ds "
 "*.n64 *.z64 *.v64 *.md *.smd *.gen *.sms *.gg *.pce *.a26 *.a52 *.a78 *.ws "
 "*.wsc *.ngp *.ngc *.col *.msx *.sg *.sc *.mf *.vec *.ti *.exe)"
-msgstr "ROM 文件 (*.rom *.bin *.iso *.smc *.sfc *.nes *.gba *.gbc *.gb *.nds *.3ds *.n64 *.z64 *.v6"
-"4 *.md *.smd *.gen *.sms *.gg *.pce *.a26 *.a52 *.a78 *.ws *.wsc *.ngp *.ngc *.col *.msx *."
-"sg *.sc *.mf *.vec *.ti *.exe)"
+msgstr ""
+"ROM 文件 (*.rom *.bin *.iso *.smc *.sfc *.nes *.gba *.gbc *.gb *.nds *.3ds "
+"*.n64 *.z64 *.v64 *.md *.smd *.gen *.sms *.gg *.pce *.a26 *.a52 *.a78 *.ws "
+"*.wsc *.ngp *.ngc *.col *.msx *.sg *.sc *.mf *.vec *.ti *.exe)"
 
 #: po/../qml/AddAppDialog.qml:1071
 msgid "Select Icon"
@@ -644,179 +648,179 @@ msgstr "选择标志图"
 msgid "Art downloaded!"
 msgstr "封面已下载！"
 
-#: po/../qml/AppGridView.qml:133
+#: po/../qml/AppGridView.qml:135
 msgid "Stop"
 msgstr "停止"
 
-#: po/../qml/AppGridView.qml:148
+#: po/../qml/AppGridView.qml:150
 msgid "View in Steam"
 msgstr "在 Steam 中查看"
 
-#: po/../qml/AppGridView.qml:155 po/../qml/RommView.qml:219
+#: po/../qml/AppGridView.qml:157 po/../qml/RommView.qml:219
 msgid "Change Core…"
 msgstr "更换核心…"
 
-#: po/../qml/AppGridView.qml:169 po/../qml/RommView.qml:236
+#: po/../qml/AppGridView.qml:171 po/../qml/RommView.qml:236
 msgid "Copy Launch Command"
 msgstr "复制启动命令"
 
-#: po/../qml/AppGridView.qml:188
+#: po/../qml/AppGridView.qml:190
 msgid "Launch with logging"
 msgstr "带日志启动"
 
-#: po/../qml/AppGridView.qml:202
+#: po/../qml/AppGridView.qml:204
 msgid "Run another EXE in this prefix"
 msgstr "在此前缀中运行其他 EXE"
 
-#: po/../qml/AppGridView.qml:214
+#: po/../qml/AppGridView.qml:216
 msgid "Create shortcut"
 msgstr "创建快捷方式"
 
-#: po/../qml/AppGridView.qml:218
+#: po/../qml/AppGridView.qml:220
 msgid "Create start menu entry"
 msgstr "创建开始菜单项"
 
-#: po/../qml/AppGridView.qml:226
+#: po/../qml/AppGridView.qml:228
 msgid "Create desktop shortcut"
 msgstr "创建桌面快捷方式"
 
-#: po/../qml/AppGridView.qml:234
+#: po/../qml/AppGridView.qml:236
 msgid "Create Steam shortcut"
 msgstr "创建 Steam 快捷方式"
 
-#: po/../qml/AppGridView.qml:247
+#: po/../qml/AppGridView.qml:249
 msgid "&Wine Utilities"
 msgstr "&Wine 工具"
 
-#: po/../qml/AppGridView.qml:251
+#: po/../qml/AppGridView.qml:253
 msgid "Run Winecfg"
 msgstr "运行 Winecfg"
 
-#: po/../qml/AppGridView.qml:259
+#: po/../qml/AppGridView.qml:261
 msgid "Run Regedit"
 msgstr "运行 Regedit"
 
-#: po/../qml/AppGridView.qml:267
+#: po/../qml/AppGridView.qml:269
 msgid "Run Winetricks"
 msgstr "运行 Winetricks"
 
-#: po/../qml/AppGridView.qml:281
+#: po/../qml/AppGridView.qml:283
 msgid "Folders"
 msgstr "目录"
 
-#: po/../qml/AppGridView.qml:287
+#: po/../qml/AppGridView.qml:289
 msgid "Open install folder"
 msgstr "打开安装目录"
 
-#: po/../qml/AppGridView.qml:297 po/../qml/RommView.qml:231
+#: po/../qml/AppGridView.qml:299 po/../qml/RommView.qml:231
 msgid "Open log folder"
 msgstr "打开日志目录"
 
-#: po/../qml/AppGridView.qml:304
+#: po/../qml/AppGridView.qml:306
 msgid "Open prefix folder"
 msgstr "打开前缀目录"
 
-#: po/../qml/AppGridView.qml:316
+#: po/../qml/AppGridView.qml:318
 msgid "Unhide"
 msgstr "取消隐藏"
 
-#: po/../qml/AppGridView.qml:316 po/../qml/Main.qml:459 po/../qml/Main.qml:774
+#: po/../qml/AppGridView.qml:318 po/../qml/Main.qml:459 po/../qml/Main.qml:774
 msgid "Hide"
 msgstr "隐藏"
 
-#: po/../qml/AppGridView.qml:323
+#: po/../qml/AppGridView.qml:325
 msgid "Edit"
 msgstr "编辑"
 
-#: po/../qml/AppGridView.qml:328
+#: po/../qml/AppGridView.qml:330
 msgid "Duplicate"
 msgstr "创建副本"
 
-#: po/../qml/AppGridView.qml:330
+#: po/../qml/AppGridView.qml:332
 msgid "%1 (copy)"
 msgstr "%1（副本）"
 
-#: po/../qml/AppGridView.qml:333 po/../qml/AppGridView.qml:475
+#: po/../qml/AppGridView.qml:335 po/../qml/AppGridView.qml:477
 msgid "Delete"
 msgstr "删除"
 
-#: po/../qml/AppGridView.qml:422
+#: po/../qml/AppGridView.qml:424
 msgid "Click again to stop"
 msgstr "再次点击停止"
 
-#: po/../qml/AppGridView.qml:422
+#: po/../qml/AppGridView.qml:424
 msgid "Running"
 msgstr "运行中"
 
-#: po/../qml/AppGridView.qml:437
+#: po/../qml/AppGridView.qml:439
 msgid "Delete app and prefix?"
 msgstr "删除应用和前缀？"
 
-#: po/../qml/AppGridView.qml:450
+#: po/../qml/AppGridView.qml:452
 msgid ""
 "This permanently deletes the app and its prefix folder. This cannot be "
 "undone."
 msgstr "这将永久删除应用及其前缀目录，且无法撤销。"
 
-#: po/../qml/AppGridView.qml:461
+#: po/../qml/AppGridView.qml:463
 msgid "Type DELETE to confirm."
 msgstr "输入 DELETE 以确认。"
 
-#: po/../qml/AppGridView.qml:466
+#: po/../qml/AppGridView.qml:468
 msgid "DELETE"
 msgstr "DELETE"
 
-#: po/../qml/AppGridView.qml:497
+#: po/../qml/AppGridView.qml:499
 msgid "Delete app?"
 msgstr "删除应用？"
 
-#: po/../qml/AppGridView.qml:498
+#: po/../qml/AppGridView.qml:500
 msgid "Choose what to delete."
 msgstr "选择要删除的内容。"
 
-#: po/../qml/AppGridView.qml:503
+#: po/../qml/AppGridView.qml:505
 msgid "Delete App"
 msgstr "删除应用"
 
-#: po/../qml/AppGridView.qml:513
+#: po/../qml/AppGridView.qml:515
 msgid "Delete App and Prefix"
 msgstr "删除应用和前缀"
 
-#: po/../qml/AppGridView.qml:534
+#: po/../qml/AppGridView.qml:536
 msgid "Delete the app?"
 msgstr "删除此应用？"
 
-#: po/../qml/AppGridView.qml:535
+#: po/../qml/AppGridView.qml:537
 msgid "This will delete the app from the library."
 msgstr "将会把应用从游戏库中删除。"
 
-#: po/../qml/AppGridView.qml:535
+#: po/../qml/AppGridView.qml:537
 msgid "This will delete the app but preserve the prefix folder."
 msgstr "将会删除应用，但保留前缀目录。"
 
-#: po/../qml/AppGridView.qml:546
+#: po/../qml/AppGridView.qml:548
 msgid "Winetricks not found"
 msgstr "没有找到 Winetricks"
 
-#: po/../qml/AppGridView.qml:547
+#: po/../qml/AppGridView.qml:549
 msgid ""
 "Winetricks is not installed on your system. Please install it using your "
 "package manager."
 msgstr "系统上没有安装 Winetricks，请使用包管理器安装。"
 
-#: po/../qml/AppGridView.qml:555
+#: po/../qml/AppGridView.qml:557
 msgid "No apps or games found"
 msgstr "没有找到应用或游戏"
 
-#: po/../qml/AppGridView.qml:555
+#: po/../qml/AppGridView.qml:557
 msgid "No apps or games added yet"
 msgstr "还没有添加应用或游戏"
 
-#: po/../qml/AppGridView.qml:556
+#: po/../qml/AppGridView.qml:558
 msgid "Try a different search term or filter"
 msgstr "试试其他搜索词或筛选条件。"
 
-#: po/../qml/AppGridView.qml:556
+#: po/../qml/AppGridView.qml:558
 msgid "Click \"Add App/Game\" to get started"
 msgstr "点击“添加应用/游戏”开始使用"
 
@@ -902,12 +906,42 @@ msgid ""
 "Flatpak. If you'd like to use them, you can grant Vermouth permission to "
 "talk to the host and restart it - otherwise feel free to ignore this. To "
 "enable, run:"
-msgstr "可选说明：在 Flatpak 中运行时，HDR 和 RetroArch 需要访问宿主机。不使用这些功能可以忽略此提"
-"示。如需启用，请授予 Vermouth 访问宿主机的权限，然后重启 Vermouth，并运行："
+msgstr ""
+"可选说明：在 Flatpak 中运行时，HDR 和 RetroArch 需要访问宿主机。不使用这些功"
+"能可以忽略此提示。如需启用，请授予 Vermouth 访问宿主机的权限，然后重启 "
+"Vermouth，并运行："
 
 #: po/../qml/FlatpakHostHint.qml:33
 msgid "Copy command"
 msgstr "复制命令"
+
+#: po/../qml/GameCardFrame.qml:31
+msgid "just now"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:33
+msgid "%1 min ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:36
+msgid "%1 hr ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:39
+msgid "%1 d ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:41
+msgid "%1 mo ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:44
+msgid "%1 y %2 mo ago"
+msgstr ""
+
+#: po/../qml/GameCardFrame.qml:44
+msgid "%1 y ago"
+msgstr ""
 
 #: po/../qml/GogImportDialog.qml:10 po/../qml/Main.qml:414
 msgid "Import GOG games"
@@ -934,7 +968,9 @@ msgstr "正在下载 %1 的封面…"
 msgid ""
 "Select a folder containing your installed GOG games - either a single game "
 "directory or a parent folder with multiple games."
-msgstr "选择已安装 GOG 游戏所在的目录。可以是某个游戏的目录，也可以是包含多个游戏的父目录。"
+msgstr ""
+"选择已安装 GOG 游戏所在的目录。可以是某个游戏的目录，也可以是包含多个游戏的父"
+"目录。"
 
 #: po/../qml/GogImportDialog.qml:151
 msgid "GOG games folder..."
@@ -1086,7 +1122,9 @@ msgstr "手动安装"
 msgid ""
 "%1 will open its installer. Keep the default location (C:\\GOG Games) or use "
 "C:\\game so it can be imported automatically."
-msgstr "%1 会打开安装程序。请保留默认安装位置（C:\\GOG Games），或使用 C:\\game，这样就能自动导入。"
+msgstr ""
+"%1 会打开安装程序。请保留默认安装位置（C:\\GOG Games），或使用 C:\\game，这样"
+"就能自动导入。"
 
 #: po/../qml/GogView.qml:526
 msgid "Wine required"
@@ -1096,7 +1134,9 @@ msgstr "需要 Wine"
 msgid ""
 "Installing GOG games needs Wine, but none was found. Download a build to "
 "continue, then start the installation again."
-msgstr "安装 GOG 游戏需要 Wine，但系统中没有找到 Wine。请下载一个 Wine 版本后，再重新开始安装。"
+msgstr ""
+"安装 GOG 游戏需要 Wine，但系统中没有找到 Wine。请下载一个 Wine 版本后，再重新"
+"开始安装。"
 
 #: po/../qml/GogView.qml:540
 msgid "Download Wine (Wow64)"
@@ -1135,8 +1175,10 @@ msgid ""
 "1. Click the button above and sign in to GOG.\n"
 "2. After signing in you'll land on a blank page.\n"
 "3. Copy that page's full address from the browser and paste it below."
-msgstr "1. 点击上方按钮并登录 GOG。\n2. 登录后会进入一个空白页面。\n3. 复制浏览器地址栏中该页面的完"
-"整网址，粘贴到下方。"
+msgstr ""
+"1. 点击上方按钮并登录 GOG。\n"
+"2. 登录后会进入一个空白页面。\n"
+"3. 复制浏览器地址栏中该页面的完整网址，粘贴到下方。"
 
 #: po/../qml/GogView.qml:631
 msgid "Paste the redirect URL here…"
@@ -1204,8 +1246,9 @@ msgid ""
 "Use the default install paths in the launcher setup, and close the launcher "
 "when it first opens after installing — otherwise the game won't be added "
 "correctly."
-msgstr "在启动器安装向导中使用默认安装路径。安装完成后启动器首次打开时，请将它关闭，否则游戏无法正"
-"确添加。"
+msgstr ""
+"在启动器安装向导中使用默认安装路径。安装完成后启动器首次打开时，请将它关闭，"
+"否则游戏无法正确添加。"
 
 #: po/../qml/InstallGameDialog.qml:349
 msgid "Prefix: %1"
@@ -1518,7 +1561,9 @@ msgstr "没有平台"
 msgid ""
 "Configure RomM\n"
 "in Settings"
-msgstr "在设置中\n配置 RomM"
+msgstr ""
+"在设置中\n"
+"配置 RomM"
 
 #: po/../qml/RommView.qml:197
 msgid "Launch with Log"
@@ -1613,7 +1658,8 @@ msgstr "Proton 版本："
 msgid ""
 "No Proton versions found. Download GE Proton to get started - no Steam or "
 "manual setup needed."
-msgstr "没有找到 Proton 版本。下载 GE Proton 即可开始，不需要 Steam，也无需手动配置。"
+msgstr ""
+"没有找到 Proton 版本。下载 GE Proton 即可开始，不需要 Steam，也无需手动配置。"
 
 #: po/../qml/RuntimePicker.qml:329
 msgid "Open Vermouth Proton folder (%1)"
@@ -1756,8 +1802,9 @@ msgid ""
 "umu-launcher runs Proton through the Steam Runtime (pressure-vessel), which "
 "significantly improves game compatibility - especially for games with video "
 "cutscenes or anti-cheat. Strongly recommended."
-msgstr "umu-launcher 通过 Steam 运行时（pressure-vessel）运行 Proton，游戏兼容性更好，尤其适合有视"
-"频过场动画或反作弊的游戏。强烈推荐使用。"
+msgstr ""
+"umu-launcher 通过 Steam 运行时（pressure-vessel）运行 Proton，游戏兼容性更"
+"好，尤其适合有视频过场动画或反作弊的游戏。强烈推荐使用。"
 
 #: po/../qml/SettingsDialog.qml:200
 msgid "umu-run path:"
@@ -1788,7 +1835,9 @@ msgstr "资源目录："
 msgid ""
 "Where Vermouth keeps game art, extracted icons, and the DOSBox and UZDOOM it "
 "downloads. Leave empty for the default."
-msgstr "Vermouth 在这里存放游戏封面、提取的图标，以及下载的 DOSBox 和 UZDOOM。留空则使用默认位置。"
+msgstr ""
+"Vermouth 在这里存放游戏封面、提取的图标，以及下载的 DOSBox 和 UZDOOM。留空则"
+"使用默认位置。"
 
 #: po/../qml/SettingsDialog.qml:285
 msgid "Local Proton Folder:"
@@ -1802,7 +1851,9 @@ msgstr "使用 Steam 的 compatibilitytools.d 目录"
 msgid ""
 "Where Vermouth downloads Proton builds and umu-launcher, and the folder it "
 "scans for them. Leave empty for the default."
-msgstr "Vermouth 把 Proton 版本和 umu-launcher 下载到这里，也从这里扫描这些内容。留空则使用默认位置。"
+msgstr ""
+"Vermouth 把 Proton 版本和 umu-launcher 下载到这里，也从这里扫描这些内容。留空"
+"则使用默认位置。"
 
 #: po/../qml/SettingsDialog.qml:329
 msgid "Local Wine Folder:"
@@ -1812,7 +1863,8 @@ msgstr "本地 Wine 目录："
 msgid ""
 "Where Vermouth downloads Wine builds, and the folder it scans for them. "
 "Leave empty for the default."
-msgstr "Vermouth 把 Wine 版本下载到这里，也从这里扫描这些内容。留空则使用默认位置。"
+msgstr ""
+"Vermouth 把 Wine 版本下载到这里，也从这里扫描这些内容。留空则使用默认位置。"
 
 #: po/../qml/SettingsDialog.qml:347
 msgid "Default Proton Prefix:"
@@ -1828,8 +1880,10 @@ msgid ""
 "Proton environment for everything). Leave empty to auto-generate a separate "
 "prefix per game. You can still use separate prefix per game, but you have to "
 "set it explicitly."
-msgstr "如果希望所有 Proton 游戏共用一个前缀（例如统一使用一个 Proton 环境），请在此处设置。留空则"
-"为每个游戏自动生成独立前缀。单个游戏仍可使用独立前缀，但需要单独设置。"
+msgstr ""
+"如果希望所有 Proton 游戏共用一个前缀（例如统一使用一个 Proton 环境），请在此"
+"处设置。留空则为每个游戏自动生成独立前缀。单个游戏仍可使用独立前缀，但需要单"
+"独设置。"
 
 #: po/../qml/SettingsDialog.qml:365
 msgid "Default Wine Prefix:"
@@ -1843,8 +1897,9 @@ msgstr "为每个 Wine 游戏自动生成"
 msgid ""
 "Set this if you want all Wine games to share a single prefix. Leave empty to "
 "auto-generate a separate Wine prefix per game under the 'wines/' subfolder."
-msgstr "如果希望所有 Wine 游戏共用一个前缀，请设置此项。留空则会在“wines/”子目录下为每个游戏自动"
-"生成独立的 Wine 前缀。"
+msgstr ""
+"如果希望所有 Wine 游戏共用一个前缀，请设置此项。留空则会在“wines/”子目录下为"
+"每个游戏自动生成独立的 Wine 前缀。"
 
 #: po/../qml/SettingsDialog.qml:383
 msgid "SteamGridDB"
@@ -1854,8 +1909,9 @@ msgstr "SteamGridDB"
 msgid ""
 "SteamGridDB API key is required to download game art. You can get a free key "
 "from steamgriddb.com/profile/preferences/api"
-msgstr "下载游戏封面需要 SteamGridDB API 密钥。你可以在 steamgriddb.com/profile/preferences/api 免"
-"费获取密钥。"
+msgstr ""
+"下载游戏封面需要 SteamGridDB API 密钥。你可以在 steamgriddb.com/profile/"
+"preferences/api 免费获取密钥。"
 
 #: po/../qml/SettingsDialog.qml:399 po/../qml/SettingsDialog.qml:473
 msgid "API Key:"
@@ -1881,7 +1937,9 @@ msgstr "Steam 快捷方式"
 msgid ""
 "Adds games to your Steam library as non-Steam shortcuts by rewriting Steam's "
 "shortcuts.vdf."
-msgstr "通过改写 Steam 的 shortcuts.vdf，把游戏作为非 Steam 快捷方式添加到 Steam 游戏库。"
+msgstr ""
+"通过改写 Steam 的 shortcuts.vdf，把游戏作为非 Steam 快捷方式添加到 Steam 游戏"
+"库。"
 
 #: po/../qml/SettingsDialog.qml:437
 msgid "Add to Steam:"
@@ -1892,8 +1950,9 @@ msgid ""
 "Experimental: this rewrites your Steam shortcuts.vdf and might mess up your "
 "existing Steam shortcuts. Make sure Steam is closed and back up "
 "shortcuts.vdf before using it."
-msgstr "实验功能：这会改写 Steam 的 shortcuts.vdf，可能会损坏现有的 Steam 快捷方式。使用前请关闭 St"
-"eam，并备份 shortcuts.vdf。"
+msgstr ""
+"实验功能：这会改写 Steam 的 shortcuts.vdf，可能会损坏现有的 Steam 快捷方式。"
+"使用前请关闭 Steam，并备份 shortcuts.vdf。"
 
 #: po/../qml/SettingsDialog.qml:450
 msgid "RomM"
@@ -1903,8 +1962,9 @@ msgstr "RomM"
 msgid ""
 "RomM is a self-hosted ROM manager. Set your server URL and API key to browse "
 "and launch ROMs via RetroArch."
-msgstr "RomM 是一个自托管 ROM 管理器。在这里填写服务器 URL 和 API 密钥，即可通过 RetroArch 浏览和启"
-"动 ROM。"
+msgstr ""
+"RomM 是一个自托管 ROM 管理器。在这里填写服务器 URL 和 API 密钥，即可通过 "
+"RetroArch 浏览和启动 ROM。"
 
 #: po/../qml/SettingsDialog.qml:466
 msgid "Server URL:"
@@ -1991,7 +2051,8 @@ msgstr "RetroArch"
 msgid ""
 "RetroArch is used to launch ROMs. It will be auto-detected if installed in "
 "your PATH or as a Flatpak."
-msgstr "用 RetroArch 启动 ROM。若已安装到 PATH 中或以 Flatpak 方式安装，会自动检测。"
+msgstr ""
+"用 RetroArch 启动 ROM。若已安装到 PATH 中或以 Flatpak 方式安装，会自动检测。"
 
 #: po/../qml/SettingsDialog.qml:595
 msgid "RetroArch binary:"
@@ -2040,8 +2101,9 @@ msgid ""
 "Applied to every game that uses the runtime. A game's own launch options "
 "replace these. Use %command% to place the game's command, e.g. gamemoderun "
 "%command%."
-msgstr "对所有使用此运行时的游戏生效。游戏自己的启动选项会覆盖这里的设置。用 %command% 表示游戏命令"
-"的位置，例如：gamemoderun %command%。"
+msgstr ""
+"对所有使用此运行时的游戏生效。游戏自己的启动选项会覆盖这里的设置。用 "
+"%command% 表示游戏命令的位置，例如：gamemoderun %command%。"
 
 #: po/../qml/SettingsDialog.qml:742
 msgid "Proton:"
@@ -2088,7 +2150,9 @@ msgstr "默认 GPU："
 msgid ""
 "The GPU games run on unless a game picks its own. Not used for Steam and "
 "RetroArch games."
-msgstr "这里设置游戏默认使用的 GPU，单个游戏可以单独指定。Steam 和 RetroArch 游戏不使用此设置。"
+msgstr ""
+"这里设置游戏默认使用的 GPU，单个游戏可以单独指定。Steam 和 RetroArch 游戏不使"
+"用此设置。"
 
 #: po/../qml/SettingsDialog.qml:800
 msgid "Appearance"
@@ -2102,7 +2166,9 @@ msgstr "备用网格背景："
 msgid ""
 "Use the alternative background color for the grid view. It's lighter on "
 "Breeze light and darker on Breeze dark."
-msgstr "在网格视图中使用备用背景色。在 Breeze 浅色主题下更浅，在 Breeze 深色主题下更深。"
+msgstr ""
+"在网格视图中使用备用背景色。在 Breeze 浅色主题下更浅，在 Breeze 深色主题下更"
+"深。"
 
 #: po/../qml/SettingsDialog.qml:818
 msgid "Show scroll bar:"
@@ -2166,8 +2232,9 @@ msgid ""
 "Settings backups include API keys and logins, so keep them private. "
 "Restoring first keeps a copy of the current file next to it with a .bak "
 "ending."
-msgstr "把设置或游戏列表备份到文件，或从备份文件恢复。设置备份包含 API 密钥和登录信息，请妥善保存。"
-"恢复时，会先把当前文件另存为同目录下以 .bak 结尾的副本。"
+msgstr ""
+"把设置或游戏列表备份到文件，或从备份文件恢复。设置备份包含 API 密钥和登录信"
+"息，请妥善保存。恢复时，会先把当前文件另存为同目录下以 .bak 结尾的副本。"
 
 #: po/../qml/SettingsDialog.qml:916
 msgid "Settings:"
@@ -2355,9 +2422,12 @@ msgid ""
 "point to them. Move Only Games updates the games and settings but leaves the "
 "files alone, for when you already moved them yourself. Don't Move Anything "
 "only changes the folder. Don't move files while a game is running."
-msgstr "旧目录里的文件应该怎么处理？\n\n“移动文件和游戏”会移动文件，并更新引用这些文件的游戏和设"
-"置。“仅移动游戏”会更新游戏和设置，但不移动文件，适用于你已经自行移动好文件的情况。“不移动任"
-"何内容”只更改目录。游戏运行期间不要移动文件。"
+msgstr ""
+"旧目录里的文件应该怎么处理？\n"
+"\n"
+"“移动文件和游戏”会移动文件，并更新引用这些文件的游戏和设置。“仅移动游戏”会更"
+"新游戏和设置，但不移动文件，适用于你已经自行移动好文件的情况。“不移动任何内"
+"容”只更改目录。游戏运行期间不要移动文件。"
 
 #: po/../qml/StorageMoveDialog.qml:119 po/../qml/UpdateDialog.qml:72
 msgid "%1 → %2"
@@ -2410,7 +2480,9 @@ msgstr "欢迎使用 Vermouth！这个页面会帮你完成设置，开始游玩
 msgid ""
 "Want to get going quickly? Setting up your runtime automatically downloads "
 "the latest GE-Proton and umu-launcher and sets them as your defaults."
-msgstr "想更快开始？自动设置运行时后，会自动下载最新版 GE-Proton 和 umu-launcher，并把它们设为默认。"
+msgstr ""
+"想更快开始？自动设置运行时后，会自动下载最新版 GE-Proton 和 umu-launcher，并"
+"把它们设为默认。"
 
 #: po/../qml/WelcomeScreen.qml:103
 msgid "Setting up…"
@@ -2461,8 +2533,9 @@ msgstr "下载 umu-launcher"
 msgid ""
 "Game covers make your library look amazing. Get a free SteamGridDB account "
 "and add your API key in Settings to auto-download artwork."
-msgstr "游戏封面能让你的游戏库更好看。注册免费的 SteamGridDB 账号，并在设置中添加 API 密钥，就能自"
-"动下载封面了。"
+msgstr ""
+"游戏封面能让你的游戏库更好看。注册免费的 SteamGridDB 账号，并在设置中添加 "
+"API 密钥，就能自动下载封面了。"
 
 #: po/../qml/WelcomeScreen.qml:201
 msgid "Open Settings"
