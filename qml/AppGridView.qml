@@ -120,6 +120,7 @@ GameGridView {
         required property var uzdoomMods
         required property bool hidden
         required property int playTime
+        required property var lastPlayed
 
         readonly property bool hasPrefix: runtimeType === "proton" || runtimeType === "wine"
         readonly property string resolvedRuntimeType: runtimeType === "default" ? settingsManager.defaultRuntimeType : runtimeType

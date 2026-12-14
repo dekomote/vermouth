@@ -25,6 +25,26 @@ Item {
         flashAnim.start();
     }
 
+    // Localized "last played" text (e.g. "20 min ago"); empty when date missing.
+    function relativeTimeText(date) {
+        var p = TimeUtils.relativeTimeParts(date);
+        if (!p)
+            return "";
+        if (p.bucket === "now")
+            return i18n("just now");
+        if (p.bucket === "min")
+            return i18n("%1 min ago", p.count);
+        if (p.bucket === "hour")
+            return i18n("%1 hr ago", p.count);
+        if (p.bucket === "day")
+            return i18n("%1 d ago", p.count);
+        if (p.bucket === "month")
+            return i18n("%1 mo ago", p.count);
+        return p.months > 0
+            ? i18n("%1 y %2 mo ago", p.years, p.months)
+            : i18n("%1 y ago", p.years);
+    }
+
     readonly property bool isSelected: gv && gv.currentIndex === frameRoot.index
     property bool hovered: false
 
@@ -282,28 +302,55 @@ Item {
                 anchors.right: parent.right
                 anchors.bottomMargin: Kirigami.Units.smallSpacing
                 anchors.rightMargin: Kirigami.Units.smallSpacing
-                height: playTimeLabel.implicitHeight + Kirigami.Units.smallSpacing * 2
-                width: playTimeRow.implicitWidth + Kirigami.Units.smallSpacing * 2
+                height: playTimeChipLayout.implicitHeight + Kirigami.Units.smallSpacing * 2
+                width: playTimeChipLayout.implicitWidth + Kirigami.Units.smallSpacing * 2
                 radius: Kirigami.Units.cornerRadius
                 color: Qt.rgba(0, 0, 0, 0.65)
 
-                Row {
-                    id: playTimeRow
-                    anchors.centerIn: parent
-                    spacing: Kirigami.Units.smallSpacing
+                ColumnLayout {
+                    id: playTimeChipLayout
+                    anchors.right: parent.right
+                    anchors.rightMargin: Kirigami.Units.smallSpacing
+                    anchors.verticalCenter: parent.verticalCenter
+                    spacing: Kirigami.Units.smallSpacing / 2
 
-                    Kirigami.Icon {
-                        anchors.verticalCenter: parent.verticalCenter
-                        width: 12 * frameRoot.gv.scaleFactor
-                        height: 12 * frameRoot.gv.scaleFactor
-                        source: "clock-symbolic"
-                        color: "#ffffff"
+                    Row {
+                        visible: TimeUtils.isValidDateTime(frameRoot.lastPlayed)
+                        Layout.alignment: Qt.AlignRight
+                        spacing: Kirigami.Units.smallSpacing
+
+                        Kirigami.Icon {
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: 12 * frameRoot.gv.scaleFactor
+                            height: 12 * frameRoot.gv.scaleFactor
+                            source: "view-calendar-symbolic"
+                            color: "#ffffff"
+                        }
+                        QQC2.Label {
+                            text: relativeTimeText(frameRoot.lastPlayed)
+                            color: "#ffffff"
+                            font.pixelSize: 10 * frameRoot.gv.scaleFactor
+                        }
                     }
-                    QQC2.Label {
-                        id: playTimeLabel
-                        text: TimeUtils.formatPlayTime(frameRoot.playTime)
-                        color: "#ffffff"
-                        font.pixelSize: 10 * frameRoot.gv.scaleFactor
+
+                    Row {
+                        id: playTimeRow
+                        Layout.alignment: Qt.AlignRight
+                        spacing: Kirigami.Units.smallSpacing
+
+                        Kirigami.Icon {
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: 12 * frameRoot.gv.scaleFactor
+                            height: 12 * frameRoot.gv.scaleFactor
+                            source: "clock-symbolic"
+                            color: "#ffffff"
+                        }
+                        QQC2.Label {
+                            id: playTimeLabel
+                            text: TimeUtils.formatPlayTime(frameRoot.playTime)
+                            color: "#ffffff"
+                            font.pixelSize: 10 * frameRoot.gv.scaleFactor
+                        }
                     }
                 }
             }
