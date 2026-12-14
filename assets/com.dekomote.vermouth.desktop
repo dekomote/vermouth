@@ -10,3 +10,7 @@ Categories=Game;Utility;
 Keywords=wine;proton;gaming;launcher;retroarch;romm;retro;native;
 MimeType=application/x-ms-dos-executable;
 StartupNotify=true
+Name[ru]=Vermouth
+GenericName[ru]=Запуск игр и приложений
+Comment[ru]=Ланучер нативных, Windows и ретро игр для Linux
+Keywords[ru]=wine;proton;игры;запуск;retroarch;romm;ретро;нативные;
