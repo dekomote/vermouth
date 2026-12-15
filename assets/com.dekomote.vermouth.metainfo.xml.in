@@ -49,6 +49,11 @@
     <control>touch</control>
   </supports>
   <releases>
+    <release version="2.11.0" date="2026-12-15">
+        <description>
+          <p>This release shows how long ago a game was last played, such as "3 d ago", in the game grid next to the play time. There is a new logo. The AppImage no longer crashes on start on distributions that ship SDL3, such as Ubuntu 26.10. Artwork that is still downloading when you close the add or edit dialog is now saved to the game. Russian and Chinese translations were added.</p>
+        </description>
+    </release>
     <release version="2.10.0" date="2026-12-07">
         <description>
           <p>This release adds an Install option when you open an exe or msi file by double-clicking it or dropping it on the window. It opens the install dialog with the installer filled in, and msi installers now run through msiexec. Games can be duplicated from their menu, keeping their settings, prefix, artwork and play time. Wine and Proton games have a working directory option in the advanced settings. Scrolling the game grid with the mouse wheel now follows the system scroll speed setting.</p>

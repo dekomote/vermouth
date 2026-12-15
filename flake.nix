@@ -15,7 +15,7 @@
       packages = forAllSystems (pkgs: {
         default = pkgs.stdenv.mkDerivation {
           pname = "vermouth";
-          version = "2.10.0";
+          version = "2.11.0";
           src = ./.;
 
           nativeBuildInputs = with pkgs; [
