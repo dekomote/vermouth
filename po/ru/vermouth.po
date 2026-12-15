@@ -936,31 +936,31 @@ msgstr "Скопировать команду"
 
 #: po/../qml/GameCardFrame.qml:31
 msgid "just now"
-msgstr ""
+msgstr "только что"
 
 #: po/../qml/GameCardFrame.qml:33
 msgid "%1 min ago"
-msgstr ""
+msgstr "%1 мин. назад"
 
 #: po/../qml/GameCardFrame.qml:36
 msgid "%1 hr ago"
-msgstr ""
+msgstr "%1 ч. назад"
 
 #: po/../qml/GameCardFrame.qml:39
 msgid "%1 d ago"
-msgstr ""
+msgstr "%1 дн. назад"
 
 #: po/../qml/GameCardFrame.qml:41
 msgid "%1 mo ago"
-msgstr ""
+msgstr "%1 мес. назад"
 
 #: po/../qml/GameCardFrame.qml:44
 msgid "%1 y %2 mo ago"
-msgstr ""
+msgstr "%1 г. %2 мес. назад"
 
 #: po/../qml/GameCardFrame.qml:44
 msgid "%1 y ago"
-msgstr ""
+msgstr "%1 г. назад"
 
 #: po/../qml/GogImportDialog.qml:10 po/../qml/Main.qml:414
 msgid "Import GOG games"
