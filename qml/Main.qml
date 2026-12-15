@@ -852,11 +852,22 @@ Kirigami.ApplicationWindow {
                     QQC2.ToolTip.text: i18n("Sort By")
                     QQC2.ToolTip.visible: hovered
                     QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-                    onClicked: footerSortMenu.open()
+                    onClicked: {
+                        if (footerSortMenu.opened) {
+                            footerSortMenu.close()
+                        } else {
+                            footerSortMenu.open()
+                        }
+                    }
                     QQC2.Menu {
                         id: footerSortMenu
                         title: i18n("Sort By")
                         icon.name: "view-sort-symbolic"
+                        onAboutToShow: {
+                            Qt.callLater(() => {
+                                y = height > 0 ? -height : -300
+                            })
+                        }
                         QQC2.MenuItem {
                             text: i18n("Name")
                             checkable: true
