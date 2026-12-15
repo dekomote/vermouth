@@ -323,18 +323,19 @@ Kirigami.Dialog {
         if (launcher.runningExePaths.indexOf(exeField.text) < 0)
             app["playTime"] = TimeUtils.parsePlayTime(playTimeField.text);
 
+        var savedId = editAppId;
         if (editMode) {
             appModel.editAppById(editAppId, app);
         } else {
-            appModel.addApp(app);
+            savedId = appModel.addApp(app);
         }
 
-        if (!editMode && settingsManager.autoDownloadArt) {
-            var saved = appModel.getAppByExePath(exeField.text);
-            if (saved.id) {
-                autoDownloadTargetId = saved.id;
-                steamGridDb.autoDownloadAll(nameField.text, protonScanner.localAssetsPath(), settingsManager.steamGridDbApiKey);
-            }
+        if (dialog.autoDownloadingInDialog && steamGridDb.autoDownloading) {
+            autoDownloadTargetId = savedId;
+            dialog.autoDownloadingInDialog = false;
+        } else if (!editMode && settingsManager.autoDownloadArt && !steamGridDb.autoDownloading) {
+            autoDownloadTargetId = savedId;
+            steamGridDb.autoDownloadAll(nameField.text, protonScanner.localAssetsPath(), settingsManager.steamGridDbApiKey);
         }
     }
 

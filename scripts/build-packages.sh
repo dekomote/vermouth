@@ -118,7 +118,7 @@ run_install_test() {
 # --- Fedora RPM ---
 build_rpm_fedora() {
     local built=0
-    run_pkg_build "Fedora RPM" "fedora:latest" \
+    run_pkg_build "Fedora RPM" "fedora:44" \
         "dnf install -y --quiet cmake gcc-c++ extra-cmake-modules \
             qt6-qtbase-devel qt6-qtdeclarative-devel qt6-qtquickcontrols2-devel \
             kf6-kirigami-devel kf6-kcoreaddons-devel kf6-ki18n-devel \
@@ -130,7 +130,7 @@ build_rpm_fedora() {
 
     if [ $built -eq 1 ]; then
         pass "Fedora RPM — package written to dist/"
-        run_install_test "Fedora RPM install" "fedora:latest" \
+        run_install_test "Fedora RPM install" "fedora:44" \
             "dnf install -y --quiet" \
             "*-fedora.rpm"
     fi

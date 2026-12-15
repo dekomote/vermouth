@@ -250,18 +250,15 @@ Kirigami.Dialog {
             var extracted = iconExtractor.extractIcon(exe);
             if (extracted !== "")
                 app.iconPath = extracted;
-            appModel.addApp(app);
+            var savedId = appModel.addApp(app);
             var installedName = nameField.text.trim();
 
             if (settingsManager.autoDownloadArt) {
-                var saved = appModel.getAppByExePath(exe);
-                if (saved.id) {
-                    dialog.artQueue.push({
-                        "id": saved.id,
-                        "name": installedName
-                    });
-                    dialog.startArtDownload();
-                }
+                dialog.artQueue.push({
+                    "id": savedId,
+                    "name": installedName
+                });
+                dialog.startArtDownload();
             }
 
             reset();

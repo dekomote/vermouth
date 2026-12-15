@@ -290,7 +290,7 @@ QHash<int, QByteArray> AppModel::roleNames() const
     };
 }
 
-void AppModel::addApp(const QVariantMap &app)
+QString AppModel::addApp(const QVariantMap &app)
 {
     AppEntry e;
     e.id = QUuid::createUuid().toString(QUuid::WithoutBraces);
@@ -304,6 +304,7 @@ void AppModel::addApp(const QVariantMap &app)
     endResetModel();
     Q_EMIT countChanged();
     save();
+    return e.id;
 }
 
 void AppModel::duplicateApp(const QString &id, const QString &newName)
