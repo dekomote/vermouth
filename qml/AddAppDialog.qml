@@ -69,8 +69,8 @@ Kirigami.Dialog {
         platformCombo.currentIndex = -1;
         protonGameIdField.text = "";
         workingDirField.text = "";
-        enableMangohudCheck.checked = false;
-        enableGamemodeCheck.checked = false;
+        enableMangohudCheck.checked = settingsManager.defaultMangohud;
+        enableGamemodeCheck.checked = settingsManager.defaultGamemode;
         enablePreferSdlCheck.checked = false;
         enableNsenterCheck.checked = false;
         gpuCombo.load("");

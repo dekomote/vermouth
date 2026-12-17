@@ -50,6 +50,8 @@ class SettingsManager : public QObject
     Q_PROPERTY(bool showScrollBar READ showScrollBar WRITE setShowScrollBar NOTIFY showScrollBarChanged)
     Q_PROPERTY(bool showRunnerIcons READ showRunnerIcons WRITE setShowRunnerIcons NOTIFY showRunnerIconsChanged)
     Q_PROPERTY(bool steamShortcutsEnabled READ steamShortcutsEnabled WRITE setSteamShortcutsEnabled NOTIFY steamShortcutsEnabledChanged)
+    Q_PROPERTY(bool defaultMangohud READ defaultMangohud WRITE setDefaultMangohud NOTIFY defaultMangohudChanged)
+    Q_PROPERTY(bool defaultGamemode READ defaultGamemode WRITE setDefaultGamemode NOTIFY defaultGamemodeChanged)
 
 public:
     explicit SettingsManager(QObject *parent = nullptr);
@@ -195,6 +197,13 @@ public:
     bool steamShortcutsEnabled() const;
     Q_INVOKABLE void setSteamShortcutsEnabled(bool enabled);
 
+    // Pre-checked state of the MangoHud and GameMode checkboxes when adding a new game.
+    bool defaultMangohud() const;
+    Q_INVOKABLE void setDefaultMangohud(bool enabled);
+
+    bool defaultGamemode() const;
+    Q_INVOKABLE void setDefaultGamemode(bool enabled);
+
     QVariantMap rommCoreMap() const;
     Q_INVOKABLE QString rommCore(const QString &platformSlug) const;
     Q_INVOKABLE void setRommCore(const QString &platformSlug, const QString &corePath);
@@ -242,6 +251,8 @@ Q_SIGNALS:
     void showScrollBarChanged();
     void showRunnerIconsChanged();
     void steamShortcutsEnabledChanged();
+    void defaultMangohudChanged();
+    void defaultGamemodeChanged();
     void rommCoreMapChanged();
     void rommGameCoreMapChanged();
 
