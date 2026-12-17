@@ -721,6 +721,32 @@ void SettingsManager::setSteamShortcutsEnabled(bool enabled)
     Q_EMIT steamShortcutsEnabledChanged();
 }
 
+bool SettingsManager::defaultMangohud() const
+{
+    return m_settings.value(QStringLiteral("defaultMangohud"), false).toBool();
+}
+
+void SettingsManager::setDefaultMangohud(bool enabled)
+{
+    if (defaultMangohud() == enabled)
+        return;
+    m_settings.setValue(QStringLiteral("defaultMangohud"), enabled);
+    Q_EMIT defaultMangohudChanged();
+}
+
+bool SettingsManager::defaultGamemode() const
+{
+    return m_settings.value(QStringLiteral("defaultGamemode"), false).toBool();
+}
+
+void SettingsManager::setDefaultGamemode(bool enabled)
+{
+    if (defaultGamemode() == enabled)
+        return;
+    m_settings.setValue(QStringLiteral("defaultGamemode"), enabled);
+    Q_EMIT defaultGamemodeChanged();
+}
+
 QVariantMap SettingsManager::rommCoreMap() const
 {
     QString json = m_settings.value(QStringLiteral("rommCoreMap")).toString();

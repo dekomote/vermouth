@@ -49,6 +49,8 @@ Kirigami.Dialog {
     readonly property bool isDosbox: runtimePicker.runtimeType === "dosbox"
     readonly property bool showAdvancedOptions: runtimePicker.runtimeType !== "steam" && runtimePicker.runtimeType !== "retroarch"
     readonly property bool showLaunchAndEnv: runtimePicker.runtimeType !== "retroarch"
+    readonly property bool mangohudSupported: runtimePicker.runtimeType !== "steam" && runtimePicker.runtimeType !== "retroarch"
+    readonly property bool gamemodeSupported: mangohudSupported && !isDosbox
 
     function openForNew() {
         editMode = false;
@@ -69,8 +71,8 @@ Kirigami.Dialog {
         platformCombo.currentIndex = -1;
         protonGameIdField.text = "";
         workingDirField.text = "";
-        enableMangohudCheck.checked = false;
-        enableGamemodeCheck.checked = false;
+        enableMangohudCheck.checked = settingsManager.defaultMangohud;
+        enableGamemodeCheck.checked = settingsManager.defaultGamemode;
         enablePreferSdlCheck.checked = false;
         enableNsenterCheck.checked = false;
         gpuCombo.load("");
@@ -307,8 +309,8 @@ Kirigami.Dialog {
             "steamGridDbId": sgdbId,
             "protonGameId": protonGameIdField.text || "",
             "workingDirectory": ["proton", "wine"].includes(runtimePicker.resolvedRuntimeType) ? workingDirField.text.trim() : "",
-            "enableMangohud": enableMangohudCheck.checked,
-            "enableGamemode": enableGamemodeCheck.checked && rt !== "dosbox",
+            "enableMangohud": enableMangohudCheck.checked && dialog.mangohudSupported,
+            "enableGamemode": enableGamemodeCheck.checked && dialog.gamemodeSupported,
             "enablePreferSdl": enablePreferSdlCheck.checked,
             "enableNsenter": enableNsenterCheck.checked,
             "gpu": gpuCombo.value,
@@ -832,13 +834,13 @@ Kirigami.Dialog {
                 QQC2.CheckBox {
                     id: enableMangohudCheck
                     text: i18n("Enable MangoHud overlay")
-                    visible: dialog.showAdvancedOptions && dialog.mangohudAvailable
+                    visible: dialog.mangohudSupported && dialog.mangohudAvailable
                 }
 
                 QQC2.CheckBox {
                     id: enableGamemodeCheck
                     text: i18n("Enable GameMode (gamemoderun)")
-                    visible: dialog.showAdvancedOptions && dialog.gamemodeAvailable && !dialog.isDosbox
+                    visible: dialog.gamemodeSupported && dialog.gamemodeAvailable
                 }
 
                 QQC2.CheckBox {
