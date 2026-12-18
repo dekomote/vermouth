@@ -721,6 +721,32 @@ Kirigami.ScrollablePage {
                 }
             }
 
+            RowLayout {
+                Layout.fillWidth: true
+                Kirigami.FormData.label: i18n("Enable MangoHud by default:")
+                QQC2.Switch {
+                    checked: settingsManager.defaultMangohud
+                    onToggled: settingsManager.setDefaultMangohud(checked)
+                }
+                Kirigami.ContextualHelpButton {
+                    toolTipText: i18n("Pre-checks the MangoHud option when adding a new game. Has no effect if MangoHud is not installed.")
+                    icon.name: "help-about-symbolic"
+                }
+            }
+
+            RowLayout {
+                Layout.fillWidth: true
+                Kirigami.FormData.label: i18n("Enable GameMode by default:")
+                QQC2.Switch {
+                    checked: settingsManager.defaultGamemode
+                    onToggled: settingsManager.setDefaultGamemode(checked)
+                }
+                Kirigami.ContextualHelpButton {
+                    toolTipText: i18n("Pre-checks the GameMode option when adding a new game. Has no effect if gamemoderun is not installed.")
+                    icon.name: "help-about-symbolic"
+                }
+            }
+
             Kirigami.Separator {
                 Kirigami.FormData.isSection: true
                 Kirigami.FormData.label: i18n("Global Launch Options")
