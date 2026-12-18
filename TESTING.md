@@ -15,6 +15,7 @@ to the section relevant to your change.
 - [ ] Switch Icon / Cover art / Hero views (header dropdown and footer buttons) — all render.
 - [ ] Toggle "Show names" on/off.
 - [ ] Zoom slider + zoom in/out buttons resize cards (0.8–1.8); persists across restart.
+- [ ] Ctrl+mouse wheel over the games grid zooms in/out (0.8–1.8); plain wheel still scrolls.
 - [ ] "Alt. grid background" setting changes the grid backdrop.
 - [ ] Empty-library and empty-search placeholders show appropriate text.
 
