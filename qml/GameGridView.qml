@@ -8,6 +8,7 @@ GridView {
     id: gridView
 
     property real scaleFactor: 1.0
+    property bool wheelZoomEnabled: false
     property string viewType: "grid"
     property bool showNames: true
     property bool showPlayTime: true
@@ -65,6 +66,18 @@ GridView {
     Kirigami.WheelHandler {
         target: gridView
         filterMouseEvents: true
+        onWheel: (event) => {
+            if (!gridView.wheelZoomEnabled || !(event.modifiers & Qt.ControlModifier))
+                return;
+            var delta = event.angleDelta.y !== 0 ? event.angleDelta.y : event.pixelDelta.y;
+            if (delta > 0)
+                gridView.scaleFactor = Math.min(1.8, gridView.scaleFactor + 0.2);
+            else if (delta < 0)
+                gridView.scaleFactor = Math.max(0.8, gridView.scaleFactor - 0.2);
+            else
+                return;
+            event.accepted = true;
+        }
     }
 
     property int savedIndex: -1
