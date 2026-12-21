@@ -10,6 +10,8 @@ GameGridView {
 
     model: appModel
 
+    wheelZoomEnabled: true
+
     property bool searchActive: false
     property string stopArmedKey: ""
 
