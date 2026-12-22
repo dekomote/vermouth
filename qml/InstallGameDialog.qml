@@ -98,7 +98,7 @@ Kirigami.Dialog {
     ]
 
     function openDialog() {
-        reset();
+        resetState();
         dialog.open();
     }
 
@@ -107,7 +107,7 @@ Kirigami.Dialog {
     function openForInstaller(path) {
         const busy = downloading || installing;
         if (!busy) {
-            reset();
+            resetState();
             installerField.text = path;
         }
         dialog.open();
@@ -115,7 +115,7 @@ Kirigami.Dialog {
             nameField.forceActiveFocus();
     }
 
-    function reset() {
+    function resetState() {
         validationError = "";
         downloading = false;
         installing = false;
@@ -261,7 +261,7 @@ Kirigami.Dialog {
                 dialog.startArtDownload();
             }
 
-            reset();
+            resetState();
             dialog.close();
             dialog.installed(installedName);
             return;
@@ -393,7 +393,7 @@ Kirigami.Dialog {
             dialog.finishInstall();
         }
         onRejected: {
-            dialog.reset();
+            dialog.resetState();
             dialog.close();
         }
     }

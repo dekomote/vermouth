@@ -187,9 +187,12 @@ Kirigami.ApplicationWindow {
         modal: !settingsManager.drawerPinned || !root.wideScreen
         focus: modal
         handle.visible: false
-        interactiveResizeEnabled: true
-        Component.onCompleted: preferredSize = sidebarSettings.width > 0 ? sidebarSettings.width : Kirigami.Units.gridUnit * 14
-        onPreferredSizeChanged: sidebarSettings.width = preferredSize
+        Component.onCompleted: {
+            if (!("preferredSize" in globalDrawer))
+                return;
+            interactiveResizeEnabled = true;
+            preferredSize = sidebarSettings.width > 0 ? sidebarSettings.width : Kirigami.Units.gridUnit * 14;
+        }
         // Drawer content is realized lazily; the first time it's shown may
         // predate the startup theme re-application (see main.cpp). Only
         // needed off org.kde.desktop (e.g. GNOME, plain AppImage), where
@@ -1267,6 +1270,14 @@ Kirigami.ApplicationWindow {
         function onPrefixNotReady(name) {
             prefixNotReadyDialog.appName = name;
             prefixNotReadyDialog.open();
+        }
+    }
+
+    Connections {
+        target: globalDrawer
+        ignoreUnknownSignals: true
+        function onPreferredSizeChanged() {
+            sidebarSettings.width = globalDrawer.preferredSize;
         }
     }
 
